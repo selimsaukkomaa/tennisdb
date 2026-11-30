@@ -6,6 +6,150 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.14 — The EZONE 100 2025
+
+**Date:** 2026-11-30
+**Base:** v1.13 (the Pure Drive 2025)
+**Status:** data release with a visible change: the second of the common rackets. The Yonex
+EZONE 100 2025 joins with its frame profile, a pairing for each of the 82 strings and hybrids,
+and seven gut setups. The owner's calls, 2026-11-30:
+- the EZONE was picked as the next racket: the only candidate whose rated range takes every
+  tension the rule gives;
+- the profile was approved as drafted, before any note was written;
+- the notes were approved after a sample of five.
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The racket
+
+- **In `racquets.json`:** `ezone1002025`, Yonex EZONE 100 2025, 100 sq in, 16×19, 68 RA
+  (Tennis Warehouse's strung figure). It comes last in the file, so a first visit still opens on
+  the Regna 100. The menu lists it first under Yonex (models A–Z).
+- **The profile:** four hands-on reviews, and Yonex's own pages for construction and specs only.
+  Specs: 318 g strung, 4 pts HL, swingweight 315, beam 24.5/26.5/23 mm. Construction: the
+  Isometric head (longer and wider at the top), the tapered inner frame, Minolon (a silk layer
+  in the shaft), the Vibration Dampening Mesh in the handle, 2G-Namd Speed; made in Japan.
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| EZONE 100 2025 | damped | high | medium | high | medium | medium | medium | 6 |
+
+- **The closest calls:** comfort is "medium", not "high": two reviews make it a highlight, but
+  one warns that the firm layup may still bother a sore arm, and "high" on the Regna means easy
+  even on a tendinitis-prone arm. Feel is "damped" on three reviews' reading (plush, cushioned,
+  a little muted); one reads it as crisp.
+
+## Tensions
+
+- **The rule** gives an offset of 0: the same 16×19 and head size as the Regna, and
+  (68 − 65) / 7 rounds to 0. Every tension is the Regna's.
+- **No cap:** Yonex rates the frame 45–60 lb (20–27 kg), and all 89 items (82 pairings, 7 gut
+  setups) fall inside it. No item is capped and none is "max".
+- **The candidates' ranges**, checked against the rule before the pick (for the Still open list
+  below): the Pure Aero 2026 (21–25 kg) would cap 11 items at 25; the Pro Staff 97 v15
+  (23–27), Blade 98 v10 and Speed MP 2026 (22–26) would start 42 ranges below their rated
+  minimum; the Clash 100 v3 (23–27, offset −2) would put 48 items wholly below it.
+
+## Notes
+
+- **82 pairings and 7 gut notes**, written to the note order with the profile as step 2: 45–63
+  words, median 60. A sample of five was approved first, then all 89.
+- **The texts:** as for the Pure Drive, the band is stated in kilograms, a disputed stiffness
+  gets no figure, and no reviewer or player is named. The frame's damping, its flat launch and
+  the tapered hoop's pocketing carry the profile into the notes.
+
+## Natural gut
+
+- **The Regna's seven setups**, at the Regna's tensions, with new notes.
+- **Ratings set for this frame** from its profile against the Regna's: power as the Pure
+  Drive's (both high on the same 16×19); spin a little above the Regna's and below the Pure
+  Drive's, since the EZONE launches flatter; comfort and gut protection between the two, a frame
+  as stiff as the Pure Drive but damped. Seven rating words differ from the Regna's (three power,
+  four comfort); the feel labels are the Regna's.
+
+## Tests
+
+- **The round trip** sets the EZONE aside as well (`ADDED_RACQUETS`: its racket, 82 pairings and
+  7 gut setups).
+- **Ten rackets:** the data's five plus five placeholders; the EZONE placeholder is gone, and the
+  test's menu click and compare steps use the real one.
+- **Counts:** five rackets in the menu and in search, 35 gut setups.
+
+## Baselines updated
+
+Approved with screenshots on 2026-11-30, then `--update-snapshots=all`:
+
+- **New:** one pixel view, "EZONE 100 2025" (at both sizes), and two DOM scenarios, "EZONE 100
+  2025, Toroline" and "EZONE 100 2025, Natural gut". That makes 20 views and 30 scenarios.
+- **Changed:** the racket menu, which lists the EZONE first under Yonex: the "racket menu open"
+  view at both sizes and its DOM scenario (one option added). No other view changed. Five views
+  differed only below the per-pixel threshold and were restored.
+
+---
+
+## Data corrections
+
+None: the racket is new.
+
+## Flags left open
+
+Since v1.13, plus these:
+
+- **EZONE swingweight:** 316 at Tennis.com, 315 at Tennis Warehouse, Tennisnerd and
+  TennisCompanion. Kept 315.
+- **EZONE beam:** Tennis.com lists 23.8/24.5/19.5 mm, against Yonex's 24.5/26.5/23, which
+  three reviews also give. Kept Yonex's.
+- **EZONE power:** the spec listing says "Low-Medium", against "high" in every playtest. The word
+  rests on the playtests.
+- **EZONE feel:** TennisCompanion finds it crisp; the other three plush, cushioned or a little
+  muted. Kept "damped".
+- **EZONE launch:** TennisCompanion finds it slightly higher; the other three flat or lower. Kept
+  "medium".
+- **EZONE stability:** Tennis.com calls it remarkably stable; one Tennis Warehouse tester wanted
+  weight in the hoop, and TennisCompanion finds heavy pace pushes it around. Kept "medium".
+- **EZONE comfort:** Tennis Warehouse and Tennisnerd make comfort a highlight; Tennis.com warns
+  about the firm layup for a sore arm, and TennisCompanion calls it respectable, not plush. Kept
+  "medium". One Tennisnerd reader's wrist and shoulder pain is a single report and was not used.
+
+## Verification
+
+`npm run check` passes: 387 Vitest tests (the tests above changed, none were added), and the
+browser suite, 73 passed and 31 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes and the
+  two added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the Pure Drive and the EZONE at its
+  next `npm run build:ios`.
+
+## File size
+
+| | v1.13 | v1.14 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 406,837 | 455,574 | +48,737 |
+| gzip | 89,646 | 94,538 | +4,892 bytes |
+
+All of it is the EZONE's data: 38,934 bytes of pairings, 5,083 of gut setups and 4,721 of racket
+and profile. Its notes share much of their wording with the Pure Drive's, so the page grows by
+less gzipped than the Pure Drive's did.
+
+## Still open
+
+Unchanged from v1.13, except:
+
+- **Common rackets:** the EZONE 100 2025 is done. Five remain, one per release, each with its
+  profile shown first, then a sample of five notes: Pure Aero 2026 (offset 0, 11 items capped at
+  25), Pro Staff 97 v15 (0), Blade 98 v10 (−1), Speed MP 2026 (−1), Clash 100 v3 (−2).
+- **A minimum tension:** the rule caps tensions at the maker's maximum but says nothing of the
+  minimum. The Pro Staff, Blade and Speed would start 42 ranges below theirs, the Clash 48 items
+  wholly below; the owner decides before those frames.
+- **The three rackets' notes:** still to be revised against the profiles, a sample of five
+  first.
+- **New flags:** above.
+
+---
+
 # v1.13 — The Pure Drive 2025
 
 **Date:** 2026-11-25

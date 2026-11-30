@@ -118,6 +118,13 @@
             <div aria-labelledby="rpick-card-g2" class="rpick-group" role="group">
               <div class="rpick-brand" id="rpick-card-g2">
                 "Yonex"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="ezone1002025" id="rpick-card-ezone1002025" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "EZONE 100 2025"
+                <span class="rpick-spec">
+                  "68 RA · 16×19 · 100 sq in"
               <div aria-selected="false" class="rpick-option" data-rpick-value="percept" id="rpick-card-percept" role="option">
                 <span aria-hidden="true" class="rpick-check">
                   "✓"

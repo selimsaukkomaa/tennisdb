@@ -73,6 +73,15 @@ const SCENARIOS: Scenario[] = [
     name: 'Pure Drive 2025, Natural gut',
     steps: [...racquet('puredrive2025'), '#btn-gut'],
   },
+  // the EZONE 100 2025 (v1.14): the Regna's tensions with its own notes, and its own gut ratings
+  {
+    name: 'EZONE 100 2025, Toroline',
+    steps: racquet('ezone1002025'),
+  },
+  {
+    name: 'EZONE 100 2025, Natural gut',
+    steps: [...racquet('ezone1002025'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

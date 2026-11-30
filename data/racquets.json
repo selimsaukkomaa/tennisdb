@@ -748,5 +748,218 @@
         }
       ]
     }
+  },
+  {
+    "id": "ezone1002025",
+    "brand": "Yonex",
+    "model": "EZONE 100 2025",
+    "headSizeSqIn": 100,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 68,
+    "profile": {
+      "edition": "The 2025 model, the 8th generation.",
+      "summary": "Thick-beam 100 (24.5/26.5/23 mm) in high-modulus graphite with carbon nanotubes, stiff at 68 RA, with a silk layer in the shaft and a mesh in the handle to filter vibration. Head-light at 318 g strung and quick to swing. Power comes easily on a flat, deep line with plenty of spin, contact is cushioned for a stiff frame, and heavy pace finds its light build.",
+      "construction": [
+        {
+          "name": "Isometric head",
+          "text": "A squarer head, longer at the top, for a larger sweet spot; the top of the hoop is widened for power and forgiveness.",
+          "sources": [
+            "yonex-tech-2025",
+            "tenniscom-2025",
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscompanion-2026"
+          ]
+        },
+        {
+          "name": "Tapered inner frame",
+          "text": "The inside of the hoop is cut back so the frame bends more at impact and holds the ball longer on the strings.",
+          "sources": [
+            "yonex-tech-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2026"
+          ]
+        },
+        {
+          "name": "Minolon",
+          "text": "A fine, net-like layer of silk threads between the carbon layers of the shaft, to soften the response.",
+          "sources": [
+            "yonex-tech-2025",
+            "tenniscom-2025",
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscompanion-2026"
+          ]
+        },
+        {
+          "name": "Vibration Dampening Mesh",
+          "text": "A mesh wrapped round the graphite in the handle, to filter vibration before it reaches the hand.",
+          "sources": [
+            "yonex-tech-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2026"
+          ]
+        },
+        {
+          "name": "2G-Namd Speed",
+          "text": "High-modulus graphite fibres bound with carbon nanotubes, for flex with a quick snapback.",
+          "sources": [
+            "yonex-tech-2025",
+            "yonex-ez100-2025",
+            "tennisnerd-2025"
+          ]
+        },
+        {
+          "name": "Made in Japan",
+          "text": "The frame is made in Japan.",
+          "sources": [
+            "yonex-ez100-2025"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 318,
+        "balancePtsHL": 4,
+        "swingweight": 315,
+        "beamMm": [
+          24.5,
+          26.5,
+          23
+        ],
+        "sources": [
+          "tw-2025",
+          "tennisnerd-2025",
+          "tenniscompanion-2026",
+          "yonex-ez100-2025"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "damped",
+          "basis": "Plush and cushioned for a stiff frame; the damping mutes the feedback a little without leaving contact remote.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2025"
+          ]
+        },
+        "power": {
+          "word": "high",
+          "basis": "Easy pace and depth, on serve above all; the ball sits briefly in the strings before it leaves.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2026"
+          ]
+        },
+        "launch": {
+          "word": "medium",
+          "basis": "A flat, penetrating ball that drives deep rather than looping high.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025"
+          ]
+        },
+        "spin": {
+          "word": "high",
+          "basis": "Plenty of topspin and kick from the open 16×19, easy to reach from the baseline, without the loop of a spin-first frame.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2026",
+            "tennisnerd-2025"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Twists little on off-centre hits, but at 318 g heavy pace can push it around, at the net above all.",
+          "sources": [
+            "tenniscompanion-2026",
+            "tenniscom-2025",
+            "tw-2025",
+            "tennisnerd-2025"
+          ]
+        },
+        "comfort": {
+          "word": "medium",
+          "basis": "Arm-friendly for a stiff frame: vibration is filtered and mis-hits don't jar. A firm full poly bed or a sore arm still finds the stiffness.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2026"
+          ]
+        },
+        "control": {
+          "word": "medium",
+          "basis": "Predictable and repeatable at moderate pace; big, flat swings turn streaky, and a control string or bigger targets keep the ball in.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2026",
+            "tennisnerd-2025"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2025",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "EZONE 100 (2025) review",
+          "author": "Jason, Brittany, Alex, Luca",
+          "date": "2025-02",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/EZ10BBreview.html"
+        },
+        {
+          "id": "tennisnerd-2025",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "EZONE 100 review (2025)",
+          "author": "Jonas Eriksson",
+          "date": "2025-01-27",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/yonex-ezone-100-review-2025/44284"
+        },
+        {
+          "id": "tenniscom-2025",
+          "kind": "review",
+          "publisher": "Tennis.com",
+          "title": "EZONE 100 review",
+          "author": "Jon Levey",
+          "date": "2025-04-20",
+          "url": "https://www.tennis.com/news/articles/racquet-review-yonex-ezone-100"
+        },
+        {
+          "id": "tenniscompanion-2026",
+          "kind": "review",
+          "publisher": "TennisCompanion",
+          "title": "Yonex EZONE 100 review (2025)",
+          "author": "Jon Crim",
+          "date": "2026-07-27",
+          "url": "https://tenniscompanion.org/2025-yonex-ezone-100/"
+        },
+        {
+          "id": "yonex-tech-2025",
+          "kind": "article",
+          "publisher": "Yonex",
+          "title": "EZONE: Play full power",
+          "date": "2025",
+          "url": "https://www.yonex.com/ezone2025"
+        },
+        {
+          "id": "yonex-ez100-2025",
+          "kind": "article",
+          "publisher": "Yonex",
+          "title": "EZONE 100",
+          "date": "2025",
+          "url": "https://www.yonex.com/tennis/racquets/ezone/ez100"
+        }
+      ]
+    }
   }
 ]

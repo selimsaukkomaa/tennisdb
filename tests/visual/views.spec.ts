@@ -46,6 +46,8 @@ const VIEWS: View[] = [
   { name: 'Pro Tour 630', clicks: racquet('headpt630') },
   // The first racket beyond the owner's three (v1.13): Toroline shows all four tension kinds.
   { name: 'Pure Drive 2025', clicks: racquet('puredrive2025') },
+  // The second (v1.14): a Yonex beside the owner's two, at the Regna's tensions.
+  { name: 'EZONE 100 2025', clicks: racquet('ezone1002025') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

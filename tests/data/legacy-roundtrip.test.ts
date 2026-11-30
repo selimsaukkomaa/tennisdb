@@ -17,6 +17,7 @@
 // in the 67 Regna notes that cite it, applied after the other text edits.
 // v1.13 adds the Pure Drive 2025, a racket v0.990 never had: it is set aside with its 82
 // pairings and 7 gut pairings before the conversion (ADDED_RACQUETS), and nothing else is.
+// v1.14 adds the EZONE 100 2025 the same way.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
@@ -51,7 +52,10 @@ const legacyJson = legacyHtml.match(
 )![1]!;
 
 /** Rackets added since v0.990, with how many pairings and gut pairings each brought. */
-const ADDED_RACQUETS = [{ id: 'puredrive2025', pairings: 82, gutHybrids: 7 }] as const;
+const ADDED_RACQUETS = [
+  { id: 'puredrive2025', pairings: 82, gutHybrids: 7 },
+  { id: 'ezone1002025', pairings: 82, gutHybrids: 7 },
+] as const;
 
 /** The data without the rackets added since v0.990; asserts each took exactly its own. */
 function withoutAdded(db: TennisDb): TennisDb {

@@ -3,8 +3,9 @@
 // racquet-dependent part of the UI picks them up. v1.8 to v1.9 tested a fourth racquet; since
 // v1.10, when the UI was made ready for about ten, it tests ten: the data's racquets plus
 // placeholders, each strung as in the Regna. Their names are the common frames proposed for the
-// data; their specs are made up for the test. Since v1.13 the Pure Drive is real (the data's
-// four plus six placeholders), and it has gut pairings where the placeholders have none.
+// data; their specs are made up for the test. Since v1.13 the Pure Drive is real, and since
+// v1.14 the EZONE 100 (the data's five plus five placeholders); they have gut pairings where the
+// placeholders have none.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { beforeAll, describe, expect, test } from 'vitest';
@@ -35,10 +36,9 @@ const PLACEHOLDERS: Racquet[] = [
   frame('test-blade-98', 'Wilson', 'Blade 98', 98, 62),
   frame('test-clash-100', 'Wilson', 'Clash 100', 100, 55),
   frame('test-pro-staff-97', 'Wilson', 'Pro Staff 97', 97, 66),
-  frame('test-ezone-100', 'Yonex', 'EZONE 100', 100, 65),
 ];
 
-/** The data plus six racquets, every item strung in each as in the Regna; no gut pairings. */
+/** The data plus five racquets, every item strung in each as in the Regna; no gut pairings. */
 function withTenRackets(): TennisDb {
   const base = assembleDb();
   const regna = base.pairings.filter((p) => p.racquetId === 'regna');
@@ -101,7 +101,7 @@ describe('ten racquets from data alone', () => {
       '  Clash 100 · 55 RA · 16×19 · 100 sq in',
       '  Pro Staff 97 · 66 RA · 16×19 · 97 sq in',
       'Yonex',
-      '  EZONE 100 · 65 RA · 16×19 · 100 sq in',
+      '  EZONE 100 2025 · 68 RA · 16×19 · 100 sq in',
       '  Percept 100D · 66 RA · 18×19 · 100 sq in',
       '✓ Regna 100 · 65 RA · 16×19 · 100 sq in',
     ]);
@@ -142,11 +142,11 @@ describe('ten racquets from data alone', () => {
     toggle.click();
     expect(root.classList.contains('rpick-open')).toBe(true);
     expect(toggle.getAttribute('aria-expanded')).toBe('true');
-    click('#rpick-card-test-ezone-100');
+    click('#rpick-card-ezone1002025');
     expect(root.classList.contains('rpick-open')).toBe(false);
     expect(toggle.getAttribute('aria-expanded')).toBe('false');
-    expect($('#selector .sel-racquet').textContent).toBe('EZONE 100');
-    expect($('#test-ezone-100-content').style.display).toBe('block');
+    expect($('#selector .sel-racquet').textContent).toBe('EZONE 100 2025');
+    expect($('#ezone1002025-content').style.display).toBe('block');
     expect(document.activeElement).toBe(toggle);
     showRacquet('regna');
   });
@@ -279,16 +279,16 @@ describe('compare', () => {
     expect($$('[data-rpick="compare"] [role="option"]')).toHaveLength(10);
     expect($('[data-rpick="compare"] [data-rpick-current]').textContent).toBe('Pro Staff 97');
     click('[data-rpick="compare"] [data-rpick-toggle]');
-    click('#rpick-compare-test-ezone-100');
-    expect($('[data-rpick="compare"] [data-rpick-current]').textContent).toBe('EZONE 100');
+    click('#rpick-compare-ezone1002025');
+    expect($('[data-rpick="compare"] [data-rpick-current]').textContent).toBe('EZONE 100 2025');
     // The modal draws the menu again; focus goes back to its new button.
     expect(document.activeElement).toBe($('[data-rpick="compare"] [data-rpick-toggle]'));
     // The page behind keeps its racquet.
     expect($('#selector .sel-racquet').textContent).toBe('Pro Staff 97');
     const tensions = $$('.cmp-cell-tension').map((c) => c.textContent);
     expect(tensions).toEqual([
-      tensionLabel(pairingIn(db, 'toroline-o-toro-tour', 'test-ezone-100').tension),
-      tensionLabel(pairingIn(db, 'toroline-caviar', 'test-ezone-100').tension),
+      tensionLabel(pairingIn(db, 'toroline-o-toro-tour', 'ezone1002025').tension),
+      tensionLabel(pairingIn(db, 'toroline-caviar', 'ezone1002025').tension),
     ]);
     click('#compare-modal-close');
     click('#compare-clear');
