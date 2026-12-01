@@ -50,6 +50,8 @@ const VIEWS: View[] = [
   { name: 'EZONE 100 2025', clicks: racquet('ezone1002025') },
   // The third (v1.15): the Regna's tensions capped at Babolat's 25 kg maximum.
   { name: 'Pure Aero 2026', clicks: racquet('pureaero2026') },
+  // The fourth (v1.16): the first Wilson, at the Regna's tensions under a 26 kg maximum.
+  { name: 'Pro Staff 97 Classic', clicks: racquet('prostaff97classic') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

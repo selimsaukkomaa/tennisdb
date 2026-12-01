@@ -1135,5 +1135,201 @@
         }
       ]
     }
+  },
+  {
+    "id": "prostaff97classic",
+    "brand": "Wilson",
+    "model": "Pro Staff 97 Classic",
+    "headSizeSqIn": 97,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 66,
+    "profile": {
+      "edition": "The 2026 model, the 15th generation: the v14 frame (2023) in a black design that recalls the original Pro Staff.",
+      "summary": "Thin-beam 97 (21.5 mm throughout) in braided graphite with aramid, 66 RA, with a layup that moves the flex into the shaft and a 16×19 spaced closer in the centre. Heavy and head-light at 332 g strung. Contact is solid and clean and the ball flies flat and penetrating; little power comes free, but a full, clean swing finds precision and stability.",
+      "construction": [
+        {
+          "name": "Paradigm Bending",
+          "text": "A carbon layup that moves more of the flex into the shaft and keeps the hoop firmer, for feel without losing stability.",
+          "sources": [
+            "wilson-ps97c-2026",
+            "tw-ps97c-2026",
+            "tennisnerd-2023",
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "Braid 45",
+          "text": "Double-braided fibres laid at 45° flex a little at impact, for longer dwell and more pocketing while the frame stays stable.",
+          "sources": [
+            "wilson-ps97c-2026",
+            "tw-ps97c-2026",
+            "tennisnerd-2023",
+            "tennisexpress-2026",
+            "tennishead-2023"
+          ]
+        },
+        {
+          "name": "Aramid fibres",
+          "text": "Aramid woven into the graphite, the fibre that gave the original Pro Staff 85 its feel.",
+          "sources": [
+            "tw-ps97c-2026",
+            "tennisnerd-2023",
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "String Mapping",
+          "text": "A 16×19 with its strings set closer in the centre, for a more even, precise response.",
+          "sources": [
+            "wilson-ps97c-2026",
+            "tennisexpress-2026",
+            "tenniscompanion-2025"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 332,
+        "balancePtsHL": 7,
+        "swingweight": 325,
+        "beamMm": [
+          21.5
+        ],
+        "sources": [
+          "tw-ps97c-2026",
+          "tenniscompanion-2025",
+          "tennisnerd-2023",
+          "tennisexpress-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "crisp",
+          "basis": "Solid, clean and direct at contact, firm but never harsh; a touch softer than earlier Pro Staffs.",
+          "sources": [
+            "tw-2023",
+            "tenniscompanion-2025",
+            "tennisnerd-2023"
+          ]
+        },
+        "power": {
+          "word": "low-medium",
+          "basis": "Little free power: pace comes from a full swing and the frame's mass, which drives a heavy, penetrating ball; serves need racket-head speed.",
+          "sources": [
+            "tw-2023",
+            "tenniscompanion-2025",
+            "tennisnerd-2023"
+          ]
+        },
+        "launch": {
+          "word": "low",
+          "basis": "A flat, penetrating flight; topspin shapes the ball only with a full brush, and slices stay low over the net.",
+          "sources": [
+            "tenniscompanion-2025",
+            "tw-2023"
+          ]
+        },
+        "spin": {
+          "word": "medium",
+          "basis": "Spin follows the swing rather than the frame: good bite on slice and kick serves, measured topspin next to spin frames.",
+          "sources": [
+            "tw-2023",
+            "tenniscompanion-2025"
+          ]
+        },
+        "stability": {
+          "word": "high",
+          "basis": "Steady against heavy pace and on off-centre hits, with plow-through on returns and volleys from its mass and swingweight.",
+          "sources": [
+            "tw-2023",
+            "tenniscompanion-2025",
+            "tennishead-2023"
+          ]
+        },
+        "comfort": {
+          "word": "medium",
+          "basis": "Firm but not harsh: little shock or vibration for its stiffness, though the weight can tire an arm new to it.",
+          "sources": [
+            "tenniscompanion-2025",
+            "tw-2023",
+            "tennisnerd-2023"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Precise and predictable with a clean, full swing, easy to aim at small targets; the small sweet spot punishes late or off-centre contact.",
+          "sources": [
+            "tw-2023",
+            "tenniscompanion-2025",
+            "tennisnerd-2023"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2023",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Pro Staff 97 Classic review",
+          "author": "Chris, Michelle, Troy, Mark",
+          "date": "2023-04",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WPS97Creview.html"
+        },
+        {
+          "id": "tenniscompanion-2025",
+          "kind": "review",
+          "publisher": "TennisCompanion",
+          "title": "Wilson Pro Staff 97 v14 review & test",
+          "author": "Jon Crim",
+          "date": "2025-10-16",
+          "url": "https://tenniscompanion.org/wilson-pro-staff-97-v14/"
+        },
+        {
+          "id": "tennisnerd-2023",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Wilson Pro Staff 97 V14 review",
+          "author": "Jonas Eriksson",
+          "date": "2023-03-06",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-pro-staff-97-v14-review/30907"
+        },
+        {
+          "id": "tennishead-2023",
+          "kind": "review",
+          "publisher": "Tennishead",
+          "title": "Wilson Pro Staff V14 (2023) review",
+          "author": "Tim Farthing",
+          "date": "2023-03-31",
+          "url": "https://tennishead.net/wilson-pro-staff-v14-review/"
+        },
+        {
+          "id": "tw-ps97c-2026",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Wilson Pro Staff 97 Classic",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Wilson_Pro_Staff_97_Classic/descpageRCWILSON-WPS97C.html"
+        },
+        {
+          "id": "wilson-ps97c-2026",
+          "kind": "article",
+          "publisher": "Wilson",
+          "title": "Pro Staff 97 Classic Tennis Racket",
+          "date": "2026",
+          "url": "https://www.wilson.com/en-us/products/pro-staff-97-classic-tennis-racket-wr20130"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "article",
+          "publisher": "Tennis Express",
+          "title": "2026 Wilson Pro Staff Classic review",
+          "author": "Samuel Spencer",
+          "date": "2026-01-15",
+          "url": "https://tennisexpress.com/blogs/news/2026-wilson-pro-staff-classic-review"
+        }
+      ]
+    }
   }
 ]

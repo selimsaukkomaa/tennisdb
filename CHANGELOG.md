@@ -6,6 +6,187 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.16 — The Pro Staff 97 Classic
+
+**Date:** 2026-12-01
+**Base:** v1.15 (the Pure Aero 2026)
+**Status:** data release. The fourth of the common rackets, and the first Wilson: the Pro
+Staff 97 Classic joins with its frame profile, a pairing for each of the 82 strings and
+hybrids, and seven gut setups. The owner's calls, 2026-12-01:
+- the maker's minimum tension does not floor a new frame's tensions (below);
+- the Pro Staff 97 "v15" was picked as the next racket, under Wilson's name for it, the Pro
+  Staff 97 Classic;
+- the profile was approved as drafted, before any note was written;
+- the maximum tension was read as 26 kg;
+- the notes were approved after a sample of five, then all 89 with the screens.
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The minimum tension
+
+The owner's call, 2026-12-01, chosen from four options (no floor; no floor, with a clause in the
+note; a floor at the minimum, with a new "min" kind; a floor 2 kg below it). The tension rule
+caps a new frame's tensions at the maker's maximum. It does not floor them at the minimum: the
+maximum guards the frame, while stringing below the minimum doesn't harm it and is common with
+polyester. A floor would also flatten the spread between strings: on the Clash 100 v3, 73 of
+the 89 items would read "min 23".
+- **A tension below the minimum** stays as the rule gives it.
+- **Its note** gives the band as it is and doesn't mention the minimum.
+- **The changelog** counts the items below it, frame by frame. For the Pro Staff the count is 0
+  (below).
+- **CLAUDE.md** records the rule under "Content (a new frame's tensions and gut)".
+
+## The racket
+
+- **In `racquets.json`:** `prostaff97classic`, Wilson Pro Staff 97 Classic, 97 sq in, 16×19,
+  66 RA (the figure most listings give). It comes last in the file, so a first visit still
+  opens on the Regna 100. The menu gains a Wilson group, between Head and Yonex.
+- **Which frame:** the 2026 model, the 15th generation, is the v14 frame (2023) in a new black
+  design. Tennis Warehouse calls it a cosmetic-only update, and Tennis Express says the layup is
+  the same. The hands-on reviews of the v14 therefore describe this frame, as the Regna V2's do
+  the V3.
+- **The profile:** four hands-on reviews of the v14 (Tennis Warehouse, four testers;
+  TennisCompanion; Tennisnerd; Tennishead), and three articles for construction and specs only:
+  Wilson's product page, Tennis Warehouse's product page and Tennis Express's review of the
+  Classic. Specs: 332 g strung, 7 pts HL, swingweight 325, beam 21.5 mm throughout.
+  Construction: Paradigm Bending (a layup that moves the flex into the shaft), Braid 45, aramid
+  fibres in the graphite, String Mapping (a 16×19 spaced closer in the centre).
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Pro Staff 97 Classic | crisp | low-medium | low | medium | high | medium | high | 7 |
+
+- **One word changed after approval:** the feel line read "Solid, clean and connected at
+  contact". "Connected" is retired vocabulary (a rule since v0.989), so it reads "Solid, clean
+  and direct at contact". The owner was told with the notes review.
+- **Not used:** iq.tennis, a database page with no hitting; Tennis Gear Guide's review of the
+  Classic, which mixes its own testing with others' reports and gives 64 RA.
+
+## Tensions
+
+- **The rule** gives an offset of 0. The 97 head makes the 16×19 a little denser than the
+  Regna's (−0.36), and (66 − 65) / 7 adds 0.14; −0.21 rounds to 0. It would stay 0 for any RA
+  from 64 to 68.
+- **The cap:** Tennis Warehouse and Tennis Express rate the Classic 47–57 lb; Wilson's page gives
+  no range. 57 lb is 25.9 kg, read as 26 kg (the owner's call, as Wilson converts it). The
+  Regna's highest tension is 26, so nothing is capped: all 89 items (82 pairings, 7 gut setups)
+  take the Regna's tensions unchanged.
+- **The minimum:** 47 lb is 21.3 kg. Nothing falls below 21: the lowest band is Soldier's
+  21–23.
+
+## Notes
+
+- **82 pairings and 7 gut notes**, written to the note order with the profile as step 2: 47–63
+  words, median 61. A sample of five was approved first, then all 89.
+- **The texts:** as for the three rackets before it, the band is stated in kilograms, a
+  disputed stiffness gets no figure, and no reviewer or player is named. The frame is "firm" at
+  66 RA and "low-powered". Its crisp contact, the flexing shaft, the flat, penetrating flight
+  and the compact 16×19 carry the profile into the notes. Soft and powerful strings supply "the
+  pace the frame holds back"; firm ones leave it to the swing.
+
+## Natural gut
+
+- **The Regna's seven setups**, at the Regna's tensions, with new notes.
+- **Ratings set for this frame** from its profile against the Regna's, checked against the
+  Percept 100D. The owner's own ratings there are for a frame with the Pro Staff's words: crisp,
+  66 RA, low-medium power, medium comfort.
+  - **Power:** the Regna's minus 4, low-medium against medium-high. The Percept's like setups
+    sit 0–2 below the Regna's, strung about 1 kg looser.
+  - **Spin:** minus 2. Both frames are medium, but the 97 head has its centre strings closer.
+  - **Comfort:** minus 2, medium against high. The Percept's sit 0–2 below, and 332 g strung
+    absorbs more than the Pure Aero's 300 g.
+  - **Gut protection:** minus 1. The frame is a little firmer than the Regna (66 against 65 RA,
+    crisp against neutral), and the closer centre spacing moves the mains less.
+- **Six rating words differ** from the Regna's: three power, two spin, one comfort. The feel
+  labels are the Regna's, each checked against the profile.
+
+## Tests
+
+- **The round trip** sets the Pro Staff aside as well (`ADDED_RACQUETS`: its racket, 82
+  pairings and 7 gut setups).
+- **Ten rackets:** the data's seven plus three placeholders. The Pro Staff placeholder is gone:
+  the menu lists the real one under Wilson, the compare checks (a page built after the
+  selection, the modal opening on the racket on screen) use it, and so does search's gut check.
+- **Counts:** seven rackets in the menu and in search, a Wilson group in `racquetGroups`, 49 gut
+  setups.
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-01, then `--update-snapshots=all`:
+
+- **New:** one pixel view, "Pro Staff 97 Classic" (at both sizes), and two DOM scenarios, "Pro
+  Staff 97 Classic, Toroline" and "Pro Staff 97 Classic, Natural gut". That makes 22 views and
+  34 scenarios.
+- **Changed:** the racket menu, which gains the Wilson group: the "racket menu open" view at both
+  sizes and its DOM scenario (one group, one option). Seven views differed only below the
+  per-pixel threshold and were restored.
+
+---
+
+## Data corrections
+
+None: the racket is new.
+
+## Flags left open
+
+Since v1.15, plus these:
+
+- **Pro Staff name:** Wilson sells it as the Pro Staff 97 Classic; retailers and players call it
+  the v15. The app uses Wilson's name.
+- **Pro Staff reviews:** all four hands-on reviews tested the v14 (2023). They are used on the
+  word of Tennis Warehouse and Tennis Express that the Classic changes only the cosmetics.
+- **Pro Staff composition:** Wilson's page says "100% Carbon"; Tennis Warehouse, Tennisnerd and
+  Tennis Express name aramid fibres in the graphite. The profile follows the three.
+- **Pro Staff swingweight:** 325 (Tennis Warehouse's lab and TennisCompanion); Tennis Express
+  gives 328, Tennisnerd's spec table 332 and his demo frame 322. Kept 325.
+- **Pro Staff strung weight:** Wilson gives 330 g, Tennis Warehouse 332. Kept 332.
+- **Pro Staff tension range:** 47–57 lb for the Classic (Tennis Warehouse, Tennis Express);
+  Tennisnerd's table gives 50–60 lb (22–27 kg) for the v14; Wilson's page gives none. The cap
+  uses 57 lb, read as 26 kg. With the v14's 60 lb nothing would change. Its 50 lb minimum is
+  22.7 kg: 42 items start below 23 kg, one below 22.
+- **Pro Staff feel:** Tennisnerd finds it more damped than the v13; the other reviews read it as
+  solid, clean and firm. Kept "crisp".
+- **Pro Staff power:** Tennis Warehouse's spec listing says "Low"; one Tennishead tester found a
+  lot of power, likely in the 100 tested beside it. Kept "low-medium".
+- **Pro Staff spin:** Tennis Warehouse's testers found topspin easy to find; TennisCompanion
+  calls it modest. Kept "medium".
+- **Pro Staff control:** one Tennishead tester found it hard to control; the others precise.
+  Kept "high".
+
+## Verification
+
+`npm run check` passes: 388 Vitest tests (the tests above changed; none added), and the browser
+suite, 81 passed and 35 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes and the
+  four added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the four new rackets at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.15 | v1.16 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 505,157 | 555,124 | +49,967 |
+| gzip | 99,549 | 104,123 | +4,574 bytes |
+
+All of it is the Pro Staff's data: 39,892 bytes of pairings, 5,213 of gut setups and 4,863 of
+racket and profile.
+
+## Still open
+
+Unchanged from v1.15, except:
+
+- **Common rackets:** the Pro Staff 97 Classic is done. Three remain, one per release, each with
+  its profile shown first, then a sample of five notes: Blade 98 v10 (−1), Speed MP 2026 (−1),
+  Clash 100 v3 (−2). Their items below the maker's minimum (42, 42 and 88 by the earlier survey)
+  are recounted with each profile's rated range.
+- **A minimum tension:** decided (above).
+
+---
+
 # v1.15 — The Pure Aero 2026
 
 **Date:** 2026-12-01

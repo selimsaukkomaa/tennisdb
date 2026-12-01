@@ -66,6 +66,17 @@
     "note": "Firm hexagonal co-poly, 1.10 kg/mm. In the firm 66 RA hoop the bed stays firm and the feedback crisp; the flax handle filters the buzz but not the shock. Short dwell and a low, penetrating launch that flattens the frame's moderate one; hex bite plus snapback in the spin-grommet 16×19. 22–24 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
   },
   {
+    "itemId": "toroline-o-toro-tour",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Firm hexagonal co-poly, 1.10 kg/mm. In the firm 66 RA hoop the bed stays firm and the contact crisp; the flexing shaft softens the feel but not the shock. Short dwell and a low, penetrating launch on top of the frame's flat one; hex bite plus snapback in the compact 16×19. 22–24 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
+  },
+  {
     "itemId": "toroline-caviar",
     "itemKind": "string",
     "racquetId": "regna",
@@ -130,6 +141,17 @@
       "maxKg": 24
     },
     "note": "Firm hex co-poly, 1.00 kg/mm, with low power and a narrow launch window. In the firm, powerful 66 RA frame it reins in the pace and keeps the ball low; the flax handle filters the buzz. Short dwell, crisp feedback, hex bite plus snapback through the spin grommets, long tension hold. 22–24 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
+  },
+  {
+    "itemId": "toroline-caviar",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Firm hex co-poly, 1.00 kg/mm, with low power and a narrow launch window. In the firm, low-powered 66 RA frame the two make a very controlled bed and a low ball, pace left to the swing. Short dwell, crisp feedback, hex bite plus snapback in the compact 16×19, long tension hold. 22–24 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
   },
   {
     "itemId": "toroline-vamos",
@@ -198,6 +220,17 @@
     "note": "Hexagonal co-poly on the A5 polymer, medium in stiffness, built for a higher launch than its round base. In the firm 66 RA frame that lift adds to the frame's moderate trajectory for a higher, deep ball; feedback is crisp. Hex bite plus snapback in the spin-grommet 16×19. 22–24 kg; single gauge 1.23. Full bed or mains."
   },
   {
+    "itemId": "toroline-vamos",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly on the A5 polymer, medium in stiffness, built for a higher launch than its round base. In the firm 66 RA frame that lift offsets the frame's flat, penetrating flight for a mid-height, deep ball; contact stays crisp. Hex bite plus snapback in the compact 16×19. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
     "itemId": "toroline-cash",
     "itemKind": "string",
     "racquetId": "regna",
@@ -262,6 +295,17 @@
       "maxKg": 24
     },
     "note": "Firm round co-poly with a control-oriented response and strong tension hold. In the firm, powerful 66 RA frame it checks the pace and flattens the moderate launch; the flax handle filters vibration and leaves the feedback crisp. Spin comes from snapback in the spin-grommet 16×19, with no edges to bite. 22–24 kg; single gauge 1.25. Full bed or crosses."
+  },
+  {
+    "itemId": "toroline-cash",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Firm round co-poly with a control-oriented response and strong tension hold. In the firm, low-powered 66 RA frame it adds little pace and keeps the flight flat and low; the flexing shaft eases the feel and leaves the feedback crisp. Spin comes from snapback in the compact 16×19, with no edges to bite. 22–24 kg; single gauge 1.25. Full bed or crosses."
   },
   {
     "itemId": "toroline-a5",
@@ -330,6 +374,17 @@
     "note": "Round co-poly whose spin comes from snapback alone and holds up as the string ages. In the firm 66 RA frame the launch stays predictable at the frame's moderate height, with crisp, clear feedback and the buzz filtered in the handle; the spin grommets give the snapback room in the tight 16×19. Medium dwell. 23–24 kg; single gauge 1.25. Full bed or crosses."
   },
   {
+    "itemId": "toroline-a5",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 24
+    },
+    "note": "Round co-poly whose spin comes from snapback alone and holds up as the string ages. In the firm 66 RA frame the launch stays predictable along the frame's flat line, with crisp, clear feedback; the compact 16×19 gives the snapback a little less room than an open pattern. Medium dwell, stable through contact. 23–24 kg; single gauge 1.25. Full bed or crosses."
+  },
+  {
     "itemId": "toroline-a5-infrared",
     "itemKind": "string",
     "racquetId": "regna",
@@ -394,6 +449,17 @@
       "maxKg": 24
     },
     "note": "The softened 1.20 version of A5: deeper pocketing, more launch, less firmness. In the firm, powerful 66 RA frame the extra give takes the crisp edge off contact and lifts the moderate launch into a higher, deeper ball. Feedback is soft; spin is snapback in the spin-grommet 16×19. 23–24 kg; single gauge 1.20. Full bed, or crosses under a firm hex main."
+  },
+  {
+    "itemId": "toroline-a5-infrared",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 24
+    },
+    "note": "The softened 1.20 version of A5: deeper pocketing, more launch, less firmness. In the firm, low-powered 66 RA frame the extra give softens the crisp contact, adds a little pace and lifts the flat flight higher and deeper. Feedback is soft; spin is snapback in the compact 16×19. 23–24 kg; single gauge 1.20. Full bed, or crosses under a firm hex main."
   },
   {
     "itemId": "toroline-o-toro",
@@ -462,6 +528,17 @@
     "note": "Hexagonal co-poly at 0.95 kg/mm, more elastic and damped than the Tour version. In the firm 66 RA frame it adds pocketing and comfort, softens the crisp contact and lifts the moderate launch a little; feedback is quiet. Heavy spin from hex bite plus snapback in the spin-grommet 16×19. 23–25 kg; single gauge 1.23. Full bed, or mains over a slick round cross."
   },
   {
+    "itemId": "toroline-o-toro",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly at 0.95 kg/mm, more elastic and damped than the Tour version. In the firm 66 RA frame it adds pocketing and comfort, softens the crisp contact and lifts the flat flight a little; feedback is quiet. Hex bite plus snapback in the compact 16×19. 23–25 kg; single gauge 1.23. Full bed, or mains over a slick round cross."
+  },
+  {
     "itemId": "toroline-o-toro-octa",
     "itemKind": "string",
     "racquetId": "regna",
@@ -526,6 +603,17 @@
       "maxKg": 24
     },
     "note": "Octagonal take on the firm Tour formula, about 1.10 kg/mm; eight shallower edges bite a little less but hold their shape longer. In the firm 66 RA frame the ball flies lower and more penetrating than the frame's moderate line. Short dwell, crisp feedback, bite plus snapback in the spin-grommet 16×19. 22–24 kg; single gauge 1.25. Full bed or mains."
+  },
+  {
+    "itemId": "toroline-o-toro-octa",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Octagonal take on the firm Tour formula, about 1.10 kg/mm; eight shallower edges bite a little less but hold their shape longer. In the firm 66 RA frame the ball flies low and penetrating, even under the frame's flat line. Short dwell, crisp feedback, bite plus snapback in the compact 16×19. 22–24 kg; single gauge 1.25. Full bed or mains."
   },
   {
     "itemId": "toroline-o-toro-spin",
@@ -594,6 +682,17 @@
     "note": "Pentagonal co-poly, about 0.95 kg/mm, with a grippy surface and an elastic, damped feel. In the firm 66 RA frame its higher launch lifts the moderate trajectory into a heavy topspin arc; the crisp contact turns quiet, and direction is less precise than with firm hex strings. Bite plus snapback in the spin-grommet 16×19. 23–25 kg; single gauge 1.23. Full bed or mains."
   },
   {
+    "itemId": "toroline-o-toro-spin",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Pentagonal co-poly, about 0.95 kg/mm, with a grippy surface and an elastic, damped feel. In the firm 66 RA frame its higher launch lifts the flat, penetrating flight into a topspin arc; the crisp contact turns quiet, and direction is less precise than with firm hex strings. Bite plus snapback in the compact 16×19. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
     "itemId": "toroline-o-toro-snap",
     "itemKind": "string",
     "racquetId": "regna",
@@ -658,6 +757,17 @@
       "maxKg": 25
     },
     "note": "Round co-poly with an ultra-slick surface, about 0.95 kg/mm. In the firm 66 RA frame it gives a smooth, moderately damped bed and a flatter flight than the shaped O-Toros, at or below the frame's moderate line. Spin is snapback, which the spin grommets free in the tight 16×19, with little bite. 23–25 kg; single gauge 1.25. Mostly crosses under a shaped main."
+  },
+  {
+    "itemId": "toroline-o-toro-snap",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly with an ultra-slick surface, about 0.95 kg/mm. In the firm 66 RA frame it gives a smooth, moderately damped bed and the flattest flight of the O-Toros, along the frame's low line. Spin is snapback with little bite, the slick surface sliding freely in the compact 16×19. 23–25 kg; single gauge 1.25. Mostly crosses under a shaped main."
   },
   {
     "itemId": "toroline-wasabi",
@@ -726,6 +836,17 @@
     "note": "Square co-poly at 0.95–1.00 kg/mm with sharp edges and a moderately damped feel. Its contact turns plasticky in stiff frames; the firm 66 RA hoop shows it a little. Strong bite plus snapback in the spin-grommet 16×19 for high spin, at the frame's moderate height. 22–24 kg; single gauge 1.23. Full bed, or mains over a slick cross."
   },
   {
+    "itemId": "toroline-wasabi",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Square co-poly at 0.95–1.00 kg/mm with sharp edges and a moderately damped feel. Its contact turns plasticky in stiff frames; the firm 66 RA hoop shows it a little under the crisp feel. Strong bite plus snapback in the compact 16×19 for high spin, on a flat, penetrating line. 22–24 kg; single gauge 1.23. Full bed, or mains over a slick cross."
+  },
+  {
     "itemId": "toroline-toro-toro",
     "itemKind": "string",
     "racquetId": "regna",
@@ -790,6 +911,17 @@
       "maxKg": 25
     },
     "note": "Hexagonal co-poly at 0.95 kg/mm, with more pocketing and damping than the O-Toro family. In the firm 66 RA frame it gives medium dwell, takes the crisp edge off contact and lifts the moderate launch slightly. Hex bite plus snapback in the spin-grommet 16×19. 23–25 kg; 1.27 firms and steadies the bed. Full bed, mains or crosses."
+  },
+  {
+    "itemId": "toroline-toro-toro",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly at 0.95 kg/mm, with more pocketing and damping than the O-Toro family. In the firm 66 RA frame it gives medium dwell, takes the crisp edge off contact and lifts the flat flight slightly, with a little more pace. Hex bite plus snapback in the compact 16×19. 23–25 kg; 1.27 firms and steadies the bed. Full bed, mains or crosses."
   },
   {
     "itemId": "toroline-enso-pro-carbon",
@@ -857,6 +989,17 @@
     "note": "PEEK polymer at 0.90 kg/mm with a low-friction surface; carbon plays firmer than pink. As a full bed in the firm 66 RA frame it is soft and lively, lifts the moderate launch, and mutes the frame's crisp feedback. 23–25 kg, knots at 16 kg or below; gauges 1.24–1.27. Built as crosses under a firm hex main, freeing snapback in the tight 16×19."
   },
   {
+    "itemId": "toroline-enso-pro-carbon",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "PEEK polymer at 0.90 kg/mm with a low-friction surface; carbon plays firmer than pink. As a full bed in the firm, low-powered 66 RA frame it plays soft and lively, adding pace and lift and muting the crisp feedback. 23–25 kg, knots at 16 kg or below; gauges 1.24–1.27. Built as crosses under a firm hex main, freeing snapback in the compact 16×19."
+  },
+  {
     "itemId": "toroline-snapper",
     "itemKind": "string",
     "racquetId": "regna",
@@ -920,6 +1063,17 @@
       "maxKg": 25
     },
     "note": "Octagonal co-poly at 0.85 kg/mm, soft and damped. In the firm, powerful 66 RA frame it takes the crisp edge off contact and lifts the moderate launch into a higher, longer flight; feedback is quiet. Spin grommets free the tight 16×19 for edge bite plus generous snapback. 24–25 kg; single gauge 1.23. Full bed, or mains over a firm slick cross."
+  },
+  {
+    "itemId": "toroline-snapper",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Octagonal co-poly at 0.85 kg/mm, soft and damped. In the firm, low-powered 66 RA frame it takes the crisp edge off contact, adds pace and lifts the flat flight to a mid height; feedback turns quiet. Edge bite plus generous snapback in the compact 16×19. 24–26 kg; single gauge 1.23. Full bed, or mains over a firm slick cross."
   },
   {
     "itemId": "toroline-super-toro",
@@ -987,6 +1141,17 @@
     "note": "Budget hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the firm 66 RA frame it gives moderate dwell, a muted feel in place of the frame's crisp one, and a launch a little above the moderate line. Hex bite plus snapback in the spin-grommet 16×19; tension drops sooner. 24–25 kg; single gauge 1.23. Full bed."
   },
   {
+    "itemId": "toroline-super-toro",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Budget hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the firm 66 RA frame it gives moderate dwell, a muted feel in place of the frame's crisp one, and a launch a little above its flat line. Hex bite plus snapback in the compact 16×19; tension drops sooner. 24–26 kg; single gauge 1.23. Full bed."
+  },
+  {
     "itemId": "toroline-truffle-x",
     "itemKind": "string",
     "racquetId": "regna",
@@ -1050,6 +1215,17 @@
       "prestretchPct": 5
     },
     "note": "Very soft PEEK polymer. As a full bed in the firm 66 RA frame it sets the character: very high dwell and power, a launch well above the frame's moderate line, little feedback, a far softer impact than the hoop alone. 25 kg with 5% prestretch, knots at 16 kg or below; single gauge 1.30. Built as crosses under a firm hex main."
+  },
+  {
+    "itemId": "toroline-truffle-x",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "prestretch",
+      "kg": 25,
+      "prestretchPct": 5
+    },
+    "note": "Very soft PEEK polymer. As a full bed in the firm, low-powered 66 RA frame it sets the character: very high dwell and power, a launch far above the frame's flat line, and muted feedback in place of its crisp contact. 25 kg with 5% prestretch, knots at 16 kg or below; single gauge 1.30. Built as crosses under a firm hex main."
   },
   {
     "itemId": "toroline-o-toro-snap-tour-flex",
@@ -1118,6 +1294,17 @@
     "note": "The stiffer version of O-Toro Snap: the same ultra-slick round surface with more control and tension hold. In the firm 66 RA frame it plays firm, low and flat, with smooth, crisp contact and the buzz filtered in the handle. Spin is snapback in the spin-grommet 16×19. 22–24 kg; single gauge 1.25. Mostly crosses, firming up a softer shaped main."
   },
   {
+    "itemId": "toroline-o-toro-snap-tour-flex",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "The stiffer version of O-Toro Snap: the same ultra-slick round surface with more control and tension hold. In the firm, low-powered 66 RA frame it plays firm, low and flat, with smooth, crisp contact and very little free pace. Spin is snapback in the compact 16×19. 22–24 kg; single gauge 1.25. Mostly crosses, firming up a softer shaped main."
+  },
+  {
     "itemId": "solinco-tour-bite",
     "itemKind": "string",
     "racquetId": "regna",
@@ -1182,6 +1369,17 @@
       "maxKg": 24
     },
     "note": "Square co-poly at 1.12 kg/mm with lively feedback. In the firm 66 RA frame the bed is very firm; the flax handle filters the buzz, not the arm load. Short dwell, a low, flat launch; spin grommets free the tight 16×19 for strong edge bite plus snapback. 22–24 kg; gauges 1.05–1.30, thin for bite, thick for control. Full bed or mains."
+  },
+  {
+    "itemId": "solinco-tour-bite",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Square co-poly at 1.12 kg/mm with lively feedback. In the firm 66 RA frame the bed is very firm and contact crisp; the flexing shaft eases the feel, not the arm load. Short dwell, a flat, penetrating flight; strong edge bite plus snapback in the compact 16×19. 22–24 kg; gauges 1.05–1.30, thin for bite, thick for control. Full bed or mains."
   },
   {
     "itemId": "solinco-confidential",
@@ -1250,6 +1448,17 @@
     "note": "Four-sided co-poly at 1.00 kg/mm, between Tour Bite and Hyper-G in stiffness. In the firm 66 RA frame it holds a low, penetrating flight under the frame's moderate one, with controlled, crisp feedback and the buzz filtered in the handle. Edge bite in the tight 16×19, helped by the spin grommets; tension holds very well. 22–24 kg; gauges 1.15–1.30. Full bed or mains."
   },
   {
+    "itemId": "solinco-confidential",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Four-sided co-poly at 1.00 kg/mm, between Tour Bite and Hyper-G in stiffness. In the firm 66 RA frame it holds a low, penetrating flight along the frame's flat line, with controlled, crisp feedback; the flexing shaft eases the feel. Edge bite in the compact 16×19; tension holds very well. 22–24 kg; gauges 1.15–1.30. Full bed or mains."
+  },
+  {
     "itemId": "solinco-confidential-soft",
     "itemKind": "string",
     "racquetId": "regna",
@@ -1314,6 +1523,17 @@
       "maxKg": 24
     },
     "note": "Softer four-sided co-poly at 0.85 kg/mm that settles quickly and holds tension well. In the firm, powerful 66 RA frame it adds pocketing and comfort, a little power, and a launch slightly above the frame's moderate line; feedback is softer than the frame's crisp norm. Edge bite in the spin-grommet 16×19. 22–24 kg; 1.25 or 1.30 firms the bed. Full bed or mains."
+  },
+  {
+    "itemId": "solinco-confidential-soft",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Softer four-sided co-poly at 0.85 kg/mm that settles quickly and holds tension well. In the firm, low-powered 66 RA frame it adds pocketing, comfort and a little pace, and lifts the flat flight slightly; feedback is softer than the frame's crisp norm. Edge bite in the compact 16×19. 22–24 kg; 1.25 or 1.30 firms the bed. Full bed or mains."
   },
   {
     "itemId": "solinco-hyper-g",
@@ -1382,6 +1602,17 @@
     "note": "Square co-poly at 1.10 kg/mm with strong damping, so the handle stays quieter than the stiffness suggests. In the firm 66 RA hoop it gives a firm, quiet bed in place of the usual crisp ring: short dwell, controlled, low and penetrating. Edge bite plus snapback in the spin-grommet 16×19 for lasting spin. 22–24 kg; gauges 1.05–1.30. Full bed or mains."
   },
   {
+    "itemId": "solinco-hyper-g",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Square co-poly at 1.10 kg/mm with strong damping, so the handle stays quieter than the stiffness suggests. In the firm 66 RA hoop it gives a firm, quiet bed in place of the usual crisp contact: short dwell, controlled, low and penetrating. Edge bite plus snapback in the compact 16×19 for lasting spin. 22–24 kg; gauges 1.05–1.30. Full bed or mains."
+  },
+  {
     "itemId": "solinco-mach-10",
     "itemKind": "string",
     "racquetId": "regna",
@@ -1446,6 +1677,17 @@
       "maxKg": 25
     },
     "note": "Pentagonal co-poly at 0.85 kg/mm with a cushioning treatment and strong tension hold. In the firm, powerful 66 RA frame it softens contact and adds pocketing, and the moderate launch rises a little; feedback stays clearer than the stiffness suggests. Bite plus snapback in the spin-grommet 16×19. 23–25 kg; gauges 1.15–1.30, thicker for control. Full bed or mains."
+  },
+  {
+    "itemId": "solinco-mach-10",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Pentagonal co-poly at 0.85 kg/mm with a cushioning treatment and strong tension hold. In the firm, low-powered 66 RA frame it softens contact, adds pocketing and a little pace, and lifts the flat flight a little; feedback stays clearer than the stiffness suggests. Bite plus snapback in the compact 16×19. 23–25 kg; gauges 1.15–1.30, thicker for control. Full bed or mains."
   },
   {
     "itemId": "solinco-tour-bite-soft",
@@ -1514,6 +1756,17 @@
     "note": "Tour Bite's square profile on a softer formula, 0.85 kg/mm. In the firm 66 RA frame it brings markedly more pocketing and comfort than standard Tour Bite, softer feedback than the frame's crisp norm and a launch a little above its moderate line. Edge bite plus snapback in the spin-grommet 16×19; tension falls away sooner. 23–25 kg; gauges 1.20–1.30. Full bed or mains."
   },
   {
+    "itemId": "solinco-tour-bite-soft",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Tour Bite's square profile on a softer formula, 0.85 kg/mm. In the firm 66 RA frame it brings markedly more pocketing and comfort than standard Tour Bite, softer feedback than the frame's crisp norm and a launch a little above its flat line. Edge bite plus snapback in the compact 16×19; tension falls away sooner. 23–25 kg; gauges 1.20–1.30. Full bed or mains."
+  },
+  {
     "itemId": "solinco-hyper-g-soft",
     "itemKind": "string",
     "racquetId": "regna",
@@ -1578,6 +1831,17 @@
       "maxKg": 25
     },
     "note": "Softer, livelier Hyper-G with less damping. In the firm, powerful 66 RA frame its energy return adds to the frame's, and the launch rises above the moderate line, the bed edging toward a trampoline feel. Square-edge bite plus snapback in the spin-grommet 16×19 for high spin. 23–25 kg; a thicker gauge, up to 1.25, tames it without more tension. Full bed or mains."
+  },
+  {
+    "itemId": "solinco-hyper-g-soft",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Softer, livelier Hyper-G with less damping. In the firm, low-powered 66 RA frame its energy return supplies the pace the frame holds back and lifts the flat flight, the bed edging toward a trampoline feel. Square-edge bite plus snapback in the compact 16×19 for high spin. 23–25 kg; a thicker gauge, up to 1.25, tames it without more tension. Full bed or mains."
   },
   {
     "itemId": "solinco-revolution",
@@ -1646,6 +1910,17 @@
     "note": "Hexagonal co-poly, medium-firm, with easy power for a firm string and a hard, snappy contact that can feel plasticky at slower swings. In the firm 66 RA frame it plays firm, low and penetrating, crisp at contact, with the buzz filtered in the handle. Hex bite in the spin-grommet 16×19. 23–25 kg; gauges 1.20–1.30. Full bed or mains."
   },
   {
+    "itemId": "solinco-revolution",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium-firm, with easy power for a firm string and a hard, snappy contact that can feel plasticky at slower swings. In the firm, low-powered 66 RA frame it adds some pace while playing firm, low and penetrating, crisp at contact. Hex bite in the compact 16×19. 23–25 kg; gauges 1.20–1.30. Full bed or mains."
+  },
+  {
     "itemId": "solinco-tb-diamond-rough",
     "itemKind": "string",
     "racquetId": "regna",
@@ -1710,6 +1985,17 @@
       "maxKg": 24
     },
     "note": "Tour Bite's square profile with a diamond-textured coating for extra grab. In the firm 66 RA frame it plays firm and low, with crisp feedback. Edges plus texture bite hard in the tight 16×19, freed by the spin grommets; tension and coating wear sooner than on standard Tour Bite. 22–24 kg; 1.20 or 1.25. Full bed or mains."
+  },
+  {
+    "itemId": "solinco-tb-diamond-rough",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Tour Bite's square profile with a diamond-textured coating for extra grab. In the firm 66 RA frame it plays firm and low, with crisp feedback and the frame's flat, penetrating line. Edges plus texture bite hard in the compact 16×19; tension and coating wear sooner than on standard Tour Bite. 22–24 kg; 1.20 or 1.25. Full bed or mains."
   },
   {
     "itemId": "solinco-hyper-g-round",
@@ -1778,6 +2064,17 @@
     "note": "Round Hyper-G at 0.95 kg/mm: lower launch, less bite, more penetration and excellent tension hold. In the firm 66 RA frame the bed is firm-medium, damped and controlled, and the flight stays flat and direct. Spin is snapback in the spin-grommet 16×19. 23–25 kg; gauges 1.15–1.30. Full bed, or crosses under square mains, where the slick surface helps snapback."
   },
   {
+    "itemId": "solinco-hyper-g-round",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round Hyper-G at 0.95 kg/mm: lower launch, less bite, more penetration and excellent tension hold. In the firm 66 RA frame the bed is firm-medium, damped and controlled, and the flight stays flat, direct and low. Spin is snapback in the compact 16×19. 23–25 kg; gauges 1.15–1.30. Full bed, or crosses under square mains, where the slick surface helps snapback."
+  },
+  {
     "itemId": "solinco-barb-wire",
     "itemKind": "string",
     "racquetId": "regna",
@@ -1842,6 +2139,17 @@
       "maxKg": 24
     },
     "note": "Twisted co-poly at 0.90 kg/mm with a very grippy surface, though the same friction between strings holds back snapback. In the firm 66 RA frame it plays moderately firm, with feedback filtered in the handle; the spin grommets free some of the movement in the tight 16×19, so spin stays bite-led and the flight moderate. 22–24 kg; gauges 1.20–1.30. Full bed or mains."
+  },
+  {
+    "itemId": "solinco-barb-wire",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Twisted co-poly at 0.90 kg/mm with a very grippy surface, though the same friction between strings holds back snapback. In the firm 66 RA frame it plays moderately firm, the flexing shaft easing the feel; the compact 16×19 leaves the strings little room to move, so spin stays bite-led and the flight flat. 22–24 kg; gauges 1.20–1.30. Full bed or mains."
   },
   {
     "itemId": "solinco-outlast",
@@ -1910,6 +2218,17 @@
     "note": "Round, durability-oriented co-poly. In the firm 66 RA frame it gives a medium-soft, consistent response at the frame's moderate height, quieter than its crisp norm; spin is snapback in the spin-grommet 16×19, with no edges to bite. A long, predictable playable life. 23–25 kg; gauges 1.20–1.30. Full bed, or a hard-wearing cross under shaped mains."
   },
   {
+    "itemId": "solinco-outlast",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round, durability-oriented co-poly. In the firm 66 RA frame it gives a medium-soft, consistent response along the frame's flat line, quieter than its crisp norm; spin is snapback in the compact 16×19, with no edges to bite. A long, predictable playable life. 23–25 kg; gauges 1.20–1.30. Full bed, or a hard-wearing cross under shaped mains."
+  },
+  {
     "itemId": "solinco-vanquish-multi",
     "itemKind": "string",
     "racquetId": "regna",
@@ -1973,6 +2292,17 @@
       "maxKg": 25
     },
     "note": "Premium multifilament at 0.55–0.65 kg/mm. As a full bed in the firm, powerful 66 RA frame it softens contact a great deal but adds power, dwell and launch to the frame's own, so control drops and tension goes quickly. 24–25 kg; gauges 1.20–1.30. As crosses under square poly mains it adds comfort and pace, and notches."
+  },
+  {
+    "itemId": "solinco-vanquish-multi",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Premium multifilament at 0.55–0.65 kg/mm. As a full bed in the firm, low-powered 66 RA frame it softens contact a great deal and supplies the power, dwell and launch the frame holds back, though control and tension hold drop. 24–26 kg; gauges 1.20–1.30. As crosses under square poly mains it adds comfort and pace, and notches."
   },
   {
     "itemId": "yonex-poly-tour-spin",
@@ -2041,6 +2371,17 @@
     "note": "Pentagonal co-poly at 1.08 kg/mm, firm and direct. In the firm 66 RA hoop the bed is firm and the arm load high, the flax handle filtering only the buzz; the low, direct flight sits under the frame's moderate line. Short dwell, crisp feedback, edge bite plus snapback in the spin-grommet 16×19. 22–24 kg; 1.20 livelier, 1.25 tighter. Full bed or mains."
   },
   {
+    "itemId": "yonex-poly-tour-spin",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Pentagonal co-poly at 1.08 kg/mm, firm and direct. In the firm 66 RA hoop the bed is firm and the arm load high, the flexing shaft easing only the feel; the low, direct flight sits on the frame's flat line. Short dwell, crisp feedback, edge bite plus snapback in the compact 16×19. 22–24 kg; 1.20 livelier, 1.25 tighter. Full bed or mains."
+  },
+  {
     "itemId": "yonex-poly-tour-strike",
     "itemKind": "string",
     "racquetId": "regna",
@@ -2105,6 +2446,17 @@
       "maxKg": 24
     },
     "note": "Round co-poly at 0.92 kg/mm with long tension hold. In the firm 66 RA frame its low, penetrating flight flattens the frame's moderate one, and the bed plays medium, clear without sharpness, the buzz filtered in the handle. Spin is snapback in the spin-grommet 16×19. 22–24 kg; gauges 1.20–1.30. Full bed, or mains over a softer cross."
+  },
+  {
+    "itemId": "yonex-poly-tour-strike",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.92 kg/mm with long tension hold. In the firm 66 RA frame it keeps the ball low and penetrating on the frame's flat line, and the bed plays medium, clear without sharpness, the flexing shaft easing the feel. Spin is snapback in the compact 16×19. 22–24 kg; gauges 1.20–1.30. Full bed, or mains over a softer cross."
   },
   {
     "itemId": "yonex-poly-tour-pro",
@@ -2173,6 +2525,17 @@
     "note": "Round all-round co-poly with more pocketing and less bite than the rest of its line. In the firm 66 RA frame it softens the crisp contact: medium dwell, a muted feel, a launch at the frame's moderate height. Spin is snapback in the spin-grommet 16×19. Tension drops sooner than Strike's. 23–25 kg; gauges 1.20–1.30. Full bed, or crosses under Strike or Rev."
   },
   {
+    "itemId": "yonex-poly-tour-pro",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round all-round co-poly with more pocketing and less bite than the rest of its line. In the firm 66 RA frame it softens the crisp contact: medium dwell, a muted feel, a launch just above the frame's flat line. Spin is snapback in the compact 16×19. Tension drops sooner than Strike's. 23–25 kg; gauges 1.20–1.30. Full bed, or crosses under Strike or Rev."
+  },
+  {
     "itemId": "yonex-poly-tour-rev",
     "itemKind": "string",
     "racquetId": "regna",
@@ -2237,6 +2600,17 @@
       "maxKg": 24
     },
     "note": "Octagonal co-poly at 0.85–0.95 kg/mm, silicone-infused for slickness. In the firm 66 RA frame its own damping mutes the crisp contact, and the launch stays controlled at the frame's moderate height. Edge bite plus snapback, the slick surface and the spin grommets freeing the tight 16×19, for high spin. 22–24 kg; gauges 1.20–1.30. Full bed, or mains over a round cross."
+  },
+  {
+    "itemId": "yonex-poly-tour-rev",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Octagonal co-poly at 0.85–0.95 kg/mm, silicone-infused for slickness. In the firm 66 RA frame its own damping mutes the crisp contact, and the launch stays controlled along the frame's flat line. Edge bite plus snapback, the slick surface freeing the strings in the compact 16×19, for high spin. 22–24 kg; gauges 1.20–1.30. Full bed, or mains over a round cross."
   },
   {
     "itemId": "yonex-poly-tour-drive",
@@ -2305,6 +2679,17 @@
     "note": "Budget pentagonal co-poly, medium-soft, with sharp edges. In the firm 66 RA frame it gives moderate pocketing and feedback that stays clear without harshness, the buzz filtered in the handle; the launch sits a little above the frame's moderate line. Five-edge bite plus snapback in the spin-grommet 16×19. 23–25 kg; gauges 1.20–1.30. Full bed or mains."
   },
   {
+    "itemId": "yonex-poly-tour-drive",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Budget pentagonal co-poly, medium-soft, with sharp edges. In the firm, low-powered 66 RA frame it gives moderate pocketing, a little free pace and feedback that stays clear without harshness; the launch sits a little above the frame's flat line. Five-edge bite plus snapback in the compact 16×19. 23–25 kg; gauges 1.20–1.30. Full bed or mains."
+  },
+  {
     "itemId": "yonex-poly-tour-force",
     "itemKind": "string",
     "racquetId": "regna",
@@ -2369,6 +2754,17 @@
       "maxKg": 24
     },
     "note": "Round co-poly, medium-firm, built for power. In the firm, powerful 66 RA frame its energy return adds to the frame's, giving depth and a launch a little above the moderate line, with crisp feedback filtered in the handle. Spin is snapback in the spin-grommet 16×19; tension holds well. 22–24 kg; gauges 1.20–1.30, the thicker for control. Full bed or mains."
+  },
+  {
+    "itemId": "yonex-poly-tour-force",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly, medium-firm, built for power. In the firm, low-powered 66 RA frame its energy return supplies some of the pace the frame holds back, for depth and a launch a little above the flat line, with crisp feedback. Spin is snapback in the compact 16×19; tension holds well. 22–24 kg; gauges 1.20–1.30, the thicker for control. Full bed or mains."
   },
   {
     "itemId": "yonex-poly-tour-fire",
@@ -2437,6 +2833,17 @@
     "note": "Round co-poly at 0.80 kg/mm, infused with silicone oil for snapback and power, and firmer in contact than the figure suggests. In the firm, powerful 66 RA frame the two outputs stack: high power, a launch above the frame's moderate line, lively feedback. Snapback spin in the spin-grommet 16×19. 23–25 kg; gauges 1.20–1.30, the thicker to hold it down. Full bed."
   },
   {
+    "itemId": "yonex-poly-tour-fire",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.80 kg/mm, infused with silicone oil for snapback and power, and firmer in contact than the figure suggests. In the firm, low-powered 66 RA frame it supplies the pace the frame holds back and lifts the flat flight, with lively feedback. Snapback spin in the compact 16×19. 23–25 kg; gauges 1.20–1.30, the thicker to hold it down. Full bed."
+  },
+  {
     "itemId": "yonex-poly-tour-air",
     "itemKind": "string",
     "racquetId": "regna",
@@ -2500,6 +2907,17 @@
       "maxKg": 25
     },
     "note": "Soft round poly at 0.72 kg/mm. The plush bed softens contact in the firm 66 RA hoop, while its power and high arc add to the frame's own: long dwell, a deep ball that clears the net high, low feedback in place of the frame's crisp one. Spin is snapback in the spin-grommet 16×19. 24–25 kg; single gauge 1.25. Full bed."
+  },
+  {
+    "itemId": "yonex-poly-tour-air",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Soft round poly at 0.72 kg/mm. In the firm, low-powered 66 RA hoop the plush bed softens contact, and its power and high arc offset the frame's: long dwell, a deep ball that clears the net high, low feedback in place of the frame's crisp one. Spin is snapback in the compact 16×19. 24–26 kg; single gauge 1.25. Full bed."
   },
   {
     "itemId": "yonex-poly-tour-tough",
@@ -2568,6 +2986,17 @@
     "note": "Durability-oriented round co-poly at 0.77 kg/mm with low energy return: the bed feels muted rather than soft and absorbs pace. In the firm, powerful 66 RA frame that tempers the frame's output and its crisp feedback, and the launch stays at or under the moderate line. Snapback spin in the spin-grommet 16×19. 22–24 kg; single gauge 1.25. Full bed."
   },
   {
+    "itemId": "yonex-poly-tour-tough",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Durability-oriented round co-poly at 0.77 kg/mm with low energy return: the bed feels muted rather than soft and absorbs pace. In the firm, low-powered 66 RA frame the two leave the pace to the swing; the crisp feedback turns dull and the launch stays on the frame's flat line. Snapback spin in the compact 16×19. 22–24 kg; single gauge 1.25. Full bed."
+  },
+  {
     "itemId": "yonex-tour-super-850-multi",
     "itemKind": "string",
     "racquetId": "regna",
@@ -2631,6 +3060,17 @@
       "maxKg": 25
     },
     "note": "Soft premium multifilament. As a full bed in the firm, powerful 66 RA frame it absorbs much of the impact but adds power and launch to the frame's, so control is low and tension goes quickly. 24–25 kg; gauges 1.25–1.32. As crosses under Poly Tour Spin or Strike mains it adds comfort and pace, and notches."
+  },
+  {
+    "itemId": "yonex-tour-super-850-multi",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Soft premium multifilament. As a full bed in the firm, low-powered 66 RA frame it absorbs much of the impact and supplies the power and launch the frame holds back, though control is lower and tension goes quickly. 24–26 kg; gauges 1.25–1.32. As crosses under Poly Tour Spin or Strike mains it adds comfort and pace, and notches."
   },
   {
     "itemId": "restring-vivo",
@@ -2699,6 +3139,17 @@
     "note": "Firm hexagonal co-poly at 1.05 kg/mm from recycled polyester, with excellent tension hold. In the firm 66 RA hoop the bed is firm with crisp feedback, the buzz filtered in the handle; the launch stays low, under the frame's moderate line. Hex bite plus snapback in the spin-grommet 16×19. 22–24 kg; 1.28 firms the bed. Full bed or mains."
   },
   {
+    "itemId": "restring-vivo",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Firm hexagonal co-poly at 1.05 kg/mm from recycled polyester, with excellent tension hold. In the firm 66 RA hoop the bed is firm with crisp feedback, the flexing shaft easing the feel; the launch stays low along the frame's flat line. Hex bite plus snapback in the compact 16×19. 22–24 kg; 1.28 firms the bed. Full bed or mains."
+  },
+  {
     "itemId": "restring-sync",
     "itemKind": "string",
     "racquetId": "regna",
@@ -2763,6 +3214,17 @@
       "maxKg": 25
     },
     "note": "Round co-poly at 0.85–0.95 kg/mm with a smooth, ALU-like feel and a long playable life. In the firm 66 RA frame it keeps the ball low and smooths the crisp contact. Moderate snapback spin in the spin-grommet 16×19. 23–25 kg; 1.20 livelier, 1.25 firmer. Full bed, or crosses under a shaped main such as Vivo."
+  },
+  {
+    "itemId": "restring-sync",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85–0.95 kg/mm with a smooth, ALU-like feel and a long playable life. In the firm 66 RA frame it keeps the flight flat and penetrating and smooths the crisp contact. Moderate snapback spin in the compact 16×19. 23–25 kg; 1.20 livelier, 1.25 firmer. Full bed, or crosses under a shaped main such as Vivo."
   },
   {
     "itemId": "restring-zero",
@@ -2831,6 +3293,17 @@
     "note": "Firm hexagonal co-poly at 1.05–1.10 kg/mm with an ultra-slick coating that keeps it muted. With the flax in the handle, contact stays quiet for a crisp 66 RA hoop, and the controlled launch keeps the flight under the frame's moderate line. Edge bite plus strong snapback in the spin-grommet 16×19 for very high spin. 22–24 kg; 1.23 or 1.28. Full bed or mains."
   },
   {
+    "itemId": "restring-zero",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Firm hexagonal co-poly at 1.05–1.10 kg/mm with an ultra-slick coating that keeps it muted. In the firm 66 RA hoop contact stays quieter than the frame's crisp norm, and the controlled launch keeps the flight low along its flat line. Edge bite plus strong snapback in the compact 16×19 for very high spin. 22–24 kg; 1.23 or 1.28. Full bed or mains."
+  },
+  {
     "itemId": "restring-slap-ltd-edition",
     "itemKind": "string",
     "racquetId": "regna",
@@ -2895,6 +3368,17 @@
       "maxKg": 25
     },
     "note": "A livelier, softer version of Zero's hexagonal formula. In the firm, powerful 66 RA frame its extra energy lifts the moderate launch and the pace; the contact can turn tinny and less consistent, and the crisp frame does little to hide it. Hex bite plus snapback in the spin-grommet 16×19. 23–25 kg; single gauge 1.23. Full bed or mains; a limited edition."
+  },
+  {
+    "itemId": "restring-slap-ltd-edition",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "A livelier, softer version of Zero's hexagonal formula. In the firm, low-powered 66 RA frame its extra energy adds pace and lifts the flat flight; the contact can turn tinny and less consistent, and the crisp frame does little to hide it. Hex bite plus snapback in the compact 16×19. 23–25 kg; single gauge 1.23. Full bed or mains; a limited edition."
   },
   {
     "itemId": "grapplesnake-tour-sniper",
@@ -2963,6 +3447,17 @@
     "note": "Pentagonal co-poly at 1.05 kg/mm, pre-stretched for little break-in and strong tension hold. In the firm 66 RA frame the bed is firm, low and penetrating, and its heavy damping, with the flax in the handle, absorbs vibration rather than passing it on. Five-edge bite plus snapback in the spin-grommet 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
   },
   {
+    "itemId": "grapplesnake-tour-sniper",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Pentagonal co-poly at 1.05 kg/mm, pre-stretched for little break-in and strong tension hold. In the firm 66 RA frame the bed is firm, low and penetrating, and its heavy damping absorbs vibration rather than passing it on, quieting the crisp contact. Five-edge bite plus snapback in the compact 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
+  },
+  {
     "itemId": "grapplesnake-soldier",
     "itemKind": "string",
     "racquetId": "regna",
@@ -3027,6 +3522,17 @@
       "maxKg": 23
     },
     "note": "Seven-sided co-poly, about 1.00 kg/mm, with an abrasive surface and very strong tension hold; it plays stiff and grabby for two or three sessions before snapback settles in. In the firm 66 RA frame the bed is firm and the flight low; edges plus texture bite in the spin-grommet 16×19. 21–23 kg; single gauge 1.25. Full bed or mains."
+  },
+  {
+    "itemId": "grapplesnake-soldier",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Seven-sided co-poly, about 1.00 kg/mm, with an abrasive surface and very strong tension hold; it plays stiff and grabby for two or three sessions before snapback settles in. In the firm 66 RA frame the bed is firm and the flight low and flat; edges plus texture bite in the compact 16×19. 21–23 kg; single gauge 1.25. Full bed or mains."
   },
   {
     "itemId": "grapplesnake-tour-m8",
@@ -3095,6 +3601,17 @@
     "note": "Octagonal co-poly at 0.90–0.95 kg/mm with exceptional tension hold and a coating that makes a loud contact sound. In the firm 66 RA frame it plays medium, the loud contact adding to the frame's crisp, high-pitched response; the flax handle filters vibration, not sound. Edge bite plus snapback in the spin-grommet 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
   },
   {
+    "itemId": "grapplesnake-tour-m8",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Octagonal co-poly at 0.90–0.95 kg/mm with exceptional tension hold and a coating that makes a loud contact sound. In the firm 66 RA frame it plays medium, the loud contact adding to the frame's crisp response; the flexing shaft eases the feel, not the sound. Edge bite plus snapback in the compact 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
+  },
+  {
     "itemId": "grapplesnake-alpha",
     "itemKind": "string",
     "racquetId": "regna",
@@ -3159,6 +3676,17 @@
       "maxKg": 25
     },
     "note": "Pentagonal co-poly at 0.90 kg/mm, softer and plusher than Tour Sniper and built with stiff frames in mind. In the firm 66 RA frame it cushions the crisp contact, and pocketing and launch rise a little above the moderate line. Five-edge bite plus snapback in the spin-grommet 16×19. 23–25 kg; single gauge 1.25. Full bed, or crosses under a firmer main."
+  },
+  {
+    "itemId": "grapplesnake-alpha",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Pentagonal co-poly at 0.90 kg/mm, softer and plusher than Tour Sniper and built with stiff frames in mind. In the firm 66 RA frame it cushions the crisp contact and adds pocketing, some pace and a launch just above the flat line. Five-edge bite plus snapback in the compact 16×19. 23–25 kg; single gauge 1.25. Full bed, or crosses under a firmer main."
   },
   {
     "itemId": "grapplesnake-aspera-triplum",
@@ -3227,6 +3755,17 @@
     "note": "Square profile, abrasive surface and diamond indentations, on a soft formula. In the firm, powerful 66 RA frame it plays soft and lively, lifts the moderate launch and grips the ball hard: very high spin from bite plus snapback in the spin-grommet 16×19, with a trajectory that varies with contact quality. 23–25 kg; single gauge 1.23. Full bed or mains."
   },
   {
+    "itemId": "grapplesnake-aspera-triplum",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Square profile, abrasive surface and diamond indentations, on a soft formula. In the firm, low-powered 66 RA frame it plays soft and lively, adds pace, lifts the flat flight and grips the ball hard: very high spin from bite plus snapback in the compact 16×19, with a trajectory that varies with contact quality. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
     "itemId": "grapplesnake-game-changer",
     "itemKind": "string",
     "racquetId": "regna",
@@ -3291,6 +3830,17 @@
       "maxKg": 25
     },
     "note": "Square co-poly, about 0.90 kg/mm, with more power and comfort than most square strings. In the firm, powerful 66 RA frame the contact can turn erratic and the launch rises above the moderate line; it softens the frame's crisp feedback. Strong bite plus snapback in the spin-grommet 16×19. 23–25 kg; single gauge 1.20. Full bed or mains."
+  },
+  {
+    "itemId": "grapplesnake-game-changer",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Square co-poly, about 0.90 kg/mm, with more power and comfort than most square strings. In the firm, low-powered 66 RA frame it adds pace and softens the crisp feedback, though contact can turn erratic and the launch rises above the frame's flat line. Strong bite plus snapback in the compact 16×19. 23–25 kg; single gauge 1.20. Full bed or mains."
   },
   {
     "itemId": "grapplesnake-paradox-pro",
@@ -3359,6 +3909,17 @@
     "note": "Metal-infused round co-poly with an abrasive surface and a solid, traditional contact. In the firm 66 RA frame it plays medium and consistent, a little under the frame's moderate line, with the buzz filtered in the handle. Surface friction plus snapback in the spin-grommet 16×19 give more spin than a round string usually does. Durable. 23–25 kg; 1.26 or 1.29. Full bed."
   },
   {
+    "itemId": "grapplesnake-paradox-pro",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Metal-infused round co-poly with an abrasive surface and a solid, traditional contact. In the firm 66 RA frame it plays medium and consistent along the frame's flat line, its solid contact matching the frame's. Surface friction plus snapback in the compact 16×19 give more spin than a round string usually does. Durable. 23–25 kg; 1.26 or 1.29. Full bed."
+  },
+  {
     "itemId": "grapplesnake-tour-mako",
     "itemKind": "string",
     "racquetId": "regna",
@@ -3423,6 +3984,17 @@
       "maxKg": 24
     },
     "note": "Very soft round co-poly at 0.45 kg/mm with an abrasive surface. In the firm, powerful 66 RA frame it softens contact a great deal and adds power and launch: very high dwell, a ball that leaves well above the frame's moderate line, low control by poly standards. Texture plus snapback spin in the spin-grommet 16×19. 22–24 kg; single gauge 1.25. Full bed."
+  },
+  {
+    "itemId": "grapplesnake-tour-mako",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Very soft round co-poly at 0.45 kg/mm with an abrasive surface. In the firm, low-powered 66 RA frame it softens contact a great deal and supplies the power the frame holds back: very high dwell, a launch well above the frame's flat line, low control by poly standards. Texture plus snapback spin in the compact 16×19. 22–24 kg; single gauge 1.25. Full bed."
   },
   {
     "itemId": "grapplesnake-tour-mako-short-fin",
@@ -3491,6 +4063,17 @@
     "note": "Hexagonal version of Tour Mako, firmer and more rigid than the round string, with moderate edges over an abrasive surface. In the firm 66 RA frame it plays medium-firm, with a controlled launch at the frame's moderate height and softened feedback. Hex bite plus texture and snapback in the spin-grommet 16×19. 22–24 kg; single gauge 1.25. Full bed or mains; a limited edition."
   },
   {
+    "itemId": "grapplesnake-tour-mako-short-fin",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal version of Tour Mako, firmer and more rigid than the round string, with moderate edges over an abrasive surface. In the firm 66 RA frame it plays medium-firm, with a controlled launch just above the flat line and softened feedback. Hex bite plus texture and snapback in the compact 16×19. 22–24 kg; single gauge 1.25. Full bed or mains; a limited edition."
+  },
+  {
     "itemId": "grapplesnake-irukandji",
     "itemKind": "string",
     "racquetId": "regna",
@@ -3555,6 +4138,17 @@
       "maxKg": 25
     },
     "note": "Rectangular-round co-poly designed as a hybrid cross: its flat face sits against the mains to limit notching, and its slick surface frees snapback. In the firm 66 RA frame the mains set launch and feel, and the spin grommets give them room to move in the tight 16×19. 23–25 kg; single gauge 1.25. Crosses under Tour Sniper, Soldier or gut mains."
+  },
+  {
+    "itemId": "grapplesnake-irukandji",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Rectangular-round co-poly designed as a hybrid cross: its flat face sits against the mains to limit notching, and its slick surface frees snapback. In the firm 66 RA frame the mains set launch and feel, and the slick cross gives them room to move in the compact 16×19. 23–25 kg; single gauge 1.25. Crosses under Tour Sniper, Soldier or gut mains."
   },
   {
     "itemId": "luxilon-alu-power",
@@ -3623,6 +4217,17 @@
     "note": "Aluminium-coated round co-poly: firm, smooth, consistent. In the firm, powerful 66 RA frame its low launch and modest output keep the ball under the frame's moderate line; the flax handle filters the buzz, not the crisp feedback. Spin comes from snapback in the spin-grommet 16×19, not bite. 22–24 kg; 1.25 the usual gauge, 1.15–1.20 livelier, 1.30 firmer. Full bed, or crosses under gut."
   },
   {
+    "itemId": "luxilon-alu-power",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Aluminium-coated round co-poly: firm, smooth, consistent. In the firm, low-powered 66 RA frame its low launch and modest output keep the ball flat and penetrating, pace left to the swing; feedback stays crisp. Spin comes from snapback in the compact 16×19, not bite. 22–24 kg; 1.25 the usual gauge, 1.15–1.20 livelier, 1.30 firmer. Full bed, or crosses under gut."
+  },
+  {
     "itemId": "luxilon-alu-power-rough",
     "itemKind": "string",
     "racquetId": "regna",
@@ -3687,6 +4292,17 @@
       "maxKg": 24
     },
     "note": "ALU Power with a textured surface: the same firm, smooth character and tension stability, with more grip on the ball. In the firm, powerful 66 RA frame it keeps the flight low and the response consistent, the buzz filtered in the handle. Friction-driven spin on top of snapback in the spin-grommet 16×19. 22–24 kg; single gauge 1.25. Full bed or mains."
+  },
+  {
+    "itemId": "luxilon-alu-power-rough",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "ALU Power with a textured surface: the same firm, smooth character and tension stability, with more grip on the ball. In the firm 66 RA frame it keeps the flight low and flat and the response consistent and crisp. Friction-driven spin on top of snapback in the compact 16×19. 22–24 kg; single gauge 1.25. Full bed or mains."
   },
   {
     "itemId": "luxilon-alu-power-soft",
@@ -3755,6 +4371,17 @@
     "note": "The lower-stiffness sister of ALU Power, with more dwell and softened feedback. In the firm 66 RA frame it takes the crisp edge off contact while keeping most of the ALU control, and the launch stays near the frame's moderate line. Spin is snapback in the spin-grommet 16×19. 23–25 kg; single gauge 1.25. Full bed, or crosses under gut."
   },
   {
+    "itemId": "luxilon-alu-power-soft",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "The lower-stiffness sister of ALU Power, with more dwell and softened feedback. In the firm 66 RA frame it takes the crisp edge off contact while keeping most of the ALU control, with a little more pace and a launch near the frame's flat line. Spin is snapback in the compact 16×19. 23–25 kg; single gauge 1.25. Full bed, or crosses under gut."
+  },
+  {
     "itemId": "luxilon-alu-power-spin",
     "itemKind": "string",
     "racquetId": "regna",
@@ -3819,6 +4446,17 @@
       "maxKg": 24
     },
     "note": "Pentagonal sister to ALU Power: slightly less smooth in contact, with far more spin access. In the firm 66 RA frame it plays firm, low and penetrating, with crisp feedback and the buzz filtered in the handle. Five-edge bite plus snapback in the spin-grommet 16×19. 22–24 kg; 1.23 or 1.27. Full bed or mains."
+  },
+  {
+    "itemId": "luxilon-alu-power-spin",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Pentagonal sister to ALU Power: slightly less smooth in contact, with far more spin access. In the firm 66 RA frame it plays firm, low and penetrating, with crisp feedback, the flexing shaft easing the feel. Five-edge bite plus snapback in the compact 16×19. 22–24 kg; 1.23 or 1.27. Full bed or mains."
   },
   {
     "itemId": "luxilon-alu-power-feel",
@@ -3887,6 +4525,17 @@
     "note": "ALU Power in thin gauges, tuned for feel and spin: livelier and more pocketing than the standard string, just as smooth. In the firm, powerful 66 RA frame the extra life adds a little pace and lift to the moderate launch. More snapback in the spin-grommet 16×19, and the thin string wears sooner. 23–25 kg; 1.15 or 1.20. Full bed or mains."
   },
   {
+    "itemId": "luxilon-alu-power-feel",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "ALU Power in thin gauges, tuned for feel and spin: livelier and more pocketing than the standard string, just as smooth. In the firm, low-powered 66 RA frame the extra life adds a little pace and lift to the flat flight. More snapback in the compact 16×19, and the thin string wears sooner. 23–25 kg; 1.15 or 1.20. Full bed or mains."
+  },
+  {
     "itemId": "luxilon-4g",
     "itemKind": "string",
     "racquetId": "regna",
@@ -3951,6 +4600,17 @@
       "maxKg": 23
     },
     "note": "Very firm round co-poly at 1.18 kg/mm with exceptional tension hold. In the firm 66 RA hoop it makes a low-powered bed with minimal dwell that reins in the frame's pace and flattens its moderate launch; the flax handle filters the buzz, not the shock. Snapback spin in the spin-grommet 16×19. 22–23 kg; 1.25 or 1.30. Full bed, or mains over gut."
+  },
+  {
+    "itemId": "luxilon-4g",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 23
+    },
+    "note": "Very firm round co-poly at 1.18 kg/mm with exceptional tension hold. In the firm, low-powered 66 RA hoop it makes a very controlled bed with minimal dwell: pace from the swing, a low, flat flight; the flexing shaft eases the feel, not the shock. Snapback spin in the compact 16×19. 22–23 kg; 1.25 or 1.30. Full bed, or mains over gut."
   },
   {
     "itemId": "luxilon-4g-rough",
@@ -4019,6 +4679,17 @@
     "note": "4G with a textured surface: the same tension hold and very firm, low-powered response, with much more grip on the ball. In the firm 66 RA hoop the bed keeps the ball low and flat, the buzz filtered in the handle. Friction-driven spin on top of snapback in the spin-grommet 16×19. 22–23 kg; single gauge 1.25. Full bed or mains."
   },
   {
+    "itemId": "luxilon-4g-rough",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 23
+    },
+    "note": "4G with a textured surface: the same tension hold and very firm, low-powered response, with much more grip on the ball. In the firm 66 RA hoop the ball stays low and flat, the contact crisp, the pace left to the swing. Friction-driven spin on top of snapback in the compact 16×19. 22–23 kg; single gauge 1.25. Full bed or mains."
+  },
+  {
     "itemId": "luxilon-4g-soft",
     "itemKind": "string",
     "racquetId": "regna",
@@ -4085,6 +4756,17 @@
     "note": "4G's tension stability at lower stiffness, between ALU Power Soft and standard 4G. In the firm 66 RA frame it gives a medium bed with more dwell than 4G and a muted contact; the launch stays moderate. Snapback spin in the spin-grommet 16×19, a long playable life. 23–24 kg; single gauge 1.25. Full bed or mains."
   },
   {
+    "itemId": "luxilon-4g-soft",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 24
+    },
+    "note": "4G's tension stability at lower stiffness, between ALU Power Soft and standard 4G. In the firm 66 RA frame it gives a medium bed with more dwell than 4G and a muted contact in place of the frame's crisp one; the flight stays flat. Snapback spin in the compact 16×19, a long playable life. 23–24 kg; single gauge 1.25. Full bed or mains."
+  },
+  {
     "itemId": "luxilon-element",
     "itemKind": "string",
     "racquetId": "regna",
@@ -4148,6 +4830,17 @@
       "maxKg": 25
     },
     "note": "Round co-poly at 0.85 kg/mm with IRIS fibre, soft for a Luxilon. In the firm, powerful 66 RA frame it adds dwell and comfort and lifts the launch a little above the frame's moderate line, rounding off the crisp feedback; spin is snapback in the spin-grommet 16×19. 24–25 kg; 1.30 firms the bed and lowers the launch. Full bed."
+  },
+  {
+    "itemId": "luxilon-element",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with IRIS fibre, soft for a Luxilon. In the firm, low-powered 66 RA frame it adds dwell, comfort and some pace, lifts the launch a little above the frame's flat line and rounds off the crisp feedback; spin is snapback in the compact 16×19. 24–25 kg; 1.30 firms the bed and lowers the launch. Full bed."
   },
   {
     "itemId": "luxilon-adrenaline",
@@ -4216,6 +4909,17 @@
     "note": "Pentagonal co-poly with sharper edges than ALU Power Spin: more aggressive grip, a little less smoothness. In the firm 66 RA frame it plays firm, low and penetrating, with crisp feedback and the buzz filtered in the handle. Strong edge bite plus snapback in the spin-grommet 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
   },
   {
+    "itemId": "luxilon-adrenaline",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Pentagonal co-poly with sharper edges than ALU Power Spin: more aggressive grip, a little less smoothness. In the firm 66 RA frame it plays firm, low and penetrating, with crisp feedback, the flexing shaft easing the feel. Strong edge bite plus snapback in the compact 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
+  },
+  {
     "itemId": "luxilon-m2-pro",
     "itemKind": "string",
     "racquetId": "regna",
@@ -4279,6 +4983,17 @@
       "maxKg": 25
     },
     "note": "Co-poly at 0.85 kg/mm with a multifilament-like response, aimed at players coming from gut or synthetic gut. In the firm, powerful 66 RA frame it cushions the crisp contact and adds liveliness and dwell, lifting the moderate launch; feedback is soft. Snapback spin in the spin-grommet 16×19. 24–25 kg; 1.30 adds control. Full bed."
+  },
+  {
+    "itemId": "luxilon-m2-pro",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Co-poly at 0.85 kg/mm with a multifilament-like response, aimed at players coming from gut or synthetic gut. In the firm, low-powered 66 RA frame it cushions the crisp contact, adds liveliness, dwell and pace, and lifts the flat flight; feedback is soft. Snapback spin in the compact 16×19. 24–26 kg; 1.30 adds control. Full bed."
   },
   {
     "itemId": "luxilon-eco-power",
@@ -4347,6 +5062,17 @@
     "note": "Bio-sourced co-poly, about 60% from renewable feedstock. In the firm 66 RA frame it plays medium-firm and smooth on a low launch, under the frame's moderate line, with the buzz filtered in the handle. Round, so spin is snapback in the spin-grommet 16×19. 23–24 kg; 1.25 or 1.30. Full bed."
   },
   {
+    "itemId": "luxilon-eco-power",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 24
+    },
+    "note": "Bio-sourced co-poly, about 60% from renewable feedstock. In the firm 66 RA frame it plays medium-firm and smooth on a low launch along the frame's flat line, with crisp, clean contact. Round, so spin is snapback in the compact 16×19. 23–24 kg; 1.25 or 1.30. Full bed."
+  },
+  {
     "itemId": "tourna-big-hitter-black-7",
     "itemKind": "string",
     "racquetId": "regna",
@@ -4411,6 +5137,17 @@
       "maxKg": 24
     },
     "note": "Seven-sided co-poly with sharper edges than most shaped strings. In the firm 66 RA frame it plays firm and low, under the frame's moderate line, with crisp feedback and the buzz filtered in the handle. Aggressive edge bite plus snapback in the spin-grommet 16×19. 22–24 kg; gauges 1.20–1.30. Full bed or mains."
+  },
+  {
+    "itemId": "tourna-big-hitter-black-7",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Seven-sided co-poly with sharper edges than most shaped strings. In the firm 66 RA frame it plays firm and low along the frame's flat line, with crisp feedback, the flexing shaft easing the feel. Aggressive edge bite plus snapback in the compact 16×19. 22–24 kg; gauges 1.20–1.30. Full bed or mains."
   },
   {
     "itemId": "tourna-big-hitter-blue-rough",
@@ -4479,6 +5216,17 @@
     "note": "Textured round co-poly at 1.05 kg/mm. In the firm 66 RA hoop the bed is firm, with a low launch and crisp feedback the flax handle softens only partly; the contact is less refined than that of the premium shaped strings. Texture-driven spin on top of snapback in the spin-grommet 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
   },
   {
+    "itemId": "tourna-big-hitter-blue-rough",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Textured round co-poly at 1.05 kg/mm. In the firm 66 RA hoop the bed is firm, with a low launch and crisp feedback the flexing shaft eases only partly; the contact is less refined than that of the premium shaped strings. Texture-driven spin on top of snapback in the compact 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
+  },
+  {
     "itemId": "tourna-big-hitter-silver-rough",
     "itemKind": "string",
     "racquetId": "regna",
@@ -4543,6 +5291,17 @@
       "maxKg": 25
     },
     "note": "Textured round co-poly at 0.92 kg/mm, softer than the rest of the Big Hitter line. In the firm 66 RA frame it gives a medium bed with more dwell and comfort than Blue Rough, softening the crisp contact, at the frame's moderate height. Texture plus snapback spin in the spin-grommet 16×19. 23–25 kg; single gauge 1.25. Full bed."
+  },
+  {
+    "itemId": "tourna-big-hitter-silver-rough",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Textured round co-poly at 0.92 kg/mm, softer than the rest of the Big Hitter line. In the firm 66 RA frame it gives a medium bed with more dwell and comfort than Blue Rough, softening the crisp contact, along the frame's flat line. Texture plus snapback spin in the compact 16×19. 23–25 kg; single gauge 1.25. Full bed."
   },
   {
     "itemId": "tourna-pro-16",
@@ -4611,6 +5370,17 @@
     "note": "No-frills round co-poly at 0.98 kg/mm, durable and inexpensive. In the firm, powerful 66 RA frame it plays firm and fairly flat; the depth comes from the frame, and the flax handle filters the buzz. Spin is snapback in the spin-grommet 16×19. 22–24 kg; single gauge 1.30. Full bed."
   },
   {
+    "itemId": "tourna-pro-16",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "No-frills round co-poly at 0.98 kg/mm, durable and inexpensive. In the firm, low-powered 66 RA frame it plays firm and flat, and neither string nor frame adds much pace: depth comes from the swing. Crisp feedback; spin is snapback in the compact 16×19. 22–24 kg; single gauge 1.30. Full bed."
+  },
+  {
     "itemId": "tourna-quasi-gut-armor",
     "itemKind": "string",
     "racquetId": "regna",
@@ -4676,6 +5446,17 @@
     "note": "Multifilament at 0.65 kg/mm with an armoured coating, built for gut-like comfort. In the firm, powerful 66 RA frame it absorbs much of the impact but adds power and launch to the frame's, so control is low. Little spin from a smooth round string, even with the spin grommets. 24–25 kg; single gauge 1.30. Full bed."
   },
   {
+    "itemId": "tourna-quasi-gut-armor",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Multifilament at 0.65 kg/mm with an armoured coating, built for gut-like comfort. In the firm, low-powered 66 RA frame it absorbs much of the impact and supplies the power and launch the frame holds back, so control is lower. Little spin from a smooth round string in the compact 16×19. 24–26 kg; single gauge 1.30. Full bed."
+  },
+  {
     "itemId": "tourna-pro-tour",
     "itemKind": "string",
     "racquetId": "regna",
@@ -4739,6 +5520,17 @@
       "maxKg": 25
     },
     "note": "Nylon synthetic gut at 0.55 kg/mm, of wrapped construction. As a full bed in the firm, powerful 66 RA frame it is very soft and very powerful, lifting the launch well above the frame's moderate line, with low control and quick tension loss. 24–25 kg; 1.30 or 1.35. As a budget cross under a poly main it adds comfort and pace."
+  },
+  {
+    "itemId": "tourna-pro-tour",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Nylon synthetic gut at 0.55 kg/mm, of wrapped construction. As a full bed in the firm, low-powered 66 RA frame it is very soft and very powerful, lifting the launch well above the frame's flat line, with low control and quick tension loss. 24–26 kg; 1.30 or 1.35. As a budget cross under a poly main it adds comfort and pace."
   },
   {
     "itemId": "toroline-k-pop",
@@ -4807,6 +5599,17 @@
     "note": "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the powerful 66 RA frame it reins in output and keeps a flat, driving line; the flax handle filters the buzz, leaving crisp feedback. Spin grommets free the tight 16×19 for edge bite plus snapback and high spin; Caviar holds tension. 23/24 kg, gauges set by the pack."
   },
   {
+    "itemId": "toroline-k-pop",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 23,
+      "crossesKg": 24
+    },
+    "note": "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the firm 66 RA frame, itself low in power, it gives a very controlled bed and a low, driving line; pace comes from the swing, and feedback stays crisp. Edge bite plus snapback in the compact 16×19 for high spin; Caviar holds tension. 23/24 kg, gauges set by the pack."
+  },
+  {
     "itemId": "toroline-k-pop-spin",
     "itemKind": "hybrid",
     "racquetId": "regna",
@@ -4871,6 +5674,17 @@
       "crossesKg": 23
     },
     "note": "O-Toro Spin pentagonal mains, with high string-to-ball friction, over slick O-Toro hex crosses for snapback; both about 0.95 kg/mm. In the firm 66 RA frame the medium, pocketing bed lifts the moderate launch into a heavy topspin arc with a steep drop, and the crisp feedback turns quiet. Very high spin in the spin-grommet 16×19. 22/23 kg."
+  },
+  {
+    "itemId": "toroline-k-pop-spin",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 23
+    },
+    "note": "O-Toro Spin pentagonal mains, with high string-to-ball friction, over slick O-Toro hex crosses for snapback; both about 0.95 kg/mm. In the firm 66 RA frame the medium, pocketing bed lifts the flat flight into a topspin arc with a steep drop, and the crisp feedback turns quiet. High spin in the compact 16×19. 22/23 kg."
   },
   {
     "itemId": "toroline-dreddy",
@@ -4939,6 +5753,17 @@
     "note": "Firm O-Toro Tour hex mains at 1.10 kg/mm over slick, medium O-Toro Snap round crosses. The mains bite and keep the firm 66 RA frame's launch low; the crosses add snapback and soften contact a little. Crisp feedback, the buzz filtered in the handle, high spin from edge bite plus snapback in the spin-grommet 16×19. 23/24 kg."
   },
   {
+    "itemId": "toroline-dreddy",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 23,
+      "crossesKg": 24
+    },
+    "note": "Firm O-Toro Tour hex mains at 1.10 kg/mm over slick, medium O-Toro Snap round crosses. The mains bite and keep the firm 66 RA frame's flight low and flat; the crosses add snapback and soften contact a little. Crisp feedback, little free pace, high spin from edge bite plus snapback in the compact 16×19. 23/24 kg."
+  },
+  {
     "itemId": "toroline-stevie",
     "itemKind": "hybrid",
     "racquetId": "regna",
@@ -5003,6 +5828,17 @@
       "crossesKg": 25
     },
     "note": "Firm O-Toro Tour hex mains over very soft Truffle X crosses, a PEEK polymer. The mains set launch and spin; the crosses add pocketing and power and take the crisp edge off contact in the firm 66 RA frame. In the spin-grommet 16×19 the hex mains still bite and snap back. 23/25 kg; Truffle X knots at 16 kg or below."
+  },
+  {
+    "itemId": "toroline-stevie",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 23,
+      "crossesKg": 25
+    },
+    "note": "Firm O-Toro Tour hex mains over very soft Truffle X crosses, a PEEK polymer. The mains set launch and spin; the crosses add pocketing and the power the firm 66 RA frame holds back, and take the crisp edge off contact. In the compact 16×19 the hex mains still bite and snap back. 23/25 kg; Truffle X knots at 16 kg or below."
   },
   {
     "itemId": "toroline-101",
@@ -5071,6 +5907,17 @@
     "note": "Medium-soft O-Toro hex mains over slick O-Toro Snap round crosses, both about 0.95 kg/mm. In the firm, powerful 66 RA frame the pocketing bed softens the crisp contact and lifts the moderate launch, with plenty of spin from bite plus snapback in the spin-grommet 16×19. Quiet feedback, the buzz filtered in the handle. 22/23 kg."
   },
   {
+    "itemId": "toroline-101",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 23
+    },
+    "note": "Medium-soft O-Toro hex mains over slick O-Toro Snap round crosses, both about 0.95 kg/mm. In the firm, low-powered 66 RA frame the pocketing bed softens the crisp contact, adds some pace and lifts the flat flight, with plenty of spin from bite plus snapback in the compact 16×19. Quiet feedback. 22/23 kg."
+  },
+  {
     "itemId": "toroline-o-snap",
     "itemKind": "hybrid",
     "racquetId": "regna",
@@ -5135,6 +5982,17 @@
       "crossesKg": 23
     },
     "note": "Medium-soft O-Toro hex mains over the firmer, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and gives the bed definition, and the firm cross keeps the 66 RA frame's launch at its moderate height where an all-soft hybrid would lift it. A medium bed, feedback filtered in the handle, high spin from bite plus snapback in the spin-grommet 16×19. 22/23 kg."
+  },
+  {
+    "itemId": "toroline-o-snap",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 23
+    },
+    "note": "Medium-soft O-Toro hex mains over the firmer, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and gives the bed definition, and the firm cross keeps the 66 RA frame's flight flat where an all-soft hybrid would lift it. A medium bed, contact softer than the frame's crisp norm, high spin from bite plus snapback in the compact 16×19. 22/23 kg."
   },
   {
     "itemId": "toroline-wasabi-pro",
@@ -5203,6 +6061,17 @@
     "note": "Square Wasabi mains over slick round Wasabi X crosses, so the sharp edges bite and then snap back freely. In the firm, powerful 66 RA frame the medium-firm bed is lively, with a less refined contact and a launch a little above the moderate line. Very high spin in the spin-grommet 16×19, with less directional predictability than K-Pop. 22/23 kg."
   },
   {
+    "itemId": "toroline-wasabi-pro",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 23
+    },
+    "note": "Square Wasabi mains over slick round Wasabi X crosses, so the sharp edges bite and then snap back freely. In the firm, low-powered 66 RA frame the medium-firm bed is lively and adds some pace, with a less refined contact and a launch a little above the flat line. High spin in the compact 16×19, with less directional predictability than K-Pop. 22/23 kg."
+  },
+  {
     "itemId": "toroline-what-the-hybrid",
     "itemKind": "hybrid",
     "racquetId": "regna",
@@ -5267,6 +6136,17 @@
       "crossesKg": 23
     },
     "note": "Square Wasabi mains over softer Toro Toro hex crosses at 0.95 kg/mm. Hex crosses slide less freely than a round one, so snapback is lower and spin edge-led, even in the spin-grommet 16×19; the contact is softer and quiet. In the firm 66 RA frame the medium bed sits between K-Pop's control and Wasabi Pro's liveliness, at the moderate height. 22/23 kg."
+  },
+  {
+    "itemId": "toroline-what-the-hybrid",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 23
+    },
+    "note": "Square Wasabi mains over softer Toro Toro hex crosses at 0.95 kg/mm. Hex crosses slide less freely than a round one, so snapback is lower and spin edge-led, more so in the compact 16×19; the contact is softer and quiet. In the firm 66 RA frame the medium bed sits between K-Pop's control and Wasabi Pro's liveliness, on a flat line. 22/23 kg."
   },
   {
     "itemId": "toroline-snapaholic",
@@ -5335,6 +6215,17 @@
     "note": "Soft octagonal Snapper mains at 0.85 kg/mm over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and the edges add bite: very high spin in the spin-grommet 16×19. In the firm 66 RA frame the med-firm bed is lively and elastic, and the firm cross keeps the launch at the frame's moderate height. 22/23 kg."
   },
   {
+    "itemId": "toroline-snapaholic",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 23
+    },
+    "note": "Soft octagonal Snapper mains at 0.85 kg/mm over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and the edges add bite: high spin in the compact 16×19. In the firm 66 RA frame the med-firm bed is lively and elastic, adding some pace, and the firm cross keeps the flight near the frame's flat line. 22/23 kg."
+  },
+  {
     "itemId": "toroline-cole",
     "itemKind": "hybrid",
     "racquetId": "regna",
@@ -5399,5 +6290,16 @@
       "crossesKg": 23
     },
     "note": "Firm O-Toro Tour hex mains at 1.10 kg/mm for control and tension hold, over O-Toro hex crosses at 0.95 for spin and softer contact. Hex-on-hex crosses slide less, so spin is edge-led even in the spin-grommet 16×19. In the firm 66 RA frame the bed is clean and penetrating, under the moderate line, with crisp feedback filtered in the handle. 22/23 kg."
+  },
+  {
+    "itemId": "toroline-cole",
+    "itemKind": "hybrid",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 23
+    },
+    "note": "Firm O-Toro Tour hex mains at 1.10 kg/mm for control and tension hold, over O-Toro hex crosses at 0.95 for spin and softer contact. Hex-on-hex crosses slide less, so spin is edge-led, more so in the compact 16×19. In the firm 66 RA frame the bed is clean and penetrating, with crisp feedback and pace left to the swing. 22/23 kg."
   }
 ]

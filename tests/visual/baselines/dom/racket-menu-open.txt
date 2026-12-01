@@ -124,6 +124,16 @@
                   "58 RA · 18×20 · 98 sq in"
             <div aria-labelledby="rpick-card-g2" class="rpick-group" role="group">
               <div class="rpick-brand" id="rpick-card-g2">
+                "Wilson"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="prostaff97classic" id="rpick-card-prostaff97classic" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "Pro Staff 97 Classic"
+                <span class="rpick-spec">
+                  "66 RA · 16×19 · 97 sq in"
+            <div aria-labelledby="rpick-card-g3" class="rpick-group" role="group">
+              <div class="rpick-brand" id="rpick-card-g3">
                 "Yonex"
               <div aria-selected="false" class="rpick-option" data-rpick-value="ezone1002025" id="rpick-card-ezone1002025" role="option">
                 <span aria-hidden="true" class="rpick-check">

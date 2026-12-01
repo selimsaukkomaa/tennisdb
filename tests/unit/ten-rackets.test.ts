@@ -4,8 +4,8 @@
 // v1.10, when the UI was made ready for about ten, it tests ten: the data's racquets plus
 // placeholders, each strung as in the Regna. Their names are the common frames proposed for the
 // data; their specs are made up for the test. Since v1.13 the Pure Drive is real, since v1.14
-// the EZONE 100 and since v1.15 the Pure Aero (the data's six plus four placeholders); they have
-// gut pairings where the placeholders have none.
+// the EZONE 100, since v1.15 the Pure Aero and since v1.16 the Pro Staff 97 (the data's seven
+// plus three placeholders); they have gut pairings where the placeholders have none.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { beforeAll, describe, expect, test } from 'vitest';
@@ -34,10 +34,9 @@ const PLACEHOLDERS: Racquet[] = [
   frame('test-speed-mp', 'Head', 'Speed MP', 100, 64),
   frame('test-blade-98', 'Wilson', 'Blade 98', 98, 62),
   frame('test-clash-100', 'Wilson', 'Clash 100', 100, 55),
-  frame('test-pro-staff-97', 'Wilson', 'Pro Staff 97', 97, 66),
 ];
 
-/** The data plus four racquets, every item strung in each as in the Regna; no gut pairings. */
+/** The data plus three racquets, every item strung in each as in the Regna; no gut pairings. */
 function withTenRackets(): TennisDb {
   const base = assembleDb();
   const regna = base.pairings.filter((p) => p.racquetId === 'regna');
@@ -98,7 +97,7 @@ describe('ten racquets from data alone', () => {
       'Wilson',
       '  Blade 98 · 62 RA · 16×19 · 98 sq in',
       '  Clash 100 · 55 RA · 16×19 · 100 sq in',
-      '  Pro Staff 97 · 66 RA · 16×19 · 97 sq in',
+      '  Pro Staff 97 Classic · 66 RA · 16×19 · 97 sq in',
       'Yonex',
       '  EZONE 100 2025 · 68 RA · 16×19 · 100 sq in',
       '  Percept 100D · 66 RA · 18×19 · 100 sq in',
@@ -267,23 +266,25 @@ describe('compare', () => {
       box('regna', id).checked = true;
       box('regna', id).dispatchEvent(new Event('change', { bubbles: true }));
     }
-    expect(pages()).not.toContain('test-pro-staff-97');
-    showRacquet('test-pro-staff-97');
-    expect(box('test-pro-staff-97', 'toroline-caviar').checked).toBe(true);
-    expect(box('test-pro-staff-97', 'toroline-vamos').checked).toBe(false);
+    expect(pages()).not.toContain('prostaff97classic');
+    showRacquet('prostaff97classic');
+    expect(box('prostaff97classic', 'toroline-caviar').checked).toBe(true);
+    expect(box('prostaff97classic', 'toroline-vamos').checked).toBe(false);
   });
 
   test('the modal menu offers every racquet, opens on the one on screen, shows its tensions', () => {
     click('#compare-open');
     expect($$('[data-rpick="compare"] [role="option"]')).toHaveLength(10);
-    expect($('[data-rpick="compare"] [data-rpick-current]').textContent).toBe('Pro Staff 97');
+    expect($('[data-rpick="compare"] [data-rpick-current]').textContent).toBe(
+      'Pro Staff 97 Classic',
+    );
     click('[data-rpick="compare"] [data-rpick-toggle]');
     click('#rpick-compare-ezone1002025');
     expect($('[data-rpick="compare"] [data-rpick-current]').textContent).toBe('EZONE 100 2025');
     // The modal draws the menu again; focus goes back to its new button.
     expect(document.activeElement).toBe($('[data-rpick="compare"] [data-rpick-toggle]'));
     // The page behind keeps its racquet.
-    expect($('#selector .sel-racquet').textContent).toBe('Pro Staff 97');
+    expect($('#selector .sel-racquet').textContent).toBe('Pro Staff 97 Classic');
     const tensions = $$('.cmp-cell-tension').map((c) => c.textContent);
     expect(tensions).toEqual([
       tensionLabel(pairingIn(db, 'toroline-o-toro-tour', 'ezone1002025').tension),
@@ -305,10 +306,10 @@ describe('search', () => {
     expect(strings.every((i) => i.racquet === 'test-blade-98')).toBe(true);
     expect(strings[0]!.sublabel).toMatch(/· Blade 98$/);
     expect(index.filter((i) => i.type === 'guthybrid')).toHaveLength(0);
-    showRacquet('pureaero2026');
-    const pa = rebuildIndex().filter((i) => i.type === 'guthybrid');
-    expect(pa).toHaveLength(7);
-    expect(pa.every((i) => i.racquet === 'pureaero2026')).toBe(true);
+    showRacquet('prostaff97classic');
+    const ps = rebuildIndex().filter((i) => i.type === 'guthybrid');
+    expect(ps).toHaveLength(7);
+    expect(ps.every((i) => i.racquet === 'prostaff97classic')).toBe(true);
     showRacquet('regna');
   });
 });

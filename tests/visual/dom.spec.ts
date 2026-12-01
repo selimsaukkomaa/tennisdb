@@ -92,6 +92,15 @@ const SCENARIOS: Scenario[] = [
     name: 'Pure Aero 2026, Natural gut',
     steps: [...racquet('pureaero2026'), '#btn-gut'],
   },
+  // the Pro Staff 97 Classic (v1.16): the Regna's tensions, nothing capped, its own gut ratings
+  {
+    name: 'Pro Staff 97 Classic, Toroline',
+    steps: racquet('prostaff97classic'),
+  },
+  {
+    name: 'Pro Staff 97 Classic, Natural gut',
+    steps: [...racquet('prostaff97classic'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

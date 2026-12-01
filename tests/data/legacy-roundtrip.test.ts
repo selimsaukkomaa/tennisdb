@@ -17,7 +17,8 @@
 // in the 67 Regna notes that cite it, applied after the other text edits.
 // v1.13 adds the Pure Drive 2025, a racket v0.990 never had: it is set aside with its 82
 // pairings and 7 gut pairings before the conversion (ADDED_RACQUETS), and nothing else is.
-// v1.14 adds the EZONE 100 2025 and v1.15 the Pure Aero 2026 the same way.
+// v1.14 adds the EZONE 100 2025, v1.15 the Pure Aero 2026 and v1.16 the Pro Staff 97 Classic the
+// same way.
 // v1.15 also names a split's sides ("Mains 23 / Crosses 24"); v0.990 printed "23/24", so the
 // conversion prints splits that way (legacyTension) and every other kind by tensionLabel.
 import { readFileSync } from 'node:fs';
@@ -58,6 +59,7 @@ const ADDED_RACQUETS = [
   { id: 'puredrive2025', pairings: 82, gutHybrids: 7 },
   { id: 'ezone1002025', pairings: 82, gutHybrids: 7 },
   { id: 'pureaero2026', pairings: 82, gutHybrids: 7 },
+  { id: 'prostaff97classic', pairings: 82, gutHybrids: 7 },
 ] as const;
 
 /** The data without the rackets added since v0.990; asserts each took exactly its own. */
