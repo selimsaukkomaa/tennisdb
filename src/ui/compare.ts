@@ -16,7 +16,7 @@ import { stiffnessBar } from '../core/stiffness';
 import { html, join, raw, type SafeHtml } from './html';
 import { pickerHtml } from './picker';
 import { on, state } from './state';
-import { feelTagsHtml } from './tables';
+import { feelTagsHtml, tensionHtml } from './tables';
 
 let db: TennisDb;
 const selection = new CompareSelection();
@@ -132,7 +132,9 @@ function cellHtml(row: AttrRow, entry: CompareItem, racquet: RacquetId): SafeHtm
       return html`<div class="cmp-feel">${feelTagsHtml(feelTags, ' ')}${feelSummary ? html`<div class="cmp-feel-summary">${feelSummary}</div>` : ''}${feelExpand ? html`<div class="cmp-feel-expand">${feelExpand}</div>` : ''}</div>`;
     }
     case 'tension':
-      return per?.tension ? html`<span class="cmp-tension">${per.tension}</span>` : DASH;
+      return per?.tension
+        ? html`<span class="cmp-tension">${tensionHtml(per.tension)}</span>`
+        : DASH;
     case 'note':
       return per?.note ? html`<div class="cmp-note">${per.note}</div>` : DASH;
   }

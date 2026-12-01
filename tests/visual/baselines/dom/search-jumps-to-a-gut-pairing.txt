@@ -230,7 +230,7 @@
                   <th title="How well the cross protects gut mains; only applies to gut-mains config">
                     "Gut Protection"
                   <th>
-                    "Tension (M/X)"
+                    "Tension (kg)"
                   <th>
                     "Notes"
               <tbody>
@@ -279,7 +279,11 @@
                       <div class="bar">
                         <div class="bar-fill gut-protection" style="width: 88%;">
                   <td class="gut-tension-cell">
-                    "24/22"
+                    <span class="tension-side">
+                      "Mains 24 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="gut-notes-cell">
                     "Gut mains over ALU Power Soft crosses: maximum dwell in a firm, low-powered frame — the gut adds power and the soft cross keeps the bed from firming up through the 18×19. ALU Power Soft is gentle on the gut. Two round strings, so spin relies on what the pattern allows. Plush, powerful."
                 <tr data-config="gut-mains" data-id="gh-percept-2">
@@ -327,7 +331,11 @@
                       <div class="bar">
                         <div class="bar-fill gut-protection" style="width: 50%;">
                   <td class="gut-tension-cell">
-                    "24/21"
+                    <span class="tension-side">
+                      "Mains 24 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 21"
                   <td class="gut-notes-cell">
                     "Gut mains over Caviar hex crosses: the hex edges give the 18×19 the bite two round strings can't, at the cost of gut life — plan on 7–9 hours. Firmer, livelier contact than the ALU Power Soft version. The spin-forward gut-mains option on this frame."
                 <tr data-config="gut-mains" data-id="gh-percept-3">
@@ -375,7 +383,11 @@
                       <div class="bar">
                         <div class="bar-fill gut-protection" style="width: 80%;">
                   <td class="gut-tension-cell">
-                    "24/22"
+                    <span class="tension-side">
+                      "Mains 24 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="gut-notes-cell">
                     "Wilson 17 gut mains over ALU Power crosses: thinner, livelier gut than VS Touch 16, with a firmer cross than ALU Power Soft. The bed sits between the plush ALU Soft pairing and the poly-mains configurations — more definition, less dwell. Round-on-round; spin from the pattern only."
                 <tr data-config="gut-crosses" data-id="gh-percept-4">
@@ -420,7 +432,11 @@
                     <span class="gut-dash">
                       "—"
                   <td class="gut-tension-cell">
-                    "23/25"
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 25"
                   <td class="gut-notes-cell">
                     "Caviar mains over gut crosses: the hex mains handle the 18×19's spin tax, gut crosses add power and feel a low-powered frame can use. Crosses move less than mains, so gut life is long. A firmer, lower-launch bed than any gut-mains pairing here."
                 <tr data-config="gut-crosses" data-id="gh-percept-5">
@@ -465,7 +481,11 @@
                     <span class="gut-dash">
                       "—"
                   <td class="gut-tension-cell">
-                    "22/24"
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
                   <td class="gut-notes-cell">
                     "ALU Power Spin pentagonal mains over gut crosses: sharper edge bite than the Caviar version for the dense pattern, with gut supplying dwell and feel. Both materials hold tension well, so this is a long-life setup. Firm-launching, medium contact through the 66 RA."
                 <tr data-config="gut-crosses" data-id="gh-percept-6">
@@ -510,7 +530,11 @@
                     <span class="gut-dash">
                       "—"
                   <td class="gut-tension-cell">
-                    "22/24"
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
                   <td class="gut-notes-cell">
                     "O-Toro Tour hex mains over gut crosses: the mains' tension stability and the gut's slow elasticity decline both hold up over time — a pairing that changes little across its life. Firm, low launch, hex bite for the 18×19, gut dwell in the crosses."
                 <tr data-config="gut-crosses" data-id="gh-percept-7">
@@ -555,7 +579,11 @@
                     <span class="gut-dash">
                       "—"
                   <td class="gut-tension-cell">
-                    "21/23"
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="gut-notes-cell">
                     "4G mains over Wilson 17 gut crosses: maximum tension lockdown from 4G plus gut's elastic recovery — one of the longest-lasting hybrids available. Round, very firm mains in a low-powered frame make this the lowest-powered gut pairing on the Percept; the gut adds comfort, not pace."
         " "

@@ -1137,8 +1137,12 @@
                       "Controlled"
                     <br>
                     "Square bite, hex control"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "Square mains supply the edge bite the 18×19 depends on, and Caviar crosses add tension hold in a pattern that shows loss early. Low launch on a low-launch frame; the med-firm bed keeps the low-powered Percept from feeling loose. Firm feedback through the 66 RA. 22/23 kg."
                 <tr data-feel="soft,plush,lively" data-id="toroline-k-pop-spin" data-shape="hexagonal,pentagonal" data-type="hybrid">
@@ -1177,8 +1181,12 @@
                       "Lively"
                     <br>
                     "Ball dives into court"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "21/22"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="notes">
                     "Pentagonal mains cover spin where the 18×19 restricts snapback; the slick O-Toro crosses recover some cross movement. A medium-soft bed in a low-powered frame: pocketing, higher launch than the Percept usually gives, less directional lockdown than K-Pop. 21/22 kg."
                 <tr data-feel="crisp,firm,lively" data-id="toroline-dreddy" data-shape="hexagonal,round" data-type="hybrid">
@@ -1217,8 +1225,12 @@
                       "Explosive"
                     <br>
                     "Bite + snapback"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "Firm hex mains define launch and spin in the 18×19; slick Snap crosses restore cross movement the dense pattern takes away and soften contact through the 66 RA. A firm-launching, medium-contact bed — more feel than K-Pop, less lockdown. 22/23 kg."
                 <tr data-feel="firm,plush" data-id="toroline-stevie" data-shape="hexagonal,round" data-type="hybrid">
@@ -1257,8 +1269,12 @@
                       "Precise"
                     <br>
                     "Tour control + comfort"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/24"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
                   <td class="notes">
                     "Truffle X crosses add power and dwell to a low-powered frame; the 18×19 contains the crosses' softness so the firm hex mains keep directional control. Softer contact than any full-poly Percept bed. The cross-tension ceiling of 16 kg applies regardless of the listed 24. 22/24 kg listed."
                 <tr data-feel="soft,plush,lively" data-id="toroline-101" data-shape="hexagonal,round" data-type="hybrid">
@@ -1297,8 +1313,12 @@
                       "Lively"
                     <br>
                     "Spin + comfort"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "21/22"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="notes">
                     "Two medium-soft strings in a firm, low-powered frame: the 18×19 firms the bed and pulls launch down, hex mains supply spin where snapback is limited, and the slick crosses recover some cross movement. Contact is soft through the 66 RA; directional control is looser than the firmer hybrids. 21/22 kg."
                 <tr data-feel="crisp,soft,lively" data-id="toroline-o-snap" data-shape="hexagonal,round" data-type="hybrid">
@@ -1337,8 +1357,12 @@
                       "Responsive"
                     <br>
                     "Faster snapback"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "21/22"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="notes">
                     "The firmer Snap TF cross gives a soft-main hybrid definition the low-powered Percept can use — launch stays low and the bed stays firm through the 18×19. Hex mains supply the spin; the slick cross recovers some movement. Medium bed, clearer feedback than the 101 through the 66 RA. 21/22 kg."
                 <tr data-feel="firm" data-id="toroline-wasabi-pro" data-shape="round,square" data-type="hybrid">
@@ -1377,8 +1401,12 @@
                       "Bite"
                     <br>
                     "Pure spin machine"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "21/22"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="notes">
                     "Square edges are the spin source in the 18×19, and the slick Wasabi X crosses recover some of the cross movement the dense pattern takes away. Med-firm bed, low launch through a low-launch frame, lively contact. Spin stays high; control is looser than K-Pop. 21/22 kg."
                 <tr data-feel="soft,plush" data-id="toroline-what-the-hybrid" data-shape="hexagonal,square" data-type="hybrid">
@@ -1417,8 +1445,12 @@
                       "Bite"
                     <br>
                     "Wasabi bite + Toro feel"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "21/22"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="notes">
                     "Square mains supply the friction the 18×19 needs; the softer Toro Toro crosses add pocketing to a low-powered frame. Cross movement is limited by both the hex-on-square contact and the dense pattern, so spin is edge-driven. Medium, damped bed through the 66 RA. 21/22 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-snapaholic" data-shape="octagonal,round" data-type="hybrid">
@@ -1457,8 +1489,12 @@
                       "Bite"
                     <br>
                     "Shaped mains + slick crosses"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "21/22"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="notes">
                     "Octagonal mains supply the friction the 18×19 relies on; the slick, firm Snap TF cross recovers cross movement and keeps the bed defined in a low-powered frame. Med-firm, low-launch, high-spin bed with clearer feedback than a soft-cross hybrid. 21/22 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-cole" data-shape="hexagonal" data-type="hybrid">
@@ -1497,8 +1533,12 @@
                       "Crisp"
                     <br>
                     "Control mains + spin crosses"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "21/22"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
                   <td class="notes">
                     "Firm hex mains keep the low-powered Percept's bed defined; O-Toro crosses add spin and take the edge off the contact through the 66 RA. Edge bite from both strings covers the 18×19's spin tax; snapback is limited by hex-on-hex crossings. Firm-launching, medium-firm bed. 21/22 kg."
               " "

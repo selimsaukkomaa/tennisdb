@@ -17,7 +17,9 @@
 // in the 67 Regna notes that cite it, applied after the other text edits.
 // v1.13 adds the Pure Drive 2025, a racket v0.990 never had: it is set aside with its 82
 // pairings and 7 gut pairings before the conversion (ADDED_RACQUETS), and nothing else is.
-// v1.14 adds the EZONE 100 2025 the same way.
+// v1.14 adds the EZONE 100 2025 and v1.15 the Pure Aero 2026 the same way.
+// v1.15 also names a split's sides ("Mains 23 / Crosses 24"); v0.990 printed "23/24", so the
+// conversion prints splits that way (legacyTension) and every other kind by tensionLabel.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
@@ -25,7 +27,7 @@ import { assembleDb, copy } from '../../src/core/db';
 import { racquetLabel } from '../../src/core/labels';
 import { tensionLabel } from '../../src/core/pairings';
 import { ratingBar, type RatingAxis } from '../../src/core/ratings';
-import type { GutPairing, Hybrid, TennisDb } from '../../src/core/types';
+import type { GutPairing, Hybrid, Tension, TennisDb } from '../../src/core/types';
 import { feelTokens, stiffnessBar } from '../../src/core/stiffness';
 import { GRIP_TAG_COLOURS, STRING_TAG_COLOURS } from '../../src/core/tags';
 import { specHtml } from '../../src/ui/tables';
@@ -55,6 +57,7 @@ const legacyJson = legacyHtml.match(
 const ADDED_RACQUETS = [
   { id: 'puredrive2025', pairings: 82, gutHybrids: 7 },
   { id: 'ezone1002025', pairings: 82, gutHybrids: 7 },
+  { id: 'pureaero2026', pairings: 82, gutHybrids: 7 },
 ] as const;
 
 /** The data without the rackets added since v0.990; asserts each took exactly its own. */
@@ -83,6 +86,10 @@ function withBars<T extends object>(rec: T, fields: readonly RatingAxis[]): T {
   return copy as T;
 }
 
+/** A tension as v0.990 printed it: a split as "23/24", every other kind by tensionLabel. */
+const legacyTension = (t: Tension): string =>
+  t.kind === 'split' ? `${t.mainsKg}/${t.crossesKg}` : tensionLabel(t);
+
 /** TENNIS_DB as v0.990 stored it: perRacquet inside each item, gut pairings keyed by racquet. */
 function toV0990(db: TennisDb): unknown {
   const { pairings, ...rest } = db;
@@ -90,7 +97,7 @@ function toV0990(db: TennisDb): unknown {
     Object.fromEntries(
       pairings
         .filter((p) => p.itemId === itemId)
-        .map((p) => [p.racquetId, { tension: tensionLabel(p.tension), note: p.note }]),
+        .map((p) => [p.racquetId, { tension: legacyTension(p.tension), note: p.note }]),
     );
   // v0.996 linked each hybrid side to its string; v0.990 had only the name.
   const withoutLink = (side: Hybrid['mains']) => {
@@ -103,7 +110,7 @@ function toV0990(db: TennisDb): unknown {
   for (const { racquetId, ...p } of db.gutHybrids) {
     (gut[racquetId] ??= []).push({
       ...withBars(p, ['power', 'spin', 'comfort', 'gutProtection']),
-      tension: tensionLabel(p.tension),
+      tension: legacyTension(p.tension),
     });
   }
   return {

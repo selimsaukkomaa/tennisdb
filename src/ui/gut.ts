@@ -8,6 +8,7 @@ import { ratingBar } from '../core/ratings';
 import type { Bar, Copy, GutPairing, GutSide, RacquetId, TennisDb } from '../core/types';
 import { html, join, raw, type SafeHtml } from './html';
 import { on } from './state';
+import { tensionHtml } from './tables';
 
 let db: TennisDb;
 let copy: Copy;
@@ -35,7 +36,7 @@ function intro(): SafeHtml {
 
 function row(p: GutPairing): SafeHtml {
   const mains = p.config === 'gut-mains';
-  return html`<tr data-config="${p.config}" data-id="${p.id}"><td class="gut-config-cell ${mains ? 'gut-config-mains' : 'gut-config-crosses'}"><span class="gut-config-icon">${mains ? '⬆' : '⬇'}</span><span class="gut-config-label">${mains ? 'Gut Mains' : 'Gut Crosses'}</span></td><td class="gut-string-cell">${stringPill(p.mains)}</td><td class="gut-string-cell">${stringPill(p.crosses)}</td><td class="gut-feel-cell">${p.feelLabel || ''}</td><td>${bar('power', ratingBar('power', p.power))}</td><td>${bar('spin', ratingBar('spin', p.spin))}</td><td>${bar('comfort', ratingBar('comfort', p.comfort))}</td><td>${bar('gut-protection', ratingBar('gutProtection', p.gutProtection))}</td><td class="gut-tension-cell">${tensionLabel(p.tension)}</td><td class="gut-notes-cell">${p.notes}</td></tr>`;
+  return html`<tr data-config="${p.config}" data-id="${p.id}"><td class="gut-config-cell ${mains ? 'gut-config-mains' : 'gut-config-crosses'}"><span class="gut-config-icon">${mains ? '⬆' : '⬇'}</span><span class="gut-config-label">${mains ? 'Gut Mains' : 'Gut Crosses'}</span></td><td class="gut-string-cell">${stringPill(p.mains)}</td><td class="gut-string-cell">${stringPill(p.crosses)}</td><td class="gut-feel-cell">${p.feelLabel || ''}</td><td>${bar('power', ratingBar('power', p.power))}</td><td>${bar('spin', ratingBar('spin', p.spin))}</td><td>${bar('comfort', ratingBar('comfort', p.comfort))}</td><td>${bar('gut-protection', ratingBar('gutProtection', p.gutProtection))}</td><td class="gut-tension-cell">${tensionHtml(tensionLabel(p.tension))}</td><td class="gut-notes-cell">${p.notes}</td></tr>`;
 }
 
 function table(racquet: RacquetId): SafeHtml {
@@ -43,7 +44,7 @@ function table(racquet: RacquetId): SafeHtml {
   if (pairings.length === 0) {
     return raw('<div class="gut-empty">No gut hybrid pairings configured for this racket.</div>');
   }
-  return html`<div class="gut-table-wrap"><table class="gut-table"><thead><tr><th>Config</th><th>Mains</th><th>Crosses</th><th>Feel</th><th>Power</th><th>Spin</th><th>Comfort</th><th title="How well the cross protects gut mains; only applies to gut-mains config">Gut Protection</th><th>Tension (M/X)</th><th>Notes</th></tr></thead><tbody>${pairings.map(row)}</tbody></table></div>`;
+  return html`<div class="gut-table-wrap"><table class="gut-table"><thead><tr><th>Config</th><th>Mains</th><th>Crosses</th><th>Feel</th><th>Power</th><th>Spin</th><th>Comfort</th><th title="How well the cross protects gut mains; only applies to gut-mains config">Gut Protection</th><th>Tension (kg)</th><th>Notes</th></tr></thead><tbody>${pairings.map(row)}</tbody></table></div>`;
 }
 
 /** Fills a racquet's gut view: the intro, then the pairings table. Shown when "Natural gut" is picked. */

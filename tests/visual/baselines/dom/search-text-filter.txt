@@ -618,8 +618,12 @@
                       "Controlled"
                     <br>
                     "Square bite, hex control"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "23/24"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
                   <td class="notes">
                     "The flagship Toroline hybrid — Karue Sell's setup. Wasabi square mains bite the ball; Caviar hex crosses hold tension and keep launch low. In the open 16×19: high spin from edge bite plus snapback, low power, tight directional response. Med-firm bed in the 65 RA frame, feedback clear."
               " "

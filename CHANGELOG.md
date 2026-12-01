@@ -6,6 +6,202 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.15 — The Pure Aero 2026
+
+**Date:** 2026-12-01
+**Base:** v1.14 (the EZONE 100 2025)
+**Status:** data release with two visible changes. The first is the third of the common
+rackets: the Babolat Pure Aero 2026 joins with its frame profile, a pairing for each of the 82
+strings and hybrids, and seven gut setups. The owner's calls, 2026-11-30:
+- the Pure Aero was picked as the next racket;
+- the profile was approved as drafted, before any note was written;
+- the notes were approved after a sample of five.
+
+The second, the owner's call on 2026-12-01: split tensions name their sides, "Mains 23 /
+Crosses 24" where they read "23/24".
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The racket
+
+- **In `racquets.json`:** `pureaero2026`, Babolat Pure Aero 2026, 100 sq in, 16×19, 66 RA
+  (Tennis Warehouse's strung figure; Babolat gives 69 ± 3 unstrung). It comes last in the file,
+  so a first visit still opens on the Regna 100. The menu lists it first under Babolat (models
+  A–Z).
+- **The profile:** two hands-on reviews (Tennis Warehouse, four testers; Tennisnerd, three), and
+  four articles for construction and specs only: Babolat's two pages, Tennisnerd's launch article
+  and Tennis Warehouse's product page. Specs: 318 g strung, 4 pts HL, swingweight 320, beam
+  23/26/23 mm. Construction: Aeromodular 4 (a throat and beam reshaped to cut drag), FSI Spin (a
+  tight 16×19 with spin grommets at 6 and 12 o'clock and the Woofer system), NF2 Tech 2.0 (flax
+  in the handle).
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Pure Aero 2026 | crisp | high | medium | high | medium | medium | medium | 6 |
+
+- **The closest calls:** feel is "crisp", not "neutral": four testers read it as crisp, firm,
+  lively or a little metallic, one as plush; the others give no reading. Comfort is "medium",
+  not "high": both reviews find it comfortable for its stiffness, and "high" on the Regna means
+  easy even on a tendinitis-prone arm.
+- **Not used:** Tennis Express's review (the site refuses automated reading); Tennis Gear
+  Guide's "review", which involves no hitting; RacquetGuys' article, whose text could not be
+  read. Tennis.com and TennisCompanion have not reviewed this frame.
+
+## Tensions
+
+- **The rule** gives an offset of 0: the same 16×19 and head size as the Regna, and
+  (66 − 65) / 7 rounds to 0.
+- **The cap:** Babolat rates the frame 21–25 kg (46–55 lb), and 11 of the 89 items (82
+  pairings, 7 gut setups) went above 25. As for the Pure Drive, nothing goes above the maker's
+  maximum:
+  - 8 ranges stop at 25 (24–26 → 24–25): Snapper, Super Toro, Vanquish Multi, Poly Tour Air,
+    Tour Super 850 Multi, M2 Pro, Quasi-Gut Armor, Pro Tour;
+  - 3 gut splits move down whole, keeping their mains/crosses gap: VS Touch over ALU Power
+    26/24 → 25/23, VS Touch over Caviar 26/23 → 25/22, Caviar over VS Touch 24/26 → 23/25.
+
+  No range would start at 25, so no item is "max 25"; Truffle X stays at 25 kg with 5%
+  prestretch. Nothing falls below the 21 kg minimum. The capped notes give their band as it now
+  stands.
+
+## Notes
+
+- **82 pairings and 7 gut notes**, written to the note order with the profile as step 2: 49–63
+  words, median 61. A sample of five was approved first, then all 89.
+- **The texts:** as for the Pure Drive and the EZONE, the band is stated in kilograms, a
+  disputed stiffness gets no figure, and no reviewer or player is named. The frame is "firm" at
+  66 RA where the other two are "stiff"; its crisp contact, the flax in the handle, the moderate
+  launch and the spin grommets carry the profile into the notes. The pattern reads "the
+  spin-grommet 16×19" where the other frames have "the open 16×19" (the sample's five: "the
+  tight 16×19").
+
+## Natural gut
+
+- **The Regna's seven setups**, at the Regna's tensions capped as above, with new notes.
+- **Ratings set for this frame** from its profile against the Regna's: power as the Pure Drive's
+  and the EZONE's (all three high on the same 16×19); spin the Regna's plus 4, a step above both,
+  for the spin frame; comfort midway between the Pure Drive's and the EZONE's, a frame less stiff
+  than either but crisp where the EZONE is damped; gut protection as the Pure Drive's, a firm
+  frame whose spin grommets let the mains move more. Nine rating words differ from the Regna's
+  (three power, one spin, five comfort); the feel labels are the Regna's.
+
+## Split tensions
+
+The owner's calls, 2026-12-01: a split tension, for a hybrid or a gut setup, read as two bare
+numbers ("23/24"). It now names its sides, mains first.
+- **The label** (`tensionLabel`, `src/core/pairings.ts`) reads "Mains 23 / Crosses 24" in
+  every view: the hybrid tables, the gut tables, the compare window, the phone cards and search,
+  which now matches the new text in place of "23/24". Ranges, "max" and prestretch labels are
+  unchanged.
+- **The gut table's header** reads "Tension (kg)" where it read "Tension (M/X)", like the
+  strings tables.
+- **The layout:** a split may break after its slash and nowhere else (`tensionHtml`,
+  `src/ui/tables.ts`). On one line the label pushed the desktop gut table past its frame and cut
+  off the notes. Now the desktop tables show it on two lines, "Mains 23 /" over "Crosses 24".
+  The phone cards and the compare window have the room and keep it on one line. The other
+  labels still never break.
+- **The notes are unchanged** (the owner's call): 79 notes give a split as "22/23 kg". They are
+  58 of the 60 hybrid notes (28 in the owner's three rackets, 30 in the new three) and the new
+  rackets' 21 gut notes.
+
+## Tests
+
+- **The round trip** sets the Pure Aero aside as well (`ADDED_RACQUETS`: its racket, 82 pairings
+  and 7 gut setups).
+- **Ten rackets:** the data's six plus four placeholders. The Pure Aero placeholder is gone: the
+  keyboard step lands on the real one, the checks that need a racket without gut pairings (the
+  empty gut message, search) use the Blade 98 placeholder, and search's gut check uses the real
+  Pure Aero.
+- **Counts:** six rackets in the menu and in search, 42 gut setups.
+- **The split label:** the round trip prints a split as v0.990 did, "23/24" (`legacyTension`),
+  and every other kind by `tensionLabel`, so the data is still compared value for value. A new
+  unit test checks each kind's label (`tests/unit/labels.test.ts`).
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-01, then `--update-snapshots=all`:
+
+- **New:** one pixel view, "Pure Aero 2026" (at both sizes), and two DOM scenarios, "Pure Aero
+  2026, Toroline" and "Pure Aero 2026, Natural gut". That makes 21 views and 32 scenarios.
+- **Changed:** the racket menu, which lists the Pure Aero first under Babolat: the "racket menu
+  open" view at both sizes and its DOM scenario (one option added). The Pure Drive 2025 phone
+  view changed too, by one button's hover shade (157 pixels): its option sits a row lower in the
+  menu, so the pointer now rests on Natural gut after the pick. Nine views differed only below
+  the per-pixel threshold and were restored.
+- **Changed by the split label** (approved with screenshots the same day, then a second
+  `--update-snapshots=all`):
+  - 25 of the 32 DOM scenarios, each one that shows a hybrid table, a gut table or a hybrid in
+    compare. The changes are 215 labels and 6 gut headers, nothing else.
+  - Four pixel views: "compare open (2 strings + 1 hybrid)" and "compare modal panel, Percept"
+    at both sizes, "Natural gut (Regna)" on desktop, and "Natural gut table (Pro Tour 630)" at
+    both sizes (73 pixels taller on desktop, from the two-line labels).
+  - Six more views differed only below the per-pixel threshold and were restored.
+
+---
+
+## Data corrections
+
+None: the racket is new.
+
+## Flags left open
+
+Since v1.14, plus these:
+
+- **Pure Aero power:** Tennis Warehouse's spec listing says "Low-Medium", against "high" in both
+  playtests. The word rests on the playtests.
+- **Pure Aero feel:** one Tennis Warehouse tester finds it plush and softer; four others crisp,
+  firm, lively or a little metallic. Kept "crisp".
+- **Pure Aero launch:** one Tennis Warehouse tester finds it launchy at times; two others there
+  find it normal, and Tennisnerd flatter and lower. Kept "medium".
+- **Pure Aero stability:** rests on Tennis Warehouse alone, whose four testers find it stable;
+  Tennisnerd's review does not cover it for the 100. Kept "medium".
+- **Pure Aero control:** one Tennis Warehouse tester finds it less precise than the Pure Aero
+  98, and one Tennisnerd tester had to shorten the backhand swing; the others find it
+  directional. Kept "medium".
+- **Pure Aero handle technology:** Tennisnerd's review calls it "Flex Tech 2.0"; Babolat and
+  Tennisnerd's launch article, NF2 Tech 2.0. Kept Babolat's name.
+- **Pure Aero flax:** Babolat says only that the flax is placed strategically, and Tennis
+  Warehouse "in key locations"; both Tennisnerd pages put it in the handle. The texts follow
+  Tennisnerd.
+
+## Verification
+
+`npm run check` passes: 388 Vitest tests (the tests above changed; one was added, for the
+tension labels), and the browser suite, 77 passed and 33 skipped on the Mac. On CI the pixel
+views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes and the
+  three added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the three new rackets at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.14 | v1.15 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 455,574 | 505,157 | +49,583 |
+| gzip | 94,538 | 99,549 | +5,011 bytes |
+
+Nearly all of it is the Pure Aero's data: 39,805 bytes of pairings, 5,141 of gut setups and
+4,093 of racket and profile. The split label's code and CSS add 545 bytes (170 gzipped).
+
+## Still open
+
+Unchanged from v1.14, except:
+
+- **Common rackets:** the Pure Aero 2026 is done. Four remain, one per release, each with its
+  profile shown first, then a sample of five notes: Pro Staff 97 v15 (offset 0), Blade 98 v10
+  (−1), Speed MP 2026 (−1), Clash 100 v3 (−2).
+- **A minimum tension:** now needed before any of the four. The rule caps tensions at the
+  maker's maximum but says nothing of the minimum: the Pro Staff, Blade and Speed would start 42
+  ranges below theirs, the Clash 48 items wholly below.
+- **The three rackets' notes:** still to be revised against the profiles, a sample of five
+  first.
+- **New flags:** above.
+
+---
+
 # v1.14 — The EZONE 100 2025
 
 **Date:** 2026-11-30

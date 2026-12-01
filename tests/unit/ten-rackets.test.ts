@@ -3,9 +3,9 @@
 // racquet-dependent part of the UI picks them up. v1.8 to v1.9 tested a fourth racquet; since
 // v1.10, when the UI was made ready for about ten, it tests ten: the data's racquets plus
 // placeholders, each strung as in the Regna. Their names are the common frames proposed for the
-// data; their specs are made up for the test. Since v1.13 the Pure Drive is real, and since
-// v1.14 the EZONE 100 (the data's five plus five placeholders); they have gut pairings where the
-// placeholders have none.
+// data; their specs are made up for the test. Since v1.13 the Pure Drive is real, since v1.14
+// the EZONE 100 and since v1.15 the Pure Aero (the data's six plus four placeholders); they have
+// gut pairings where the placeholders have none.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { beforeAll, describe, expect, test } from 'vitest';
@@ -31,14 +31,13 @@ const frame = (
 ): Racquet => ({ id, brand, model, headSizeSqIn, pattern: { mains: 16, crosses: 19 }, ra });
 
 const PLACEHOLDERS: Racquet[] = [
-  frame('test-pure-aero', 'Babolat', 'Pure Aero', 100, 67),
   frame('test-speed-mp', 'Head', 'Speed MP', 100, 64),
   frame('test-blade-98', 'Wilson', 'Blade 98', 98, 62),
   frame('test-clash-100', 'Wilson', 'Clash 100', 100, 55),
   frame('test-pro-staff-97', 'Wilson', 'Pro Staff 97', 97, 66),
 ];
 
-/** The data plus five racquets, every item strung in each as in the Regna; no gut pairings. */
+/** The data plus four racquets, every item strung in each as in the Regna; no gut pairings. */
 function withTenRackets(): TennisDb {
   const base = assembleDb();
   const regna = base.pairings.filter((p) => p.racquetId === 'regna');
@@ -91,7 +90,7 @@ describe('ten racquets from data alone', () => {
   test('the card menu lists all ten by brand, A–Z, the racquet on screen ticked', () => {
     expect(menuText('card')).toEqual([
       'Babolat',
-      '  Pure Aero · 67 RA · 16×19 · 100 sq in',
+      '  Pure Aero 2026 · 66 RA · 16×19 · 100 sq in',
       '  Pure Drive 2025 · 69 RA · 16×19 · 100 sq in',
       'Head',
       '  Pro Tour 630 · 58 RA · 18×20 · 98 sq in',
@@ -165,7 +164,7 @@ describe('ten racquets from data alone', () => {
     key('ArrowUp');
     expect(list.getAttribute('aria-activedescendant')).toBe('rpick-card-percept');
     key('Home');
-    expect(list.getAttribute('aria-activedescendant')).toBe('rpick-card-test-pure-aero');
+    expect(list.getAttribute('aria-activedescendant')).toBe('rpick-card-pureaero2026');
     key('ArrowDown');
     key('Enter');
     expect($('#selector .sel-racquet').textContent).toBe('Pure Drive 2025');
@@ -199,8 +198,8 @@ describe('the strings choice carries over', () => {
 
   test('so does natural gut, with the empty message where a racquet has no gut pairings', () => {
     click('#btn-gut');
-    showRacquet('test-pure-aero');
-    const view = $('#test-pure-aero-gut-section');
+    showRacquet('test-blade-98');
+    const view = $('#test-blade-98-gut-section');
     expect(view.classList.contains('active')).toBe(true);
     expect(view.querySelector('.gut-empty')?.textContent).toBe(
       'No gut hybrid pairings configured for this racket.',
@@ -212,9 +211,9 @@ describe('the strings choice carries over', () => {
     click('#strings-switcher [data-nav-brand="toroline"]');
     expect($('#regna-gut-section').classList.contains('active')).toBe(false);
     // A hidden page takes the choice when it is shown again.
-    showRacquet('test-pure-aero');
+    showRacquet('test-blade-98');
     expect(view.classList.contains('active')).toBe(false);
-    expect($('#test-pure-aero-toroline-section').classList.contains('active')).toBe(true);
+    expect($('#test-blade-98-toroline-section').classList.contains('active')).toBe(true);
     showRacquet('regna');
   });
 
@@ -298,18 +297,18 @@ describe('compare', () => {
 
 describe('search', () => {
   test('lists every racquet, and each string once, opening in the racquet on screen', () => {
-    showRacquet('test-pure-aero');
+    showRacquet('test-blade-98');
     const index = rebuildIndex();
     expect(index.filter((i) => i.type === 'racquet')).toHaveLength(10);
     const strings = index.filter((i) => i.type === 'string');
     expect(strings).toHaveLength(72);
-    expect(strings.every((i) => i.racquet === 'test-pure-aero')).toBe(true);
-    expect(strings[0]!.sublabel).toMatch(/· Pure Aero$/);
+    expect(strings.every((i) => i.racquet === 'test-blade-98')).toBe(true);
+    expect(strings[0]!.sublabel).toMatch(/· Blade 98$/);
     expect(index.filter((i) => i.type === 'guthybrid')).toHaveLength(0);
-    showRacquet('puredrive2025');
-    const pd = rebuildIndex().filter((i) => i.type === 'guthybrid');
-    expect(pd).toHaveLength(7);
-    expect(pd.every((i) => i.racquet === 'puredrive2025')).toBe(true);
+    showRacquet('pureaero2026');
+    const pa = rebuildIndex().filter((i) => i.type === 'guthybrid');
+    expect(pa).toHaveLength(7);
+    expect(pa.every((i) => i.racquet === 'pureaero2026')).toBe(true);
     showRacquet('regna');
   });
 });

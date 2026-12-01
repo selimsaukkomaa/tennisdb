@@ -961,5 +961,179 @@
         }
       ]
     }
+  },
+  {
+    "id": "pureaero2026",
+    "brand": "Babolat",
+    "model": "Pure Aero 2026",
+    "headSizeSqIn": 100,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 66,
+    "profile": {
+      "edition": "The 2026 model, the 9th generation.",
+      "summary": "Thick-beam 100 (23/26/23 mm) in graphite, firm at 66 RA, with a throat and beam reshaped to cut drag, spin grommets on a tight 16×19 and flax in the handle to filter vibration. Head-light at 318 g strung and fast through the air. Heavy topspin and easy power come on a moderate trajectory, contact is crisp but not harsh, and it holds steady for its weight.",
+      "construction": [
+        {
+          "name": "Aeromodular 4",
+          "text": "The throat and beam are reshaped, with a reworked core and plastic parts built in, to cut air drag and quicken the swing.",
+          "sources": [
+            "babolat-pa-2026",
+            "babolat-gen9-2026",
+            "tw-pa-2026",
+            "tennisnerd-news-2026",
+            "tennisnerd-2026",
+            "tw-2026"
+          ]
+        },
+        {
+          "name": "FSI Spin",
+          "text": "A tight 16×19 with spin grommets at 6 and 12 o'clock and the Woofer system, for more string movement and a longer hold on the ball.",
+          "sources": [
+            "babolat-pa-2026",
+            "tw-pa-2026"
+          ]
+        },
+        {
+          "name": "NF2 Tech 2.0",
+          "text": "Natural flax fibres laid in one direction in the handle, to filter vibration before it reaches the hand.",
+          "sources": [
+            "babolat-pa-2026",
+            "tennisnerd-news-2026",
+            "tennisnerd-2026",
+            "tw-pa-2026",
+            "tw-2026"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 318,
+        "balancePtsHL": 4,
+        "swingweight": 320,
+        "beamMm": [
+          23,
+          26,
+          23
+        ],
+        "sources": [
+          "tw-2026",
+          "tw-pa-2026",
+          "tennisnerd-news-2026",
+          "babolat-pa-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "crisp",
+          "basis": "Crisp and lively, with a clean, high-pitched response at contact; firm without turning harsh.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "power": {
+          "word": "high",
+          "basis": "Easy pace and depth from the fast swing, with heavy spin on the ball.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "launch": {
+          "word": "medium",
+          "basis": "Moderate height, lower than most spin frames: clearance over the net with topspin, a flatter line on drives; at times it lifts the ball.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "spin": {
+          "word": "high",
+          "basis": "Heavy topspin comes easily from the fast swing, and slice bites; the 16×19 is spaced tighter than most spin frames'.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady against hard-hit balls for its weight, without twisting; it leans to speed through the air over mass.",
+          "sources": [
+            "tw-2026"
+          ]
+        },
+        "comfort": {
+          "word": "medium",
+          "basis": "Easier on the arm than its stiffness suggests: little vibration and nothing harsh at contact, though the frame stays firm.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "control": {
+          "word": "medium",
+          "basis": "Directional on flat and spin shots, with a forgiving sweet spot; long, fast swings can drift, and the string chosen changes the result.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2026",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Pure Aero 2026 review",
+          "author": "Brittany, Tiffani, Chris, Zsofi",
+          "date": "2026-03",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/BPAR26review.html"
+        },
+        {
+          "id": "tennisnerd-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Pure Aero 2026 review: Pure Aero 98 and Pure Aero 100",
+          "author": "Jonas Eriksson",
+          "date": "2026-11-01",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/babolat-pure-aero-2026-review-pure-aero-98-and-pure-aero-100/70316"
+        },
+        {
+          "id": "tennisnerd-news-2026",
+          "kind": "article",
+          "publisher": "Tennisnerd",
+          "title": "Babolat Pure Aero 2026",
+          "author": "Jonas Eriksson",
+          "date": "2026-01-07",
+          "url": "https://www.tennisnerd.net/gear/racquets/babolat-pure-aero-2026/62418"
+        },
+        {
+          "id": "tw-pa-2026",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Babolat Pure Aero 2026",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Babolat_Pure_Aero_2026/descpageRCBAB-BPAR26.html"
+        },
+        {
+          "id": "babolat-pa-2026",
+          "kind": "article",
+          "publisher": "Babolat",
+          "title": "Pure Aero Gen9",
+          "date": "2026",
+          "url": "https://www.babolat.com/us/pure-aero-gen9-unstrung/101569.html"
+        },
+        {
+          "id": "babolat-gen9-2026",
+          "kind": "article",
+          "publisher": "Babolat",
+          "title": "Pure Aero Gen 9",
+          "date": "2026",
+          "url": "https://www.babolat.com/us/pure-aero-2026.html"
+        }
+      ]
+    }
   }
 ]

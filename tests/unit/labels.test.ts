@@ -1,7 +1,9 @@
-// The racquet menu's order (src/core/labels.ts, since v1.10): brands A–Z, models A–Z.
+// The racquet menu's order (src/core/labels.ts, since v1.10): brands A–Z, models A–Z. And the
+// tension labels every view prints (src/core/pairings.ts): a split names its sides since v1.15.
 import { describe, expect, test } from 'vitest';
 import { assembleDb } from '../../src/core/db';
 import { racquetGroups } from '../../src/core/labels';
+import { tensionLabel } from '../../src/core/pairings';
 import type { Racquet } from '../../src/core/types';
 
 const frame = (id: string, brand: string, model: string): Racquet => ({
@@ -17,9 +19,9 @@ const names = (racquets: readonly Racquet[]): [string, string[]][] =>
   racquetGroups(racquets).map((g) => [g.brand, g.racquets.map((r) => r.model)]);
 
 describe('racquetGroups', () => {
-  test("the data's five: Babolat, Head, then Yonex", () => {
+  test("the data's six: Babolat, Head, then Yonex", () => {
     expect(names(assembleDb().racquets)).toEqual([
-      ['Babolat', ['Pure Drive 2025']],
+      ['Babolat', ['Pure Aero 2026', 'Pure Drive 2025']],
       ['Head', ['Pro Tour 630']],
       ['Yonex', ['EZONE 100 2025', 'Percept 100D', 'Regna 100']],
     ]);
@@ -47,5 +49,16 @@ describe('racquetGroups', () => {
     ]);
     // The data itself is left in its order: the first racquet is still the start racquet.
     expect(racquets[0]!.id).toBe('a');
+  });
+});
+
+describe('tensionLabel', () => {
+  test('each kind, a split with its sides named, mains first (v1.15)', () => {
+    expect(tensionLabel({ kind: 'range', minKg: 22, maxKg: 24 })).toBe('22–24');
+    expect(tensionLabel({ kind: 'max', maxKg: 25 })).toBe('max 25');
+    expect(tensionLabel({ kind: 'prestretch', kg: 25, prestretchPct: 5 })).toBe('25 (5% PS)');
+    expect(tensionLabel({ kind: 'split', mainsKg: 23, crossesKg: 24 })).toBe(
+      'Mains 23 / Crosses 24',
+    );
   });
 });

@@ -57,7 +57,21 @@ function nameCell(name: string, compareId?: string): SafeHtml {
   return html`<td class="string-name">${cb}${name}</td>`;
 }
 
+/**
+ * A tension label as markup: a split ("Mains 23 / Crosses 24", since v1.15) may break after its
+ * slash in a narrow column and nowhere else; every other label is plain text.
+ */
+export function tensionHtml(label: string): SafeHtml {
+  const sides = label.split(' / ');
+  if (sides.length !== 2) return html`${label}`;
+  return html`<span class="tension-side">${sides[0]} /</span> <span class="tension-side">${sides[1]}</span>`;
+}
+
 function tensionCell(tension: string): SafeHtml {
+  // Only a split may wrap, after its slash (tensionHtml); the other labels keep to one line.
+  if (tension.includes(' / ')) {
+    return html`<td style="font-family:'Space Mono', monospace; font-size:0.78rem; color:#555;">${tensionHtml(tension)}</td>`;
+  }
   return html`<td style="white-space:nowrap; font-family:'Space Mono', monospace; font-size:0.78rem; color:#555;">${tension}</td>`;
 }
 

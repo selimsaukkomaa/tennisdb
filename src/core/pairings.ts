@@ -1,9 +1,10 @@
 // Pairings (data/pairings.json): how each string and hybrid is strung in each racquet, and the
 // racquet's gut pairings. Tensions are stored as numbers and printed here the way the tables,
-// compare and search have shown them since v0.990.
+// compare and search have shown them since v0.990, except a split: v0.990's "23/24" names its
+// sides since v1.15.
 import type { GutPairing, Pairing, RacquetId, Tension, TennisDb } from './types';
 
-/** "22–24", "max 16", "25 (5% PS)" or "23/24". */
+/** "22–24", "max 16", "25 (5% PS)" or "Mains 23 / Crosses 24". */
 export function tensionLabel(t: Tension): string {
   switch (t.kind) {
     case 'range':
@@ -13,7 +14,7 @@ export function tensionLabel(t: Tension): string {
     case 'prestretch':
       return `${t.kg} (${t.prestretchPct}% PS)`;
     case 'split':
-      return `${t.mainsKg}/${t.crossesKg}`;
+      return `Mains ${t.mainsKg} / Crosses ${t.crossesKg}`;
   }
 }
 

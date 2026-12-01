@@ -1137,8 +1137,12 @@
                       "Controlled"
                     <br>
                     "Square bite, hex control"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "23/24"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
                   <td class="notes">
                     "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the powerful 68 RA frame it reins in output and keeps the flat, penetrating line; the damped shaft softens the firm bed's feedback without hiding it. Edge bite plus snapback in the open 16×19 give high spin, and Caviar holds tension. 23/24 kg, gauges set by the pack."
                 <tr data-feel="soft,plush,lively" data-id="toroline-k-pop-spin" data-shape="hexagonal,pentagonal" data-type="hybrid">
@@ -1177,8 +1181,12 @@
                       "Lively"
                     <br>
                     "Ball dives into court"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "O-Toro Spin pentagonal mains, with high string-to-ball friction, over slick O-Toro hex crosses for snapback; both about 0.95 kg/mm. In the stiff 68 RA frame the medium, pocketing bed lifts the flat launch into a heavy topspin arc with a steep drop, and feedback is quiet through the damped shaft. Very high spin in the open 16×19. 22/23 kg."
                 <tr data-feel="crisp,firm,lively" data-id="toroline-dreddy" data-shape="hexagonal,round" data-type="hybrid">
@@ -1217,8 +1225,12 @@
                       "Explosive"
                     <br>
                     "Bite + snapback"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "23/24"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
                   <td class="notes">
                     "Firm O-Toro Tour hex mains at 1.10 kg/mm over slick, medium O-Toro Snap round crosses. The mains bite and keep the stiff 68 RA frame's launch low and flat; the crosses add snapback and soften contact a little, alongside the damped shaft. Clear feedback, high spin from edge bite plus snapback in the open 16×19. 23/24 kg."
                 <tr data-feel="firm,plush" data-id="toroline-stevie" data-shape="hexagonal,round" data-type="hybrid">
@@ -1257,8 +1269,12 @@
                       "Precise"
                     <br>
                     "Tour control + comfort"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "23/25"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 25"
                   <td class="notes">
                     "Firm O-Toro Tour hex mains over very soft Truffle X crosses, a PEEK polymer. The mains set launch and spin; the crosses add pocketing and power and soften contact in the stiff 68 RA frame, already muted by its damping. In the open 16×19 the hex mains still bite and snap back. 23/25 kg; Truffle X knots at 16 kg or below."
                 <tr data-feel="soft,plush,lively" data-id="toroline-101" data-shape="hexagonal,round" data-type="hybrid">
@@ -1297,8 +1313,12 @@
                       "Lively"
                     <br>
                     "Spin + comfort"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "Medium-soft O-Toro hex mains over slick O-Toro Snap round crosses, both about 0.95 kg/mm. In the stiff, powerful 68 RA frame the pocketing bed softens contact and lifts the flat launch, with plenty of spin from bite plus snapback in the open 16×19. Damped, quiet feedback through the shaft and handle. 22/23 kg."
                 <tr data-feel="crisp,soft,lively" data-id="toroline-o-snap" data-shape="hexagonal,round" data-type="hybrid">
@@ -1337,8 +1357,12 @@
                       "Responsive"
                     <br>
                     "Faster snapback"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "Medium-soft O-Toro hex mains over the firmer, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and gives the bed definition, and the firm cross keeps the stiff 68 RA frame's launch flat where an all-soft hybrid would lift it. A medium bed, feedback quieted by the damped shaft, high spin from bite plus snapback in the open 16×19. 22/23 kg."
                 <tr data-feel="firm" data-id="toroline-wasabi-pro" data-shape="round,square" data-type="hybrid">
@@ -1377,8 +1401,12 @@
                       "Bite"
                     <br>
                     "Pure spin machine"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "Square Wasabi mains over slick round Wasabi X crosses, so the sharp edges bite and then snap back freely. In the stiff, powerful 68 RA frame the medium-firm bed is lively, with a less refined contact and a launch a little above the flat line. Very high spin in the open 16×19, with less directional predictability than K-Pop. 22/23 kg."
                 <tr data-feel="soft,plush" data-id="toroline-what-the-hybrid" data-shape="hexagonal,square" data-type="hybrid">
@@ -1417,8 +1445,12 @@
                       "Bite"
                     <br>
                     "Wasabi bite + Toro feel"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "Square Wasabi mains over softer Toro Toro hex crosses at 0.95 kg/mm. Hex crosses slide less freely than a round one, so snapback is lower and spin edge-led in the open 16×19; the contact is softer and quiet. In the stiff 68 RA frame the medium bed sits between K-Pop's control and Wasabi Pro's liveliness, on a flat flight. 22/23 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-snapaholic" data-shape="octagonal,round" data-type="hybrid">
@@ -1457,8 +1489,12 @@
                       "Bite"
                     <br>
                     "Shaped mains + slick crosses"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "Soft octagonal Snapper mains at 0.85 kg/mm over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and the edges add bite: very high spin in the open 16×19. In the stiff 68 RA frame the med-firm bed is lively and elastic, softened by the damped shaft, and the firm cross keeps the launch flat. 22/23 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-cole" data-shape="hexagonal" data-type="hybrid">
@@ -1497,8 +1533,12 @@
                       "Crisp"
                     <br>
                     "Control mains + spin crosses"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "22/23"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="notes">
                     "Firm O-Toro Tour hex mains at 1.10 kg/mm for control and tension hold, over O-Toro hex crosses at 0.95 for spin and softer contact. Hex-on-hex crosses slide less, so spin in the open 16×19 is edge-led. In the stiff 68 RA frame the bed is clean and penetrating on a low, flat line, with feedback the damped shaft quiets. 22/23 kg."
               " "

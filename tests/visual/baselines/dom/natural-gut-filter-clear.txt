@@ -287,7 +287,7 @@
                   <th title="How well the cross protects gut mains; only applies to gut-mains config">
                     "Gut Protection"
                   <th>
-                    "Tension (M/X)"
+                    "Tension (kg)"
                   <th>
                     "Notes"
               <tbody>
@@ -336,7 +336,11 @@
                       <div class="bar">
                         <div class="bar-fill gut-protection" style="width: 82%;">
                   <td class="gut-tension-cell">
-                    "26/24"
+                    <span class="tension-side">
+                      "Mains 26 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
                   <td class="gut-notes-cell">
                     "The Federer configuration: gut mains over ALU Power crosses. ALU's smooth surface is gentle on the gut and gives the bed a firm, controlled floor under the gut's power and dwell. The open 16×19 already spins well, so a round cross costs little here and extends gut life (15+ hours typical). Plush, powerful, all-court."
                 <tr data-config="gut-mains" data-id="gh-regna-2">
@@ -384,7 +388,11 @@
                       <div class="bar">
                         <div class="bar-fill gut-protection" style="width: 50%;">
                   <td class="gut-tension-cell">
-                    "26/23"
+                    <span class="tension-side">
+                      "Mains 26 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="gut-notes-cell">
                     "Gut mains over Caviar hex crosses: more bite than the ALU version, at the cost of gut life — hex edges saw at the mains, so expect 6–8 hours rather than 15+. Livelier, firmer contact than ALU Power crosses. A frequent-restring setup."
                 <tr data-config="gut-mains" data-id="gh-regna-3">
@@ -432,7 +440,11 @@
                       <div class="bar">
                         <div class="bar-fill gut-protection" style="width: 88%;">
                   <td class="gut-tension-cell">
-                    "25/23"
+                    <span class="tension-side">
+                      "Mains 25 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
                   <td class="gut-notes-cell">
                     "The softest gut hybrid here: thinner Wilson 17 mains add elasticity, ALU Power Soft's 0.85 kg/mm keeps the crosses from firming the bed up. Very high power and dwell, plush contact, spin modest from two round strings in the open pattern. Gut life is long with a smooth, soft cross."
                 <tr data-config="gut-crosses" data-id="gh-regna-4">
@@ -477,7 +489,11 @@
                     <span class="gut-dash">
                       "—"
                   <td class="gut-tension-cell">
-                    "24/26"
+                    <span class="tension-side">
+                      "Mains 24 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 26"
                   <td class="gut-notes-cell">
                     "Djokovic-style poly-mains configuration: Caviar mains set spin and low launch; gut crosses add power, feel and comfort. Crosses move less than mains, so the gut lasts noticeably longer (~12–15 hours) — the economical way to run gut. Firmer, more controlled bed than the gut-mains versions."
                 <tr data-config="gut-crosses" data-id="gh-regna-5">
@@ -522,7 +538,11 @@
                     <span class="gut-dash">
                       "—"
                   <td class="gut-tension-cell">
-                    "23/25"
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 25"
                   <td class="gut-notes-cell">
                     "O-Toro Tour hex mains over gut crosses: the mains' 1.10 stiffness and tension stability define a firm, low-launch bed; gut crosses add dwell and feel. Hex edges wear the gut less as crosses than they would as mains. Higher power than the Caviar version, same firm launch."
                 <tr data-config="gut-crosses" data-id="gh-regna-6">
@@ -567,7 +587,11 @@
                     <span class="gut-dash">
                       "—"
                   <td class="gut-tension-cell">
-                    "23/25"
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 25"
                   <td class="gut-notes-cell">
                     "Djokovic's actual pairing: 4G mains over gut crosses. 4G's lockdown control and exceptional tension hold, gut's feel and comfort in the crosses. The lowest-powered gut hybrid here — round, very firm mains — with the best tension stability of any pairing in this section."
                 <tr data-config="gut-crosses" data-id="gh-regna-7">
@@ -612,7 +636,11 @@
                     <span class="gut-dash">
                       "—"
                   <td class="gut-tension-cell">
-                    "22/24"
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
                   <td class="gut-notes-cell">
                     "Spin-oriented: Tour Bite 1.20 square mains over Wilson 17 gut crosses. Square edges supply bite, the thin gut crosses add elasticity and power. Firm mains make this the least plush gut configuration here; the gut in the crosses sees less wear than it would under square mains."
         " "

@@ -48,6 +48,8 @@ const VIEWS: View[] = [
   { name: 'Pure Drive 2025', clicks: racquet('puredrive2025') },
   // The second (v1.14): a Yonex beside the owner's two, at the Regna's tensions.
   { name: 'EZONE 100 2025', clicks: racquet('ezone1002025') },
+  // The third (v1.15): the Regna's tensions capped at Babolat's 25 kg maximum.
+  { name: 'Pure Aero 2026', clicks: racquet('pureaero2026') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

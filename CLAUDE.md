@@ -167,7 +167,7 @@ npm run build:ios    # build + cap sync ios; then npm run ios:open or run from X
 - Racquets are data-driven. A new frame needs a `racquets.json` entry with its frame profile,
   a pairing (tension and note) in `pairings.json` for every string and hybrid, and optionally
   gut pairings;
-  `tests/unit/ten-rackets.test.ts` proves the UI follows for ten (the data's five plus five
+  `tests/unit/ten-rackets.test.ts` proves the UI follows for ten (the data's six plus four
   placeholders). The
   menu orders brands A–Z, then models A–Z (`racquetGroups`); the first in `racquets.json` is
   where a first visit opens. Brand colours are per brand in CSS and need nothing. Views read
@@ -179,11 +179,11 @@ Until v1.6 every view was compared with the v0.990 page; that comparison was ret
 redesign in v1.7. The app is now checked against its own approved baselines
 (`tests/visual/baselines`):
 
-- pixel baselines (`tests/visual/views.spec.ts`): 20 views at 1440×900 and 390×844, the first
+- pixel baselines (`tests/visual/views.spec.ts`): 21 views at 1440×900 and 390×844, the first
   screen or a close-up, threshold 0.1, at most 0.1% of pixels differing. Made on macOS and run
   only there: CI runs Linux, which renders text differently. Run `npm run check` on the Mac
   before every release.
-- DOM baselines (`tests/visual/dom.spec.ts`): 30 scenarios, the rendered DOM normalised to
+- DOM baselines (`tests/visual/dom.spec.ts`): 32 scenarios, the rendered DOM normalised to
   text (`tests/visual/dom.ts`; elements that don't render are left out). Run everywhere, CI
   included. Steps click, type, pick an option, press a key or reload (which keeps what the page
   stored); each test starts with empty storage.
@@ -208,8 +208,8 @@ hint reads "⌘K" there and "Ctrl K" elsewhere, and the DOM baselines must read 
 The data is still compared with v0.990's (`tests/data/legacy-roundtrip.test.ts`): converted back
 to the v0.990 shape, with every declared data change applied to the v0.990 blob
 (`tests/data/v0990-changes.ts`), it must equal v0.990's value for value. Rackets added since
-(`ADDED_RACQUETS` in that test: the Pure Drive 2025 and the EZONE 100 2025) are set aside first,
-their pairing and gut counts asserted, since v0.990 had none of them.
+(`ADDED_RACQUETS` in that test: the Pure Drive 2025, the EZONE 100 2025 and the Pure Aero 2026)
+are set aside first, their pairing and gut counts asserted, since v0.990 had none of them.
 
 ## Data validation
 

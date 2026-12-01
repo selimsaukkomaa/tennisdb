@@ -82,6 +82,16 @@ const SCENARIOS: Scenario[] = [
     name: 'EZONE 100 2025, Natural gut',
     steps: [...racquet('ezone1002025'), '#btn-gut'],
   },
+  // the Pure Aero 2026 (v1.15): the Regna's tensions capped at 25 kg (a range stopped at 24–25
+  // in Toroline, gut splits moved down whole), and its own gut ratings
+  {
+    name: 'Pure Aero 2026, Toroline',
+    steps: racquet('pureaero2026'),
+  },
+  {
+    name: 'Pure Aero 2026, Natural gut',
+    steps: [...racquet('pureaero2026'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

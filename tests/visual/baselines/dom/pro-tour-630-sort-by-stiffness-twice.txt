@@ -1137,8 +1137,12 @@
                       "Controlled"
                     <br>
                     "Square bite, hex control"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "Square mains give the 18×20 maximum edge bite and Caviar crosses add controlled snapback and tension hold. The PT630's flex absorbs the harshness square mains can produce in stiffer hoops. High spin, low launch, low power — the most control-oriented Toroline hybrid on this frame. 20/19 kg."
                 <tr data-feel="soft,plush,lively" data-id="toroline-k-pop-spin" data-shape="hexagonal,pentagonal" data-type="hybrid">
@@ -1177,8 +1181,12 @@
                       "Lively"
                     <br>
                     "Ball dives into court"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "Pentagonal mains are the spin source in the 18×20, where friction is all that's available; slick crosses help the mains move. Two ~0.95 strings in the 58 RA frame make a medium-soft, high-dwell bed with more launch than the dense pattern usually allows. The PT630's mass keeps it stable. 20/19 kg."
                 <tr data-feel="crisp,firm,lively" data-id="toroline-dreddy" data-shape="hexagonal,round" data-type="hybrid">
@@ -1217,8 +1225,12 @@
                       "Explosive"
                     <br>
                     "Bite + snapback"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "O-Toro Tour mains supply edge bite in the 18×20 and hold launch low; Snap's slick round crosses help the mains move in a pattern that pins snapback. The 58 RA flex softens the firm mains. Firm-launching bed with softer contact than a full Tour bed. (Earlier notes here described a Caviar/O-Toro pairing — that is the Cole recipe.) 20/19 kg."
                 <tr data-feel="firm,plush" data-id="toroline-stevie" data-shape="hexagonal,round" data-type="hybrid">
@@ -1257,8 +1269,12 @@
                       "Precise"
                     <br>
                     "Tour control + comfort"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/16"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 16"
                   <td class="notes">
                     "Firm hex mains for spin and launch in the 18×20, ultra-soft PEEK crosses for power in a low-powered frame. The 58 RA flex plus soft crosses stacks compliance — high dwell, quiet contact, mains still defining trajectory. Keep Truffle X at or below 16 kg. 20/16 kg."
                 <tr data-feel="soft,plush,lively" data-id="toroline-101" data-shape="hexagonal,round" data-type="hybrid">
@@ -1297,8 +1313,12 @@
                       "Lively"
                     <br>
                     "Spin + comfort"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "Medium-soft on medium-soft in the 58 RA frame: compliance stacks into a plush, high-dwell bed. Hex mains still supply edge bite in the 18×20, and slick crosses help them move. The softest-contact Toroline poly hybrid on this frame. (Earlier notes here described Toro Toro mains — 101 uses O-Toro.) 20/19 kg."
                 <tr data-feel="crisp,soft,lively" data-id="toroline-o-snap" data-shape="hexagonal,round" data-type="hybrid">
@@ -1337,8 +1357,12 @@
                       "Responsive"
                     <br>
                     "Faster snapback"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "Hex mains give the 18×20 its edge bite; firm slick crosses keep the bed defined in a frame that softens everything and help the mains move in a dense pattern. Medium bed in the 58 RA frame — more control than the 101, less bite than K-Pop. 20/19 kg."
                 <tr data-feel="firm" data-id="toroline-wasabi-pro" data-shape="round,square" data-type="hybrid">
@@ -1377,8 +1401,12 @@
                       "Bite"
                     <br>
                     "Pure spin machine"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "Square mains give the 18×20 maximum edge bite; slick crosses help them move in a pattern that pins snapback. The 58 RA flex absorbs the square edges' harshness. (Earlier notes here described Wasabi/Caviar — that is K-Pop.) Med-firm, lively, high-spin bed. 20/19 kg."
                 <tr data-feel="soft,plush" data-id="toroline-what-the-hybrid" data-shape="hexagonal,square" data-type="hybrid">
@@ -1417,8 +1445,12 @@
                       "Bite"
                     <br>
                     "Wasabi bite + Toro feel"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "Square mains for edge bite in the 18×20; softer hex crosses for dwell in a frame that already supplies compliance — a damped, medium-soft bed. Snapback is doubly limited (hex-on-square, dense pattern), so spin is what the edges give. (Earlier notes here described Snapper/O-Toro — that is not this recipe.) 20/19 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-snapaholic" data-shape="octagonal,round" data-type="hybrid">
@@ -1457,8 +1489,12 @@
                       "Bite"
                     <br>
                     "Shaped mains + slick crosses"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "Octagonal mains give the 18×20 aggressive edge bite; the firm slick cross keeps a soft main defined in the 58 RA frame and helps it move in a dense pattern. Med-firm, elastic bed with high spin. (Earlier notes here described O-Toro Tour/Snap — that is Dreddy.) 20/19 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-cole" data-shape="hexagonal" data-type="hybrid">
@@ -1497,8 +1533,12 @@
                       "Crisp"
                     <br>
                     "Control mains + spin crosses"
-                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
-                    "20/19"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 19"
                   <td class="notes">
                     "Hex mains and hex crosses both contribute edge bite in the 18×20 — the shape-on-shape recipe for a pattern with no snapback to speak of. O-Toro Tour mains hold launch low and tension steady; O-Toro crosses soften contact in a frame the 58 RA already softens. Clean, precise, medium-firm bed. 20/19 kg."
               " "

@@ -301,3 +301,8 @@
   .frame-summary { font-size: 14px; }
   .frame-basis { grid-template-columns: 1fr; row-gap: 2px; }
 }
+
+/* A split tension ("Mains 23 / Crosses 24", v1.15) breaks only after its slash, so a narrow
+   column shows it on two lines instead of pushing the notes off the table. */
+.tension-side { white-space: nowrap; }
+.gut-tension-cell { white-space: normal; }
