@@ -54,6 +54,10 @@ const VIEWS: View[] = [
   { name: 'Pro Staff 97 Classic', clicks: racquet('prostaff97classic') },
   // The fifth (v1.17): a second Wilson, at the Regna's tensions less 1 kg.
   { name: 'Blade 98 v10', clicks: racquet('blade98v10') },
+  // The sixth and seventh (v1.18): a second Head at the Regna's tensions less 1 kg, and a third
+  // Wilson less 2 kg.
+  { name: 'Speed MP 2026', clicks: racquet('speedmp2026') },
+  { name: 'Clash 100 v3', clicks: racquet('clash100v3') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

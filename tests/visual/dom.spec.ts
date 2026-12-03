@@ -111,6 +111,24 @@ const SCENARIOS: Scenario[] = [
     name: 'Blade 98 v10, Natural gut',
     steps: [...racquet('blade98v10'), '#btn-gut'],
   },
+  // the Speed MP 2026 and the Clash 100 v3 (v1.18): the Regna's tensions less 1 and 2 kg, many
+  // items below the makers' minimums, their own gut ratings
+  {
+    name: 'Speed MP 2026, Toroline',
+    steps: racquet('speedmp2026'),
+  },
+  {
+    name: 'Speed MP 2026, Natural gut',
+    steps: [...racquet('speedmp2026'), '#btn-gut'],
+  },
+  {
+    name: 'Clash 100 v3, Toroline',
+    steps: racquet('clash100v3'),
+  },
+  {
+    name: 'Clash 100 v3, Natural gut',
+    steps: [...racquet('clash100v3'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

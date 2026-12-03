@@ -6,6 +6,209 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.18 — The Speed MP 2026 and the Clash 100 v3
+
+**Date:** 2026-12-03
+**Base:** v1.17 (the Blade 98 v10)
+**Status:** data release. The last two of the common rackets, in one release: the Speed MP 2026
+(a second Head) and the Clash 100 v3 (a third Wilson) join with their frame profiles, a pairing
+each for the 82 strings and hybrids, and seven gut setups each. The app now has ten rackets.
+The owner's calls:
+- both rackets in one release (2026-12-03);
+- both profiles approved as drafted, the Clash at 54 RA, before any note was written
+  (2026-12-03);
+- the notes were approved after a sample of five for each racket, then all 178 with the screens
+  (2026-12-03).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The rackets
+
+- **In `racquets.json`:** `speedmp2026`, Head Speed MP 2026, and `clash100v3`, Wilson Clash 100
+  v3: both 100 sq in and 16×19, at 60 and 54 RA (Tennis Warehouse's lab figures). They come
+  last in the file, so a first visit still opens on the Regna 100. The menu lists the Speed MP
+  under Head after the Pro Tour 630, and the Clash under Wilson between the Blade 98 v10 and the
+  Pro Staff 97 Classic.
+- **Which frames:** the Speed MP 2026 is the first Speed with boron fibres in the shaft; the Clash
+  100 v3 is the 2025 model, the third generation. The app has the standard 100s; the lighter and
+  Pro versions are frames of their own.
+- **The Speed MP's profile:** three hands-on reviews (Tennis Warehouse, four testers; Tennis
+  Express's playtest; Tennisnerd's comparison with Babolat's PP01), and three
+  articles for construction and specs only: Tennis Warehouse's and Head's product pages and
+  Tennisnerd's launch article. Specs: 318 g strung, 4 pts HL, swingweight 329, a constant 23 mm
+  beam. Construction: Hy-Bor (boron fibres in the shaft), Auxetic 2 (in the yoke and handle),
+  Graphene Inside, directional drilling, the Speed beam (an aerodynamic cross-section).
+- **The Clash's profile:** five hands-on reviews (Tennis Warehouse, six testers; Tennisnerd;
+  Tennis.com; TennisCompanion; Tennis Express's playtest), and two articles for construction and
+  specs only: Wilson's and Tennis Warehouse's product pages. Specs: 312 g strung, 7 pts HL,
+  swingweight 308, a constant 24.5 mm beam. Construction: SI3D (a flexible hoop and a stiffer
+  throat), Hit Stabilizer (more inertia at 3 and 9 o'clock), FortyFive° (fibres laid at 45°),
+  StableSmart (the shaft and yoke geometry). Wilson's bumper and grommet system is left out: it
+  doesn't change how the frame plays.
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Speed MP 2026 | neutral | medium | high | medium | high | high | medium | 6 |
+| Clash 100 v3 | damped | medium-high | high | high | medium | high | medium | 7 |
+
+- **The closest calls**, each flagged below: the Speed MP's feel neutral rather than damped, its
+  power medium rather than low-medium and its spin medium rather than high; the Clash's stability
+  medium, between reviews that find it unstable and very stable, and its control medium rather
+  than low.
+- **Reworded before the notes:** three profile lines first said "connected", a word the
+  validators retire; they now say "firmer, more direct" and "solid and direct". The Clash's feel
+  line had the v2 the wrong way round: the reviews find the v3 plusher than the v2, and the line
+  now says so. The owner approved both with the sample notes.
+
+## Tensions
+
+- **The rule:** both frames have the Regna's 100 sq in and 16×19, so the density term is 0 and
+  the RA alone sets the offset. The Speed MP: (60 − 65) / 7 = −0.71, so −1, and it would stay
+  −1 for any RA from 55 to 61. The Clash: (54 − 65) / 7 = −1.57, so −2; at 55 RA it would be −1
+  (flagged below).
+- **The cap:** the Speed MP is rated 48–57 lb, read as 22–26 kg, and the Clash 50–60 lb, read as
+  23–27 kg. The highest tensions after the shift are 25 and 24, so nothing is capped: all 178
+  items (164 pairings, 14 gut setups) take the Regna's tensions less 1 or 2 kg. Ranges keep their
+  width; splits and prestretch move down whole.
+- **The minimum** floors nothing (the owner's call, 2026-12-01). The notes give the bands and
+  don't mention it.
+  - **Speed MP 2026:** 42 of 89 items start below 22 kg (34 ranges, 8 splits): 41 by 1 kg and
+    Grapplesnake Soldier (20–22) by 2. None is wholly below.
+  - **Clash 100 v3:** 88 of 89 start below 23 kg (71 ranges, 17 splits), 48 of them wholly
+    below: 11 by 1 kg, 35 by 2, 41 by 3 and Grapplesnake Soldier (19–21) by 4. Only Truffle X
+    (23 kg with 5% prestretch) is not.
+
+## Notes
+
+- **164 pairings and 14 gut notes**, written to the note order with each profile as step 2: the
+  Speed MP's 49–63 words, median 60; the Clash's 52–63, median 61. A sample of five for each was
+  approved first, then all 178.
+- **The texts:** as for the five rackets before them, the band is stated in kilograms, a disputed
+  stiffness gets no figure, and no reviewer or player is named. The Speed MP is "flexible" at
+  60 RA: a plush yet solid bed with clear feedback and a high arc, which firm strings bring down
+  and soft ones lift further. The Clash is "very flexible, damped" at 54 RA: a trampoline-like
+  bed with long dwell and muted feedback, where soft strings stack with the frame's softness and
+  firm ones tighten the bed and lower the launch. Both have the open 16×19, which every note
+  names for its snapback.
+
+## Natural gut
+
+- **The Regna's seven setups** for each frame, at the Regna's tensions less 1 and 2 kg, with new
+  notes.
+- **Ratings set for each frame** from its profile against the Regna's, by the Pro Staff's and the
+  Blade's method (one step per rating, for all seven setups):
+  - **Speed MP 2026:** power minus 2 (medium against medium-high: one word down, half the Blade's
+    minus 4 for two); spin plus 1 (both medium, with the same head and pattern, and a higher
+    launch with easy topspin); comfort plus 1 (both high, on a more flexible, plush 60 RA frame);
+    gut protection 0 (the softer frame and the slightly freer string movement of the higher
+    launch offset each other). One rating word differs from the Regna's: setup 7's power, Med-High
+    to Medium.
+  - **Clash 100 v3:** power 0 (both medium-high; the 2 kg lower tension only evens out the bed, as
+    the tension rule intends); spin plus 3 (high against medium, the step the EZONE and the Pure
+    Drive took); comfort plus 3 (both high, but on a very flexible, damped 54 RA frame: more than
+    the Blade's plus 1 at 61 RA); gut protection minus 2 (long dwell and freer mains movement wear
+    the gut more; the soft bed takes back a little of the minus 3 to minus 5 the stiff spin frames
+    took). Three rating words differ: comfort Very Good to Excellent on setups 3 and 4, and spin
+    Med-High to High on setup 5.
+- **The feel labels** are the Regna's on both frames: they describe the setup.
+
+## Tests
+
+- **The round trip** sets both aside as well (`ADDED_RACQUETS`: each racket, 82 pairings and 7
+  gut setups).
+- **Ten rackets:** the test now runs on the data's ten, and its two placeholders are gone. Its
+  fixture leaves out the Clash 100 v3's gut setups, so one racket still has none: the empty gut
+  message and search's check with no gut results use it. The menu lists the real Speed MP 2026
+  and Clash 100 v3 with their specs.
+- **Counts:** ten rackets in the menu and in search, two Heads and three Wilsons in
+  `racquetGroups`, 70 gut setups.
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-03, then `--update-snapshots=all`:
+
+- **New:** two pixel views, "Speed MP 2026" and "Clash 100 v3" (at both sizes), and four DOM
+  scenarios, each racket with Toroline and with Natural gut. That makes 25 views and 40
+  scenarios.
+- **Changed:** the racket menu, which gains the Speed MP under Head and the Clash under Wilson:
+  the "racket menu open" view at both sizes and its DOM scenario (two options). Eight images,
+  from seven views, differed only below the per-pixel threshold and were restored.
+
+---
+
+## Data corrections
+
+None: the rackets are new.
+
+## Flags left open
+
+Since v1.17, plus these:
+
+- **Speed MP stiffness:** Tennis Warehouse's lab and Tennis Gear Guide give 60 RA, Tennis
+  Express 63. Kept 60. At 63 the offset would be 0.
+- **Speed MP swingweight:** 329, 327 or 325, depending on the source. Kept 329.
+- **Speed MP feel:** one source calls it dampened, one tester crisp; the reviews read it as plush
+  yet solid. Kept "neutral".
+- **Speed MP power:** Tennis Warehouse's listing says low-medium; Tennisnerd found real power.
+  Kept "medium".
+- **Speed MP spin:** easy topspin, close to a spin frame's. Kept "medium" rather than "high".
+- **Speed MP stability:** one Tennis Warehouse tester found it less steady against twisting.
+  Kept "high".
+- **Speed MP tension range:** 48–57 lb from a retailer's spec list; Head's stringing chart was
+  not read.
+- **Clash stiffness:** Tennis Warehouse's lab and TennisCompanion give 54 RA, Tennis.com and
+  Tennis Express 55. The owner chose 54 (2026-12-03): every frame so far has taken Tennis
+  Warehouse's lab figure. At 55 the offset would be −1, with 77 items below the minimum, 10 of
+  them wholly.
+- **Clash swingweight:** 305–311 across sources; Tennis Warehouse's product page now says 311.
+  Kept 308, Tennis Warehouse's lab figure.
+- **Clash strung weight:** Tennis Warehouse gives 312 g, Wilson 308.5. Kept 312.
+- **Clash beam:** Tennis Express gives 24 mm. Kept 24.5.
+- **Clash power:** Tennis Warehouse's listing says low-medium, and Tennis.com and TennisCompanion
+  describe moderate pace. Kept "medium-high", for the easy depth the reviews find.
+- **Clash stability:** Tennis Warehouse found it unstable at times; Tennis.com and Tennisnerd
+  found it very stable for its weight. Kept "medium".
+- **Clash control:** Tennisnerd lists control as a weakness, which would support "low". Kept
+  "medium".
+- **Clash spin:** TennisCompanion found less rotation than on stiff spin frames. Kept "high".
+- **Clash feel:** Tennisnerd found it connected. Kept "damped".
+- **Clash tension range:** Wilson's page gives no rated range; 50–60 lb is from a retailer's
+  spec list.
+- **Clash construction:** only Tennis Express names FortyFive° and StableSmart, and its tester
+  quotes say "Clash 100" without the generation.
+
+## Verification
+
+`npm run check` passes: 388 Vitest tests (the tests above changed; none added), and the browser
+suite, 93 passed and 41 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes and the
+  seven added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the seven new rackets at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.17 | v1.18 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 604,307 | 702,819 | +98,512 |
+| gzip | 108,881 | 117,087 | +8,206 bytes |
+
+All of it is the two rackets' data: the Speed MP's 48,716 bytes (39,102 of pairings, 5,068 of
+gut setups and 4,546 of racket and profile) and the Clash's 49,798 (39,586, 5,081 and 5,131).
+
+## Still open
+
+Unchanged from v1.17, except:
+
+- **Common rackets:** done. The seven proposed in v1.10 are all in, and the app has ten rackets.
+  A further frame would follow the same steps: its profile shown first, then a sample of five
+  notes, then the rest.
+
+---
+
 # v1.17 — The Blade 98 v10
 
 **Date:** 2026-12-03

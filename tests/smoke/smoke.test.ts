@@ -63,8 +63,8 @@ describe('data', () => {
     );
     expect(n).toBe(35);
   });
-  test('56 gut pairings', () => {
-    expect(DB.gutHybrids).toHaveLength(56);
+  test('70 gut pairings', () => {
+    expect(DB.gutHybrids).toHaveLength(70);
   });
   test('7 string brands', () => expect(Object.keys(DB.brandsStrings)).toHaveLength(7));
   test('PT630 98 sq in', () =>

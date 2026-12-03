@@ -1529,5 +1529,401 @@
         }
       ]
     }
+  },
+  {
+    "id": "speedmp2026",
+    "brand": "Head",
+    "model": "Speed MP 2026",
+    "headSizeSqIn": 100,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 60,
+    "profile": {
+      "edition": "The 2026 model, the first Speed with boron fibres in the shaft.",
+      "summary": "A 100 with a constant 23 mm beam, in graphite with graphene, boron fibres in the shaft and an auxetic structure in the yoke and handle, 60 RA, with an open 16×19. Medium weight and head-light at 318 g strung, with a high swingweight for its weight. Contact is plush yet solid, the ball leaves high with controllable pace, and comfort and stability stand out.",
+      "construction": [
+        {
+          "name": "Hy-Bor",
+          "text": "Compression-resistant boron fibres in the shaft, for stability and a firmer, more direct response through impact.",
+          "sources": [
+            "tw-hspmp6",
+            "head-spmp-2026",
+            "tennisnerd-news-2025",
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "Auxetic 2",
+          "text": "An auxetic structure, one that thickens rather than thins when stretched, in the yoke and handle, to shape the feel and response at contact.",
+          "sources": [
+            "tw-hspmp6",
+            "tennisnerd-news-2025"
+          ]
+        },
+        {
+          "name": "Graphene Inside",
+          "text": "Graphene reinforces the frame in key areas, for power and stability.",
+          "sources": [
+            "tw-hspmp6"
+          ]
+        },
+        {
+          "name": "Directional drilling",
+          "text": "String holes drilled at angles that widen the sweet spot and add power, with a plush feel at impact.",
+          "sources": [
+            "head-spmp-2026"
+          ]
+        },
+        {
+          "name": "Speed beam",
+          "text": "An aerodynamic beam cross-section, for a faster swing.",
+          "sources": [
+            "head-spmp-2026"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 318,
+        "balancePtsHL": 4,
+        "swingweight": 329,
+        "beamMm": [
+          23,
+          23,
+          23
+        ],
+        "sources": [
+          "tw-hspmp6",
+          "tw-2025",
+          "tennisexpress-2026",
+          "head-spmp-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "neutral",
+          "basis": "Plush, with long dwell, yet solid and direct at contact: firmer and more planted than the 2024 model, without turning crisp or harsh.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2026",
+            "tennisexpress-2026"
+          ]
+        },
+        "power": {
+          "word": "medium",
+          "basis": "Controllable pace: the swingweight and the open 16×19 add depth from the baseline, while serves and blocked balls need the swing to supply the pace.",
+          "sources": [
+            "tw-2025",
+            "tennisexpress-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "launch": {
+          "word": "high",
+          "basis": "The ball leaves on a high arc with plenty of net clearance; full, flat swings can carry it long.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2026"
+          ]
+        },
+        "spin": {
+          "word": "medium",
+          "basis": "Easy topspin from the open 16×19, growing with the swing, short of a spin-first frame's.",
+          "sources": [
+            "tw-2025",
+            "tennisexpress-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "stability": {
+          "word": "high",
+          "basis": "Steady against heavy pace, on returns and at the net, from its high swingweight; hits far off centre can still twist it a little.",
+          "sources": [
+            "tw-2025",
+            "tennisexpress-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "Soft on the arm: little shock reaches the hand, on clean hits and mis-hits alike.",
+          "sources": [
+            "tw-2025",
+            "tennisexpress-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "control": {
+          "word": "medium",
+          "basis": "Predictable at moderate pace, with power and control in balance; the high launch sends big flat swings long, and a control string or a higher tension brings the ball down.",
+          "sources": [
+            "tw-2025",
+            "tennisexpress-2026",
+            "tennisnerd-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2025",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Speed MP 2026 review",
+          "author": "Zsofi, Jason, Oak, Hayden",
+          "date": "2025-10",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HSPMP6review.html"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Head Speed MP 2026 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-05-04",
+          "url": "https://tennisexpress.com/blogs/news/head-speed-mp-2026-tennis-racquet-review"
+        },
+        {
+          "id": "tennisnerd-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Babolat PP01 vs HEAD Speed – a racket comparison",
+          "author": "Jonas Eriksson",
+          "date": "2026-11-07",
+          "url": "https://www.tennisnerd.net/gear/racquets/babolat-pp01-vs-head-speed-a-racquet-comparison/70446"
+        },
+        {
+          "id": "tw-hspmp6",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Speed MP 2026",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Head_Speed_MP_2026/descpageRCHEAD-HSPMP6.html"
+        },
+        {
+          "id": "head-spmp-2026",
+          "kind": "article",
+          "publisher": "Head",
+          "title": "HEAD Speed MP tennis racket",
+          "date": "2026",
+          "url": "https://www.head.com/en/product/speed-mp-2026-232026"
+        },
+        {
+          "id": "tennisnerd-news-2025",
+          "kind": "article",
+          "publisher": "Tennisnerd",
+          "title": "New HEAD Speed 2026 racket series",
+          "author": "Stefan Jonsson",
+          "date": "2025-12-09",
+          "url": "https://www.tennisnerd.net/gear/racquets/new-head-speed-2026-racquet-series/61934"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clash100v3",
+    "brand": "Wilson",
+    "model": "Clash 100 v3",
+    "headSizeSqIn": 100,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 54,
+    "profile": {
+      "edition": "The 2025 model, the third generation.",
+      "summary": "Thick-beam 100 (24.5 mm throughout) in carbon, very flexible at 54 RA, with a hoop that bends to hold the ball, a stiffer throat and extra inertia at 3 and 9 o'clock against twisting. Light and head-light at 312 g strung, and quick to swing. Contact is soft and cushioned, the ball leaves high with easy spin and depth, comfort stands out, and heavy pace finds its light build.",
+      "construction": [
+        {
+          "name": "SI3D",
+          "text": "A layup with a flexible hoop and a stiffer throat: the frame bends across the face for dwell and pocketing, and along its length for easier spin.",
+          "sources": [
+            "wilson-cl100-2025",
+            "tw-cl103v",
+            "tennisnerd-2025",
+            "tenniscom-2025"
+          ]
+        },
+        {
+          "name": "Hit Stabilizer",
+          "text": "More inertia at 3 and 9 o'clock on the hoop, without adding weight or changing the balance, so off-centre hits twist the frame less.",
+          "sources": [
+            "wilson-cl100-2025",
+            "tw-cl103v",
+            "tennisnerd-2025",
+            "tenniscom-2025"
+          ]
+        },
+        {
+          "name": "FortyFive°",
+          "text": "Carbon fibres laid at 45°, so the frame bends both along and across its length, to soak up shock and pocket the ball.",
+          "sources": [
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "StableSmart",
+          "text": "Shaft and yoke geometry that keeps the head from twisting, reshaped in the v3 so the frame bends in more directions.",
+          "sources": [
+            "tennisexpress-2026",
+            "tw-cl103v"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 312,
+        "balancePtsHL": 7,
+        "swingweight": 308,
+        "beamMm": [
+          24.5,
+          24.5,
+          24.5
+        ],
+        "sources": [
+          "tw-2025",
+          "tw-cl103v",
+          "tenniscompanion-2025",
+          "wilson-cl100-2025"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "damped",
+          "basis": "Soft and cushioned, plusher than the v2, with long dwell and deep pocketing; muted, with little feedback on touch shots, but steadier and more predictable than earlier Clashes.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2025",
+            "tennisexpress-2026",
+            "tennisnerd-2025"
+          ]
+        },
+        "power": {
+          "word": "medium-high",
+          "basis": "Easy depth and pace from a relaxed swing off the trampoline-like bed; the light build gives serves and blocked balls less push.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025",
+            "tennisexpress-2026",
+            "tenniscompanion-2025"
+          ]
+        },
+        "launch": {
+          "word": "high",
+          "basis": "The ball slings high over the net with plenty of clearance; flat, full swings can sail long, and topspin brings it down.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025"
+          ]
+        },
+        "spin": {
+          "word": "high",
+          "basis": "Easy topspin and kick from the fast, whippy swing and the open 16×19, with the ball held long on the strings.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisexpress-2026",
+            "tenniscompanion-2025"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady on off-centre hits for its light weight, with little twisting; heavy pace and big serves can push it around.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2025",
+            "tennisexpress-2026"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "Among the most arm-friendly frames: shock barely reaches the hand, on clean hits and mis-hits alike.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2025",
+            "tennisexpress-2026",
+            "tennisnerd-2025"
+          ]
+        },
+        "control": {
+          "word": "medium",
+          "basis": "Forgiving and predictable in rallies with margin; flat drives and narrow targets are harder, as the launch and the muted feedback cost precision.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025",
+            "tenniscompanion-2025"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2025",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Wilson Clash 100 v3 review",
+          "author": "Brittany, Jason, Tiffani, Oak, Luca, Alex",
+          "date": "2025-02",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/CL103Vreview.html"
+        },
+        {
+          "id": "tennisnerd-2025",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Wilson Clash 100 review – the return of the Clash!",
+          "author": "Jonas Eriksson",
+          "date": "2025-01-15",
+          "url": "https://www.tennisnerd.net/gear/racquets/wilson-clash-100-review-the-return-of-the-clash/43939"
+        },
+        {
+          "id": "tenniscom-2025",
+          "kind": "review",
+          "publisher": "Tennis.com",
+          "title": "Racket review: Wilson Clash 100 v3",
+          "author": "Jon Levey",
+          "date": "2025-02-16",
+          "url": "https://www.tennis.com/news/articles/racquet-review-wilson-clash-100-v3-new-heights-forgiveness-comfort"
+        },
+        {
+          "id": "tenniscompanion-2025",
+          "kind": "review",
+          "publisher": "TennisCompanion",
+          "title": "Wilson Clash 100 v3 review: is it the best version yet?",
+          "author": "Jon Crim",
+          "date": "2025-11-25",
+          "url": "https://tenniscompanion.org/wilson-clash-100-v3/"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Wilson Clash 100 v3 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-09-02",
+          "url": "https://tennisexpress.com/blogs/news/wilson-clash-100-v3-tennis-racquet-review"
+        },
+        {
+          "id": "tw-cl103v",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Wilson Clash 100 v3",
+          "date": "2025",
+          "url": "https://www.tennis-warehouse.com/Wilson_Clash_100_v3/descpageRCWILSON-CL103V.html"
+        },
+        {
+          "id": "wilson-cl100-2025",
+          "kind": "article",
+          "publisher": "Wilson",
+          "title": "Clash 100 V3 Tennis Racket",
+          "date": "2025",
+          "url": "https://www.wilson.com/en-us/products/clash-100-v3-tennis-racket-wr17280"
+        }
+      ]
+    }
   }
 ]

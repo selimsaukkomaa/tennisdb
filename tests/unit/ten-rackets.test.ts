@@ -1,18 +1,16 @@
 // @vitest-environment jsdom
 // More frames must need only data: add racquets (and their pairings) and every
-// racquet-dependent part of the UI picks them up. v1.8 to v1.9 tested a fourth racquet; since
-// v1.10, when the UI was made ready for about ten, it tests ten: the data's racquets plus
-// placeholders, each strung as in the Regna. Their names are the common frames proposed for the
-// data; their specs are made up for the test. Since v1.13 the Pure Drive is real, since v1.14
-// the EZONE 100, since v1.15 the Pure Aero, since v1.16 the Pro Staff 97 and since v1.17 the
-// Blade 98 (the data's eight plus two placeholders); they have gut pairings where the
-// placeholders have none.
+// racquet-dependent part of the UI picks them up. v1.8 to v1.9 tested a fourth racquet; v1.10,
+// when the UI was made ready for about ten, tested ten: the data's racquets plus placeholders
+// strung as in the Regna, named for the common frames proposed for the data. Each placeholder
+// gave way to its real frame as it came in (v1.13 to v1.18), so the test now runs on the data's
+// ten. The Clash 100 v3's gut setups are left out of its fixture, so one racquet still has none.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { beforeAll, describe, expect, test } from 'vitest';
 import { assembleDb, copy } from '../../src/core/db';
 import { tensionLabel } from '../../src/core/pairings';
-import type { Racquet, TennisDb } from '../../src/core/types';
+import type { TennisDb } from '../../src/core/types';
 import { initCompare } from '../../src/ui/compare';
 import { initFilterPanel } from '../../src/ui/filter-panel';
 import { initFilters } from '../../src/ui/filters';
@@ -23,30 +21,11 @@ import { CHOICE_KEY } from '../../src/ui/prefs';
 import { initSearch, rebuildIndex } from '../../src/ui/search';
 import { renderShell } from '../../src/ui/shell';
 
-const frame = (
-  id: string,
-  brand: string,
-  model: string,
-  headSizeSqIn: number,
-  ra: number,
-): Racquet => ({ id, brand, model, headSizeSqIn, pattern: { mains: 16, crosses: 19 }, ra });
-
-const PLACEHOLDERS: Racquet[] = [
-  frame('test-speed-mp', 'Head', 'Speed MP', 100, 64),
-  frame('test-clash-100', 'Wilson', 'Clash 100', 100, 55),
-];
-
-/** The data plus two racquets, every item strung in each as in the Regna; no gut pairings. */
+/** The data's ten racquets, the Clash 100 v3 without its gut pairings. */
 function withTenRackets(): TennisDb {
   const base = assembleDb();
-  const regna = base.pairings.filter((p) => p.racquetId === 'regna');
-  return assembleDb({
-    racquets: [...base.racquets, ...PLACEHOLDERS],
-    pairings: [
-      ...base.pairings,
-      ...PLACEHOLDERS.flatMap((r) => regna.map((p) => ({ ...p, racquetId: r.id }))),
-    ],
-  });
+  expect(base.racquets).toHaveLength(10);
+  return assembleDb({ gutHybrids: base.gutHybrids.filter((g) => g.racquetId !== 'clash100v3') });
 }
 const pairingIn = (db: TennisDb, itemId: string, rid: string) =>
   db.pairings.find((p) => p.itemId === itemId && p.racquetId === rid)!;
@@ -93,10 +72,10 @@ describe('ten racquets from data alone', () => {
       '  Pure Drive 2025 · 69 RA · 16×19 · 100 sq in',
       'Head',
       '  Pro Tour 630 · 58 RA · 18×20 · 98 sq in',
-      '  Speed MP · 64 RA · 16×19 · 100 sq in',
+      '  Speed MP 2026 · 60 RA · 16×19 · 100 sq in',
       'Wilson',
       '  Blade 98 v10 · 61 RA · 16×19 · 98 sq in',
-      '  Clash 100 · 55 RA · 16×19 · 100 sq in',
+      '  Clash 100 v3 · 54 RA · 16×19 · 100 sq in',
       '  Pro Staff 97 Classic · 66 RA · 16×19 · 97 sq in',
       'Yonex',
       '  EZONE 100 2025 · 68 RA · 16×19 · 100 sq in',
@@ -188,17 +167,17 @@ describe('ten racquets from data alone', () => {
 describe('the strings choice carries over', () => {
   test('a brand stays chosen when the racquet switches', () => {
     click('#strings-switcher [data-nav-brand="yonex"]');
-    showRacquet('test-clash-100');
-    expect($('#test-clash-100-yonex-section').classList.contains('active')).toBe(true);
-    expect($('#test-clash-100-toroline-section').classList.contains('active')).toBe(false);
+    showRacquet('clash100v3');
+    expect($('#clash100v3-yonex-section').classList.contains('active')).toBe(true);
+    expect($('#clash100v3-toroline-section').classList.contains('active')).toBe(false);
     expect($('#btn-yonex').className).toBe('active-yonex');
     expect($('#selector [data-sel-strings]').textContent).toBe('Yonex');
   });
 
   test('so does natural gut, with the empty message where a racquet has no gut pairings', () => {
     click('#btn-gut');
-    showRacquet('test-clash-100');
-    const view = $('#test-clash-100-gut-section');
+    showRacquet('clash100v3');
+    const view = $('#clash100v3-gut-section');
     expect(view.classList.contains('active')).toBe(true);
     expect(view.querySelector('.gut-empty')?.textContent).toBe(
       'No gut hybrid pairings configured for this racket.',
@@ -210,16 +189,16 @@ describe('the strings choice carries over', () => {
     click('#strings-switcher [data-nav-brand="toroline"]');
     expect($('#regna-gut-section').classList.contains('active')).toBe(false);
     // A hidden page takes the choice when it is shown again.
-    showRacquet('test-clash-100');
+    showRacquet('clash100v3');
     expect(view.classList.contains('active')).toBe(false);
-    expect($('#test-clash-100-toroline-section').classList.contains('active')).toBe(true);
+    expect($('#clash100v3-toroline-section').classList.contains('active')).toBe(true);
     showRacquet('regna');
   });
 
   test('the choice is remembered on the device', () => {
-    showRacquet('test-clash-100');
+    showRacquet('clash100v3');
     expect(JSON.parse(localStorage.getItem(CHOICE_KEY)!)).toEqual({
-      racquet: 'test-clash-100',
+      racquet: 'clash100v3',
       brand: 'toroline',
     });
     showRacquet('regna');
@@ -234,14 +213,14 @@ describe('filters', () => {
 
   test('a page built while a filter is on is filtered when it is shown', () => {
     hex().click();
-    expect(pages()).not.toContain('test-speed-mp');
-    showRacquet('test-speed-mp');
-    const visible = shown('test-speed-mp');
+    expect(pages()).not.toContain('speedmp2026');
+    showRacquet('speedmp2026');
+    const visible = shown('speedmp2026');
     expect(visible.length).toBeGreaterThan(0);
-    expect(visible.length).toBeLessThan(rows('test-speed-mp').length);
+    expect(visible.length).toBeLessThan(rows('speedmp2026').length);
     expect(visible.every((r) => r.dataset.shape!.split(',').includes('hexagonal'))).toBe(true);
     expect($('#filter-status').textContent).toBe(
-      `${visible.length} of ${rows('test-speed-mp').length} strings`,
+      `${visible.length} of ${rows('speedmp2026').length} strings`,
     );
     expect($('#strings-switcher').classList.contains('filter-all-brands')).toBe(true);
     expect($('#filter-badge').classList.contains('badge-show')).toBe(true);
@@ -298,13 +277,13 @@ describe('compare', () => {
 
 describe('search', () => {
   test('lists every racquet, and each string once, opening in the racquet on screen', () => {
-    showRacquet('test-clash-100');
+    showRacquet('clash100v3');
     const index = rebuildIndex();
     expect(index.filter((i) => i.type === 'racquet')).toHaveLength(10);
     const strings = index.filter((i) => i.type === 'string');
     expect(strings).toHaveLength(72);
-    expect(strings.every((i) => i.racquet === 'test-clash-100')).toBe(true);
-    expect(strings[0]!.sublabel).toMatch(/· Clash 100$/);
+    expect(strings.every((i) => i.racquet === 'clash100v3')).toBe(true);
+    expect(strings[0]!.sublabel).toMatch(/· Clash 100 v3$/);
     expect(index.filter((i) => i.type === 'guthybrid')).toHaveLength(0);
     showRacquet('blade98v10');
     const bl = rebuildIndex().filter((i) => i.type === 'guthybrid');

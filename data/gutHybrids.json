@@ -1454,5 +1454,369 @@
       "crossesKg": 23
     },
     "notes": "Tour Bite 1.20 square mains over thin Wilson 17 gut crosses. The edges bite, the gut adds elasticity and some free power to the flexible, damped 61 RA frame, and the firm mains hold the ball low: the least plush of these gut setups. Bite plus snapback in the open 16×19; as crosses the gut wears less. 21/23 kg."
+  },
+  {
+    "id": "gh-speedmp2026-1",
+    "racquetId": "speedmp2026",
+    "config": "gut-mains",
+    "mains": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "crosses": {
+      "string": "ALU Power",
+      "gauge": "1.25 / 16L",
+      "stringId": "luxilon-alu-power"
+    },
+    "feelLabel": "Plush · Powerful",
+    "power": 86,
+    "spin": 61,
+    "comfort": 91,
+    "gutProtection": 82,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 25,
+      "crossesKg": 23
+    },
+    "notes": "Gut mains over ALU Power crosses. In the flexible 60 RA frame the gut's elasticity and dwell add to the plush pocketing and lift the pace; the firm, smooth cross gives a controlled floor and tempers the frame's high launch. A round cross costs little spin in the open 16×19 and is gentle on the gut. 25/23 kg."
+  },
+  {
+    "id": "gh-speedmp2026-2",
+    "racquetId": "speedmp2026",
+    "config": "gut-mains",
+    "mains": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "crosses": {
+      "string": "Caviar",
+      "gauge": "1.20 / 17",
+      "stringId": "toroline-caviar"
+    },
+    "feelLabel": "Med-Firm · Lively",
+    "power": 78,
+    "spin": 79,
+    "comfort": 91,
+    "gutProtection": 50,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 25,
+      "crossesKg": 22
+    },
+    "notes": "Gut mains over Caviar hex crosses: more bite than with ALU Power, at the cost of gut life, as the hex edges saw at the mains. In the flexible 60 RA frame the gut adds pace and dwell to the plush contact; the firm cross keeps the response lively and checks the high launch. Bite plus snapback in the open 16×19. 25/22 kg."
+  },
+  {
+    "id": "gh-speedmp2026-3",
+    "racquetId": "speedmp2026",
+    "config": "gut-mains",
+    "mains": {
+      "string": "Wilson Natural Gut",
+      "gauge": "1.25 / 17",
+      "stringId": "gut-wilson-natural"
+    },
+    "crosses": {
+      "string": "ALU Power Soft",
+      "gauge": "1.25 / 16L",
+      "stringId": "luxilon-alu-power-soft"
+    },
+    "feelLabel": "Plush · Soft",
+    "power": 88,
+    "spin": 51,
+    "comfort": 86,
+    "gutProtection": 88,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 24,
+      "crossesKg": 22
+    },
+    "notes": "Thin Wilson 17 gut mains over ALU Power Soft crosses, the softest of these gut setups. In the flexible 60 RA frame the softnesses stack: a very plush, powerful bed and a launch above the frame's already high arc. Spin is modest from two round strings in the open 16×19; gut life is long with a smooth, soft cross. 24/22 kg."
+  },
+  {
+    "id": "gh-speedmp2026-4",
+    "racquetId": "speedmp2026",
+    "config": "gut-crosses",
+    "mains": {
+      "string": "Caviar",
+      "gauge": "1.24 / 16L",
+      "stringId": "toroline-caviar"
+    },
+    "crosses": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "feelLabel": "Med-Firm · Crisp",
+    "power": 68,
+    "spin": 79,
+    "comfort": 86,
+    "gutProtection": null,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 23,
+      "crossesKg": 25
+    },
+    "notes": "Caviar hex mains over gut crosses: the mains set spin and a lower launch, bringing the frame's high arc down; the gut adds power, feel and comfort. In the flexible 60 RA frame the gut and the plush hoop soften the firm mains. Crosses move less than mains, so the gut lasts longer; the bed is firmer than with gut mains. 23/25 kg."
+  },
+  {
+    "id": "gh-speedmp2026-5",
+    "racquetId": "speedmp2026",
+    "config": "gut-crosses",
+    "mains": {
+      "string": "O-Toro Tour",
+      "gauge": "1.25 / 16L",
+      "stringId": "toroline-o-toro-tour"
+    },
+    "crosses": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "feelLabel": "Firm · Crisp",
+    "power": 60,
+    "spin": 73,
+    "comfort": 91,
+    "gutProtection": null,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 24
+    },
+    "notes": "O-Toro Tour hex mains at 1.10 kg/mm over gut crosses. The firm, tension-stable mains bring the flexible 60 RA frame's high launch down; the gut adds dwell, feel, comfort and a little free pace. Hex bite plus snapback in the open 16×19, and the hex edges wear the gut less as crosses than they would as mains. 22/24 kg."
+  },
+  {
+    "id": "gh-speedmp2026-6",
+    "racquetId": "speedmp2026",
+    "config": "gut-crosses",
+    "mains": {
+      "string": "4G",
+      "gauge": "1.30 / 16",
+      "stringId": "luxilon-4g"
+    },
+    "crosses": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "feelLabel": "Very Firm · Stable",
+    "power": 53,
+    "spin": 61,
+    "comfort": 96,
+    "gutProtection": null,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 24
+    },
+    "notes": "4G mains over gut crosses: the round, very firm mains bring lockdown control and exceptional tension hold, the gut feel and comfort. In the flexible 60 RA frame this is a low-powered gut setup: the pace comes from the swing, the high launch comes down, and the bed stays solid and comfortable. Spin comes from snapback in the open 16×19. 22/24 kg."
+  },
+  {
+    "id": "gh-speedmp2026-7",
+    "racquetId": "speedmp2026",
+    "config": "gut-crosses",
+    "mains": {
+      "string": "Tour Bite",
+      "gauge": "1.20 / 17",
+      "stringId": "solinco-tour-bite"
+    },
+    "crosses": {
+      "string": "Wilson Natural Gut",
+      "gauge": "1.25 / 17",
+      "stringId": "gut-wilson-natural"
+    },
+    "feelLabel": "Firm · Lively",
+    "power": 58,
+    "spin": 89,
+    "comfort": 81,
+    "gutProtection": null,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 21,
+      "crossesKg": 23
+    },
+    "notes": "Tour Bite 1.20 square mains over thin Wilson 17 gut crosses. The edges bite, the gut adds elasticity and some free power to the flexible 60 RA frame, and the firm mains bring its high launch down: the least plush of these gut setups. Bite plus snapback in the open 16×19; as crosses the gut wears less. 21/23 kg."
+  },
+  {
+    "id": "gh-clash100v3-1",
+    "racquetId": "clash100v3",
+    "config": "gut-mains",
+    "mains": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "crosses": {
+      "string": "ALU Power",
+      "gauge": "1.25 / 16L",
+      "stringId": "luxilon-alu-power"
+    },
+    "feelLabel": "Plush · Powerful",
+    "power": 88,
+    "spin": 63,
+    "comfort": 93,
+    "gutProtection": 80,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 24,
+      "crossesKg": 22
+    },
+    "notes": "Gut mains over ALU Power crosses. In the very flexible, damped 54 RA frame the gut's elasticity adds to the frame's deep pocketing: a very plush, powerful bed. The firm, smooth cross gives a controlled floor and tempers the frame's high launch. A round cross costs little spin in the open 16×19 and is gentle on the gut. 24/22 kg."
+  },
+  {
+    "id": "gh-clash100v3-2",
+    "racquetId": "clash100v3",
+    "config": "gut-mains",
+    "mains": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "crosses": {
+      "string": "Caviar",
+      "gauge": "1.20 / 17",
+      "stringId": "toroline-caviar"
+    },
+    "feelLabel": "Med-Firm · Lively",
+    "power": 80,
+    "spin": 81,
+    "comfort": 93,
+    "gutProtection": 48,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 24,
+      "crossesKg": 21
+    },
+    "notes": "Gut mains over Caviar hex crosses: more bite than with ALU Power, at the cost of gut life, as the hex edges saw at the mains. In the very flexible, damped 54 RA frame the gut deepens the pocket and adds pace; the firm cross keeps it lively and checks the high launch. Bite plus snapback in the open 16×19. 24/21 kg."
+  },
+  {
+    "id": "gh-clash100v3-3",
+    "racquetId": "clash100v3",
+    "config": "gut-mains",
+    "mains": {
+      "string": "Wilson Natural Gut",
+      "gauge": "1.25 / 17",
+      "stringId": "gut-wilson-natural"
+    },
+    "crosses": {
+      "string": "ALU Power Soft",
+      "gauge": "1.25 / 16L",
+      "stringId": "luxilon-alu-power-soft"
+    },
+    "feelLabel": "Plush · Soft",
+    "power": 90,
+    "spin": 53,
+    "comfort": 88,
+    "gutProtection": 86,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 23,
+      "crossesKg": 21
+    },
+    "notes": "Thin Wilson 17 gut mains over ALU Power Soft crosses, the softest of these gut setups. In the very flexible, damped 54 RA frame the softnesses stack: a very plush, powerful, trampoline-like bed and a launch above the frame's high arc. Spin is modest from two round strings in the open 16×19; gut life is long with a smooth, soft cross. 23/21 kg."
+  },
+  {
+    "id": "gh-clash100v3-4",
+    "racquetId": "clash100v3",
+    "config": "gut-crosses",
+    "mains": {
+      "string": "Caviar",
+      "gauge": "1.24 / 16L",
+      "stringId": "toroline-caviar"
+    },
+    "crosses": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "feelLabel": "Med-Firm · Crisp",
+    "power": 70,
+    "spin": 81,
+    "comfort": 88,
+    "gutProtection": null,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 22,
+      "crossesKg": 24
+    },
+    "notes": "Caviar hex mains over gut crosses: the mains set spin and a lower launch, the gut adds power, feel and comfort. In the very flexible, damped 54 RA frame the gut and the soft hoop soften the firm mains. Crosses move less than mains, so the gut lasts longer; the bed is firmer than with gut mains. 22/24 kg."
+  },
+  {
+    "id": "gh-clash100v3-5",
+    "racquetId": "clash100v3",
+    "config": "gut-crosses",
+    "mains": {
+      "string": "O-Toro Tour",
+      "gauge": "1.25 / 16L",
+      "stringId": "toroline-o-toro-tour"
+    },
+    "crosses": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "feelLabel": "Firm · Crisp",
+    "power": 62,
+    "spin": 75,
+    "comfort": 93,
+    "gutProtection": null,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 21,
+      "crossesKg": 23
+    },
+    "notes": "O-Toro Tour hex mains at 1.10 kg/mm over gut crosses. The firm, tension-stable mains lower the very flexible, damped 54 RA frame's high launch; the gut adds dwell, feel, comfort and a little free pace. Hex bite plus snapback in the open 16×19, and the hex edges wear the gut less as crosses than they would as mains. 21/23 kg."
+  },
+  {
+    "id": "gh-clash100v3-6",
+    "racquetId": "clash100v3",
+    "config": "gut-crosses",
+    "mains": {
+      "string": "4G",
+      "gauge": "1.30 / 16",
+      "stringId": "luxilon-4g"
+    },
+    "crosses": {
+      "string": "Babolat VS Touch",
+      "gauge": "1.30 / 16",
+      "stringId": "gut-babolat-vs-touch"
+    },
+    "feelLabel": "Very Firm · Stable",
+    "power": 55,
+    "spin": 63,
+    "comfort": 98,
+    "gutProtection": null,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 21,
+      "crossesKg": 23
+    },
+    "notes": "4G mains over gut crosses: the round, very firm mains bring lockdown control and exceptional tension hold, the gut feel and comfort. In the very flexible, damped 54 RA frame this is a low-powered gut setup: the pace comes from the swing and the high launch comes down, on a soft, quiet bed. Spin comes from snapback in the open 16×19. 21/23 kg."
+  },
+  {
+    "id": "gh-clash100v3-7",
+    "racquetId": "clash100v3",
+    "config": "gut-crosses",
+    "mains": {
+      "string": "Tour Bite",
+      "gauge": "1.20 / 17",
+      "stringId": "solinco-tour-bite"
+    },
+    "crosses": {
+      "string": "Wilson Natural Gut",
+      "gauge": "1.25 / 17",
+      "stringId": "gut-wilson-natural"
+    },
+    "feelLabel": "Firm · Lively",
+    "power": 60,
+    "spin": 91,
+    "comfort": 83,
+    "gutProtection": null,
+    "tension": {
+      "kind": "split",
+      "mainsKg": 20,
+      "crossesKg": 22
+    },
+    "notes": "Tour Bite 1.20 square mains over thin Wilson 17 gut crosses. The edges bite, the gut adds elasticity and some free power to the very flexible, damped 54 RA frame, and the firm mains lower its high launch: the least plush of these gut setups. Bite plus snapback in the open 16×19; as crosses the gut wears less. 20/22 kg."
   }
 ]
