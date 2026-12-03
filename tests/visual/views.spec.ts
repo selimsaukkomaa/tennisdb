@@ -52,6 +52,8 @@ const VIEWS: View[] = [
   { name: 'Pure Aero 2026', clicks: racquet('pureaero2026') },
   // The fourth (v1.16): the first Wilson, at the Regna's tensions under a 26 kg maximum.
   { name: 'Pro Staff 97 Classic', clicks: racquet('prostaff97classic') },
+  // The fifth (v1.17): a second Wilson, at the Regna's tensions less 1 kg.
+  { name: 'Blade 98 v10', clicks: racquet('blade98v10') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

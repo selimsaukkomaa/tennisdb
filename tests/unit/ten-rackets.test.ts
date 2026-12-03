@@ -4,8 +4,9 @@
 // v1.10, when the UI was made ready for about ten, it tests ten: the data's racquets plus
 // placeholders, each strung as in the Regna. Their names are the common frames proposed for the
 // data; their specs are made up for the test. Since v1.13 the Pure Drive is real, since v1.14
-// the EZONE 100, since v1.15 the Pure Aero and since v1.16 the Pro Staff 97 (the data's seven
-// plus three placeholders); they have gut pairings where the placeholders have none.
+// the EZONE 100, since v1.15 the Pure Aero, since v1.16 the Pro Staff 97 and since v1.17 the
+// Blade 98 (the data's eight plus two placeholders); they have gut pairings where the
+// placeholders have none.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { beforeAll, describe, expect, test } from 'vitest';
@@ -32,11 +33,10 @@ const frame = (
 
 const PLACEHOLDERS: Racquet[] = [
   frame('test-speed-mp', 'Head', 'Speed MP', 100, 64),
-  frame('test-blade-98', 'Wilson', 'Blade 98', 98, 62),
   frame('test-clash-100', 'Wilson', 'Clash 100', 100, 55),
 ];
 
-/** The data plus three racquets, every item strung in each as in the Regna; no gut pairings. */
+/** The data plus two racquets, every item strung in each as in the Regna; no gut pairings. */
 function withTenRackets(): TennisDb {
   const base = assembleDb();
   const regna = base.pairings.filter((p) => p.racquetId === 'regna');
@@ -95,7 +95,7 @@ describe('ten racquets from data alone', () => {
       '  Pro Tour 630 · 58 RA · 18×20 · 98 sq in',
       '  Speed MP · 64 RA · 16×19 · 100 sq in',
       'Wilson',
-      '  Blade 98 · 62 RA · 16×19 · 98 sq in',
+      '  Blade 98 v10 · 61 RA · 16×19 · 98 sq in',
       '  Clash 100 · 55 RA · 16×19 · 100 sq in',
       '  Pro Staff 97 Classic · 66 RA · 16×19 · 97 sq in',
       'Yonex',
@@ -114,22 +114,22 @@ describe('ten racquets from data alone', () => {
   });
 
   test('showing a racquet builds its page once, and the card follows', () => {
-    showRacquet('test-blade-98');
-    expect(pages()).toEqual(['regna', 'test-blade-98']);
-    expect($('#test-blade-98-content').style.display).toBe('block');
+    showRacquet('blade98v10');
+    expect(pages()).toEqual(['regna', 'blade98v10']);
+    expect($('#blade98v10-content').style.display).toBe('block');
     expect($('#regna-content').style.display).toBe('none');
-    expect($('#selector .sel-racquet').textContent).toBe('Blade 98');
-    expect($('#selector .sel-spec-text').textContent).toBe('Wilson · 62 RA · 16×19 · 98 sq in');
-    expect($('#selector [data-rpick-current]').textContent).toBe('Blade 98');
-    expect($('#rpick-card-test-blade-98').getAttribute('aria-selected')).toBe('true');
+    expect($('#selector .sel-racquet').textContent).toBe('Blade 98 v10');
+    expect($('#selector .sel-spec-text').textContent).toBe('Wilson · 61 RA · 16×19 · 98 sq in');
+    expect($('#selector [data-rpick-current]').textContent).toBe('Blade 98 v10');
+    expect($('#rpick-card-blade98v10').getAttribute('aria-selected')).toBe('true');
     expect($('#rpick-card-regna').getAttribute('aria-selected')).toBe('false');
-    const row = $('#test-blade-98-content tr[data-id="toroline-o-toro-tour"]');
+    const row = $('#blade98v10-content tr[data-id="toroline-o-toro-tour"]');
     expect(row.querySelector('.notes')?.textContent).toBe(
-      pairingIn(db, 'toroline-o-toro-tour', 'test-blade-98').note,
+      pairingIn(db, 'toroline-o-toro-tour', 'blade98v10').note,
     );
     showRacquet('regna');
-    showRacquet('test-blade-98');
-    expect($$('#test-blade-98-content')).toHaveLength(1);
+    showRacquet('blade98v10');
+    expect($$('#blade98v10-content')).toHaveLength(1);
     expect(pages()).toHaveLength(2);
     showRacquet('regna');
   });
@@ -197,8 +197,8 @@ describe('the strings choice carries over', () => {
 
   test('so does natural gut, with the empty message where a racquet has no gut pairings', () => {
     click('#btn-gut');
-    showRacquet('test-blade-98');
-    const view = $('#test-blade-98-gut-section');
+    showRacquet('test-clash-100');
+    const view = $('#test-clash-100-gut-section');
     expect(view.classList.contains('active')).toBe(true);
     expect(view.querySelector('.gut-empty')?.textContent).toBe(
       'No gut hybrid pairings configured for this racket.',
@@ -210,9 +210,9 @@ describe('the strings choice carries over', () => {
     click('#strings-switcher [data-nav-brand="toroline"]');
     expect($('#regna-gut-section').classList.contains('active')).toBe(false);
     // A hidden page takes the choice when it is shown again.
-    showRacquet('test-blade-98');
+    showRacquet('test-clash-100');
     expect(view.classList.contains('active')).toBe(false);
-    expect($('#test-blade-98-toroline-section').classList.contains('active')).toBe(true);
+    expect($('#test-clash-100-toroline-section').classList.contains('active')).toBe(true);
     showRacquet('regna');
   });
 
@@ -298,18 +298,18 @@ describe('compare', () => {
 
 describe('search', () => {
   test('lists every racquet, and each string once, opening in the racquet on screen', () => {
-    showRacquet('test-blade-98');
+    showRacquet('test-clash-100');
     const index = rebuildIndex();
     expect(index.filter((i) => i.type === 'racquet')).toHaveLength(10);
     const strings = index.filter((i) => i.type === 'string');
     expect(strings).toHaveLength(72);
-    expect(strings.every((i) => i.racquet === 'test-blade-98')).toBe(true);
-    expect(strings[0]!.sublabel).toMatch(/· Blade 98$/);
+    expect(strings.every((i) => i.racquet === 'test-clash-100')).toBe(true);
+    expect(strings[0]!.sublabel).toMatch(/· Clash 100$/);
     expect(index.filter((i) => i.type === 'guthybrid')).toHaveLength(0);
-    showRacquet('prostaff97classic');
-    const ps = rebuildIndex().filter((i) => i.type === 'guthybrid');
-    expect(ps).toHaveLength(7);
-    expect(ps.every((i) => i.racquet === 'prostaff97classic')).toBe(true);
+    showRacquet('blade98v10');
+    const bl = rebuildIndex().filter((i) => i.type === 'guthybrid');
+    expect(bl).toHaveLength(7);
+    expect(bl.every((i) => i.racquet === 'blade98v10')).toBe(true);
     showRacquet('regna');
   });
 });

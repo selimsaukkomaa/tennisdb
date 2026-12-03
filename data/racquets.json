@@ -1331,5 +1331,203 @@
         }
       ]
     }
+  },
+  {
+    "id": "blade98v10",
+    "brand": "Wilson",
+    "model": "Blade 98 v10",
+    "headSizeSqIn": 98,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 61,
+    "profile": {
+      "edition": "The 2026 model, the 10th generation, and the first Blade 98 with a tapered beam.",
+      "summary": "Thin-beam 98 (21.5 mm in the hoop, 20.5 mm at the throat) in braided graphite, 61 RA, with an open 16×19. Medium weight and head-light at 323 g strung. Contact is soft and plush with long dwell; the tapered beam adds a little pace, but most of it still comes from the swing, and a full swing finds precision, stability and easy slice.",
+      "construction": [
+        {
+          "name": "Turbo Taper",
+          "text": "A beam that tapers from 21.5 mm in the hoop to 20.5 mm at the throat: the thicker hoop returns more energy, the thinner throat keeps the flex and the feel.",
+          "sources": [
+            "wilson-b98-2026",
+            "tw-b98-2026",
+            "tw-2026",
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "StableFeel+",
+          "text": "Stiffens the frame against twisting, for less wobble on off-centre hits.",
+          "sources": [
+            "wilson-b98-2026",
+            "tw-b98-2026",
+            "tennisexpress-2026",
+            "puntodebreak-2026"
+          ]
+        },
+        {
+          "name": "FortyFive°",
+          "text": "Carbon fibres laid at 45° to tune how the frame bends, for flex and feel.",
+          "sources": [
+            "tw-b98-2026",
+            "puntodebreak-2026"
+          ]
+        },
+        {
+          "name": "X-Loop",
+          "text": "The Blade's shoulder geometry, for stability and feel.",
+          "sources": [
+            "wilson-b98-2026"
+          ]
+        },
+        {
+          "name": "Direct Connect",
+          "text": "The end cap fused to the handle, for a more direct feel through the grip.",
+          "sources": [
+            "tw-b98-2026",
+            "puntodebreak-2026"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 323,
+        "balancePtsHL": 4,
+        "swingweight": 322,
+        "beamMm": [
+          21.5,
+          21.5,
+          20.5
+        ],
+        "sources": [
+          "tw-b98-2026",
+          "tw-2026",
+          "tennisexpress-2026",
+          "wilson-b98-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "damped",
+          "basis": "Soft and plush at contact, on the muted side, with long dwell and pocketing; a little cleaner and more direct than the v9, and never harsh.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026",
+            "tennisexpress-2026"
+          ]
+        },
+        "power": {
+          "word": "low-medium",
+          "basis": "Pace comes mostly from the swing: the tapered beam adds some pop and depth over earlier Blades, most of all on serves, but blocked shots get little help.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026",
+            "tennisexpress-2026",
+            "puntodebreak-2026"
+          ]
+        },
+        "launch": {
+          "word": "medium",
+          "basis": "A moderate arc with margin over the net; topspin lifts the ball and brings it down inside the lines.",
+          "sources": [
+            "tennisexpress-2026",
+            "tennisnerd-2026",
+            "tw-2026"
+          ]
+        },
+        "spin": {
+          "word": "medium",
+          "basis": "Easy access for a control frame: bite on slices, kick and slice serves, and topspin that grows with the swing, short of a spin frame's.",
+          "sources": [
+            "tw-2026",
+            "tennisexpress-2026",
+            "tennisnerd-2026",
+            "puntodebreak-2026"
+          ]
+        },
+        "stability": {
+          "word": "high",
+          "basis": "Holds its line against heavy, jumping balls and on off-centre hits, steady on blocked returns and volleys.",
+          "sources": [
+            "tw-2026",
+            "tennisexpress-2026",
+            "tennisnerd-2026",
+            "puntodebreak-2026"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "Easy on the arm: the soft, plush contact passes little shock to the handle.",
+          "sources": [
+            "tw-2026",
+            "tennisexpress-2026"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Precise and predictable, with the dwell to redirect pace; the sweet spot is moderate, and late or off-centre contact costs precision.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026",
+            "puntodebreak-2026",
+            "tennisexpress-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2026",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Wilson Blade 98 16x19 v10 review",
+          "author": "Jason, Chris, Oak, Michelle",
+          "date": "2026-06",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WB9810review.html"
+        },
+        {
+          "id": "tennisnerd-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Wilson Blade V10 review",
+          "author": "Jonas Eriksson",
+          "date": "2026-04-16",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-blade-v10-review/65231"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Wilson Blade 98 16x19 v10 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-04-15",
+          "url": "https://tennisexpress.com/blogs/news/blade-blog-wilson-blade-98-16x19-v10-tennis-racquet-review"
+        },
+        {
+          "id": "puntodebreak-2026",
+          "kind": "review",
+          "publisher": "Punto de Break",
+          "title": "We tested the Wilson Blade 98 V10 16x19: more aggressive, just as Blade",
+          "author": "Carlos Coll",
+          "date": "2026-07-01",
+          "url": "https://www.puntodebreak.com/en/2026/07/01/we-tested-the-wilson-blade-98-v10-16x19-more-aggressive-just-as-blade"
+        },
+        {
+          "id": "tw-b98-2026",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Wilson Blade 98 16x19 v10",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Wilson_Blade_98_16x19_v10/descpageRCWILSON-WB9810.html"
+        },
+        {
+          "id": "wilson-b98-2026",
+          "kind": "article",
+          "publisher": "Wilson",
+          "title": "Blade 98 16x19 V10 Tennis Racket",
+          "date": "2026",
+          "url": "https://www.wilson.com/en-us/products/blade-98-16x19-v10-tennis-racket-wr20780"
+        }
+      ]
+    }
   }
 ]

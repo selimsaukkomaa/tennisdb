@@ -6,6 +6,168 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.17 — The Blade 98 v10
+
+**Date:** 2026-12-03
+**Base:** v1.16 (the Pro Staff 97 Classic)
+**Status:** data release. The fifth of the common rackets, and the second Wilson: the Blade 98
+v10 joins with its frame profile, a pairing for each of the 82 strings and hybrids, and seven
+gut setups. The owner's calls:
+- the Blade 98 v10 was picked as the next racket, the 16×19 (2026-12-01);
+- the profile was approved as drafted, before any note was written (2026-12-01);
+- the notes were approved after a sample of five, then all 89 with the screens (2026-12-03).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The racket
+
+- **In `racquets.json`:** `blade98v10`, Wilson Blade 98 v10, 98 sq in, 16×19, 61 RA (Tennis
+  Warehouse's lab figure). It comes last in the file, so a first visit still opens on the
+  Regna 100. The menu lists it first under Wilson, before the Pro Staff 97 Classic.
+- **Which frame:** the 2026 model, the 10th generation, and the first Blade 98 with a tapered
+  beam. The app has the 16×19; the 18×20 is a frame of its own.
+- **The profile:** four hands-on reviews of the v10 (Tennis Warehouse, four testers;
+  Tennisnerd; Tennis Express's playtest; Punto de Break), and two articles for construction and
+  specs only: Wilson's and Tennis Warehouse's product pages. Specs: 323 g strung, 4 pts HL,
+  swingweight 322, beam 21.5 mm in the hoop and 20.5 mm at the throat. Construction: Turbo
+  Taper (the tapered beam), StableFeel+ (against twisting), FortyFive° (fibres laid at 45°),
+  X-Loop (the shoulder geometry), Direct Connect (the end cap fused to the handle).
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Blade 98 v10 | damped | low-medium | medium | medium | high | high | high | 6 |
+
+- **The closest calls**, each flagged below: power low-medium rather than medium, stability
+  high rather than medium, feel damped rather than neutral, spin medium rather than high.
+
+## Tensions
+
+- **The rule** gives an offset of −1. The 98 head makes the 16×19 a little denser than the
+  Regna's (−0.24), and (61 − 65) / 7 adds −0.57; −0.81 rounds to −1. It would stay −1 for any
+  RA from 57 to 63.
+- **The cap:** Tennis Warehouse rates the frame 47–57 lb. 57 lb is 25.9 kg, read as 26 kg, as
+  for the Pro Staff. The highest tension after the shift is 25, so nothing is capped: all 89
+  items (82 pairings, 7 gut setups) take the Regna's tensions less 1 kg. Ranges keep their
+  width; splits and prestretch move down whole.
+- **The minimum:** 47 lb is 21.3 kg. One item falls below 21 and stays as the rule gives it:
+  Grapplesnake Soldier, 20–22. Its note gives the band and doesn't mention the minimum.
+
+## Notes
+
+- **82 pairings and 7 gut notes**, written to the note order with the profile as step 2: 52–63
+  words, median 61. A sample of five was approved first, then all 89.
+- **The texts:** as for the four rackets before it, the band is stated in kilograms, a disputed
+  stiffness gets no figure, and no reviewer or player is named. The frame is "flexible, damped"
+  at 61 RA, with a plush bed and long dwell. Its moderate arc, the open 16×19 and the pace the
+  frame holds back carry the profile into the notes. Soft strings add to the frame's softness;
+  the plush hoop takes the edge off firm ones.
+
+## Natural gut
+
+- **The Regna's seven setups**, at the Regna's tensions less 1 kg, with new notes.
+- **Ratings set for this frame** from its profile against the Regna's, by the Pro Staff's
+  method:
+  - **Power:** the Regna's minus 4, low-medium against medium-high, the Pro Staff's word and
+    step. The 1 kg lower tension only evens out the bed, as the tension rule intends.
+  - **Spin:** minus 1. Both frames are medium, but the 98 head spaces the strings a little
+    closer than the Regna's 100.
+  - **Comfort:** plus 1. Both are high, and the Blade is more flexible and damped (61 against
+    65 RA, damped against neutral).
+  - **Gut protection:** plus 1. A softer bed, and the closer spacing moves the mains a little
+    less.
+- **Five rating words differ** from the Regna's: three power, two spin. The feel labels are the
+  Regna's, as on the EZONE, the other damped frame: they describe the setup.
+
+## Tests
+
+- **The round trip** sets the Blade aside as well (`ADDED_RACQUETS`: its racket, 82 pairings and
+  7 gut setups).
+- **Ten rackets:** the data's eight plus two placeholders. The Blade 98 placeholder is gone: the
+  menu lists the real one under Wilson, and the page-building test and search's gut check use
+  it. The empty gut message and search's string check move to the Clash 100 placeholder.
+- **Counts:** eight rackets in the menu and in search, two Wilsons in `racquetGroups`, 56 gut
+  setups.
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-03, then `--update-snapshots=all`:
+
+- **New:** one pixel view, "Blade 98 v10" (at both sizes), and two DOM scenarios, "Blade 98
+  v10, Toroline" and "Blade 98 v10, Natural gut". That makes 23 views and 36 scenarios.
+- **Changed:** the racket menu, which gains the Blade under Wilson: the "racket menu open" view
+  at both sizes and its DOM scenario (one option). Eight images, from five views, differed only
+  below the per-pixel threshold and were restored.
+
+---
+
+## Data corrections
+
+None: the racket is new.
+
+## Flags left open
+
+Since v1.16, plus these:
+
+- **Blade name:** Wilson writes "V10"; the app writes "Blade 98 v10", as the owner does.
+- **Blade stiffness:** Tennis Warehouse's lab measures 61 RA and Tennis Express gives 62;
+  Baseline Laboratory's and Love Tennis Blog's listings, seen in search results only, give 63
+  and 58; a Tennisnerd reader measured 63–66 unstrung. Kept 61. Any figure from 57 to 63 gives
+  the same offset.
+- **Blade strung weight:** Wilson gives 321 g, Tennis Warehouse 323. Kept 323.
+- **Blade swingweight:** Tennis Warehouse gives 322, Tennis Express 320. Kept 322.
+- **Blade beam:** Tennis Express gives 21.6 mm in the hoop and 20.6 at the throat. Kept 21.5 and
+  20.5, Wilson's and Tennis Warehouse's figures.
+- **Blade composition:** Wilson's page says "100% Carbon"; Tennis Warehouse says braided
+  graphite. The profile follows Tennis Warehouse.
+- **Blade construction:** Tennis Warehouse calls the frame one piece, Tennis Express two. The
+  profile says neither.
+- **Blade tension range:** 47–57 lb (Tennis Warehouse); some shops list 48–57, and Baseline
+  Laboratory 50–60. The cap uses 57 lb, read as 26 kg; 60 lb would change nothing. A 48 lb
+  minimum (21.8 kg) would put 42 items below 22 kg, a 50 lb minimum (22.7 kg) 77 below 23.
+- **Blade power:** all four reviews find more power than the v9, and all say the pace has to
+  come from the swing. Kept "low-medium" rather than "medium".
+- **Blade stability:** all four reviews name it a strength; a commenter on Tennisnerd found the
+  v10 less stable than the v9. Kept "high" rather than "medium".
+- **Blade feel:** three reviews read it as plush or muted; Punto de Break reads a balance of
+  firm and sensitive. Kept "damped" rather than "neutral".
+- **Blade spin:** reviewers call it spin-friendly for a control frame, not a spin frame. Kept
+  "medium" rather than "high".
+- **Blade sources not read:** RacquetGuys, TennCom, Tennis Gear Guide, Baseline Laboratory,
+  Love Tennis Blog and Sturdy Racquets.
+
+## Verification
+
+`npm run check` passes: 388 Vitest tests (the tests above changed; none added), and the browser
+suite, 85 passed and 37 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes and the
+  five added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the five new rackets at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.16 | v1.17 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 555,124 | 604,307 | +49,183 |
+| gzip | 104,123 | 108,881 | +4,758 bytes |
+
+All of it is the Blade's data: 39,376 bytes of pairings, 5,051 of gut setups and 4,757 of
+racket and profile.
+
+## Still open
+
+Unchanged from v1.16, except:
+
+- **Common rackets:** the Blade 98 v10 is done. Two remain, one per release, each with its
+  profile shown first, then a sample of five notes: Speed MP 2026 (−1), Clash 100 v3 (−2). Their
+  items below the maker's minimum (42 and 88 by the earlier survey) are recounted with each
+  profile's rated range.
+
+---
+
 # v1.16 — The Pro Staff 97 Classic
 
 **Date:** 2026-12-01

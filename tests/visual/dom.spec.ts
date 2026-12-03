@@ -101,6 +101,16 @@ const SCENARIOS: Scenario[] = [
     name: 'Pro Staff 97 Classic, Natural gut',
     steps: [...racquet('prostaff97classic'), '#btn-gut'],
   },
+  // the Blade 98 v10 (v1.17): the Regna's tensions less 1 kg, one below the 21 kg minimum, its own
+  // gut ratings
+  {
+    name: 'Blade 98 v10, Toroline',
+    steps: racquet('blade98v10'),
+  },
+  {
+    name: 'Blade 98 v10, Natural gut',
+    steps: [...racquet('blade98v10'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',
