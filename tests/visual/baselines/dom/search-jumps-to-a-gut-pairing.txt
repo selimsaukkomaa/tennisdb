@@ -183,13 +183,13 @@
         <div class="active gut-view" data-racquet="percept" id="percept-gut-section">
           <div class="gut-intro">
             <div class="gut-intro-blurb">
-              "Natural gut is made from cow serosa fibers — the most elastic, comfortable, and powerful string material available. Two configurations are practical:"
+              "Natural gut is made from cow serosa fibers; its elasticity gives it its comfort and power. Two configurations are practical:"
               <strong>
                 "⬆ gut mains"
-              "(max power & feel; the Federer setup) or"
+              "(max power & feel) or"
               <strong>
                 "⬇ gut crosses"
-              "(max spin & control; the Djokovic setup, with longer gut life since crosses move less)."
+              "(max spin & control, with longer gut life since crosses move less)."
             <div class="gut-intro-cards">
               <div class="gut-intro-card" data-brand="gut">
                 <div class="gut-intro-title">
@@ -197,7 +197,7 @@
                 <div class="gut-intro-gauges">
                   "1.30 / 16 · 1.35 / 15L"
                 <div class="gut-intro-desc">
-                  "The reference natural gut since 1925. BT7 Thermogut coating for moisture resistance. Premium feel and exceptional tension stability."
+                  "Babolat's natural gut, made since 1925. BT7 Thermogut coating for moisture resistance. Holds tension well."
                 <div class="gut-intro-price">
                   "~€42-50/set"
               <div class="gut-intro-card" data-brand="gut">
@@ -206,7 +206,7 @@
                 <div class="gut-intro-gauges">
                   "1.25 / 17 · 1.30 / 16"
                 <div class="gut-intro-desc">
-                  "Historically manufactured by Babolat for Wilson. Often plays similarly to VS Touch with a different coating. 17 gauge is the thinnest mainstream gut available."
+                  "Historically manufactured by Babolat for Wilson. Often plays similarly to VS Touch with a different coating. The 17 gauge (1.25) is thinner than any VS Touch gauge (1.30)."
                 <div class="gut-intro-price">
                   "~€35-42/set"
           <div class="gut-table-wrap">

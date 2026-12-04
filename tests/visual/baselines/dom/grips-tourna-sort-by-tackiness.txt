@@ -94,10 +94,10 @@
         " "
         <strong>
           "About Tourna:"
-        "Tourna built its reputation on the original blue dry overgrip — the most copied grip in tennis."
+        "Tourna's line starts from the original blue dry overgrip of the 1970s."
         <span class="pick">
           "Tourna Grip Original (XL-1)"
-        "is the reference for sweat absorption (though with intentionally low durability — typical pro changes it every match)."
+        "has the highest absorption rating here, with intentionally low durability."
         <span class="pick">
           "Tac"
         "and"
@@ -193,7 +193,7 @@
               <td>
                 "1 / 3 / 10"
               <td class="notes">
-                "Conventional wet/tacky overgrip in the same class as Kimony Hi-Soft EX / Punch and Yonex Wet Super Grap. Tourna's reputation rests on its dry grip; Tac is the brand's tacky option."
+                "Conventional wet/tacky overgrip in the same class as Kimony Hi-Soft EX / Punch and Yonex Wet Super Grap: Tourna's tacky counterpart to its dry grip."
             <tr data-grip-feel="tacky" data-grip-type="wet" data-id="tourna-mega-tac">
               <td class="string-name">
                 "Mega Tac"
@@ -230,7 +230,7 @@
                 <span class="tag tag-crisp">
                   "Very Tacky"
                 <br>
-                "Maximum stickiness"
+                "Tourna's stickiest"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black, White, Blue, Pink"
@@ -321,14 +321,14 @@
                 <span class="tag tag-firm">
                   "Classic"
                 <br>
-                "Reference dry grip"
+                "The original blue dry grip"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Blue"
               <td>
                 "1 / 3 / 10 / 30"
               <td class="notes">
-                "The reference dry overgrip, with the highest absorption rating in the database. Trade-off: durability is intentionally low (the absorption mechanism wears the surface). For comparison: Kimony Last Dry has subtle tackiness and ~3x the durability; Yonex Dry Grap is similar to Tourna but slightly less absorbent."
+                "The original dry overgrip, with the highest absorption rating in the database. Trade-off: durability is intentionally low (the absorption mechanism wears the surface). For comparison: Kimony Last Dry has subtle tackiness and ~3x the durability; Yonex Dry Grap is similar to Tourna but slightly less absorbent."
             <tr data-grip-feel="dry,absorbent" data-grip-type="dry" data-id="tourna-tourna-grip-xl">
               <td class="string-name">
                 "Tourna Grip XL"
@@ -468,12 +468,12 @@
                 <span class="tag tag-firm">
                   "Classic"
                 <br>
-                "Premium leather"
+                "Calf leather"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black, Brown"
               <td class="notes">
-                "An alternative to Kimony's Fairway Leather: slightly more textured surface, bevels a touch sharper. Less widely stocked than Fairway. Pricing typically €18-22 vs Fairway's €25-30."
+                "An alternative to Kimony's Fairway Leather: slightly more textured surface, bevels a touch sharper. Less widely stocked than Fairway."
             <tr data-grip-feel="synthetic,cushioned" data-grip-type="replacement" data-id="tourna-synthetic-pro">
               <td class="string-name">
                 "Synthetic Pro"
@@ -498,7 +498,7 @@
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black"
               <td class="notes">
-                "Conventional cushioned synthetic. Most players already get this from their racket manufacturer (Yonex Excel Pro, etc.); the Tourna version is competitive but not distinctive."
+                "Conventional cushioned synthetic, about 1.6mm thick, much like the grips most rackets come with from the maker (Yonex Excel Pro, for one)."
           " "
     <div class="legend">
       " "

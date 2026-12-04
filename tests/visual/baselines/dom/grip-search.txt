@@ -202,12 +202,12 @@
                 <span class="tag tag-firm">
                   "Classic"
                 <br>
-                "Reference leather grip"
+                "Thin leather grip"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black, Brown"
               <td class="notes">
-                "Long regarded as the reference leather replacement grip. Thin profile; leather transmits more frame feedback than synthetic, and the bevels are sharply defined for grip changes. Adds weight for a more headlight balance."
+                "A leather replacement grip with a thin profile; leather transmits more frame feedback than synthetic, and the bevels are sharply defined for grip changes. Adds weight for a more headlight balance."
             <tr data-grip-feel="leather,thin,firm" data-grip-type="replacement" data-id="kimony-expert-techni-leather">
               <td class="string-name">
                 "Expert Techni Leather"
@@ -227,12 +227,12 @@
                 <span class="tag tag-firm">
                   "Precise"
                 <br>
-                "Thinnest leather available"
+                "Very thin leather, 0.80mm"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black, Wine, Brown"
               <td class="notes">
-                "The thinnest leather replacement grip available. Premium cowhide, manufactured and processed in Japan. At 0.80mm and 13g, reduces grip size by about one size vs synthetic replacements without adding weight. Superior bevel feel for precise grip changes. Upgraded from the discontinued KGL161 Techni Leather."
+                "A very thin leather replacement grip: cowhide, made and processed in Japan. At 0.80mm and 13g, it reduces grip size by about one size against synthetic replacements without adding weight. The bevels come through sharply for precise grip changes. Replaces the discontinued KGL161 Techni Leather."
             <tr data-grip-feel="leather,cushioned" data-grip-type="replacement" data-id="kimony-pro-leather">
               <td class="string-name">
                 "Pro Leather"
@@ -257,7 +257,7 @@
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black"
               <td class="notes">
-                "Thicker leather replacement for players who want leather feel with more cushioning. Higher-grade natural leather remodeled from the original line. Standard thickness comparable to other premium leather grips (Fairway, Wilson). Available in Black only."
+                "Thicker leather replacement for players who want leather feel with more cushioning. Higher-grade natural leather remodeled from the original line. Standard thickness comparable to other leather grips (Fairway, Wilson). Available in Black only."
             <tr data-grip-feel="synthetic,tacky,cushioned" data-grip-type="replacement" data-id="kimony-hi-soft-super-saikyo">
               <td class="string-name">
                 "Hi-Soft Super Saikyo"
@@ -277,12 +277,12 @@
                 <span class="tag tag-soft">
                   "Cushioned"
                 <br>
-                "Premium synthetic, soft"
+                "Soft synthetic"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black"
               <td class="notes">
-                "Japan's highest-grade synthetic replacement grip. \"最強\" (Saikyo) means \"strongest.\" Soft feel with high grip power and excellent durability. Polyurethane construction. A premium synthetic alternative for players who want cushioning and tackiness in their base grip without leather's firmness. At 1.70mm and 23mm width, thicker and narrower than leather options."
+                "Kimony's highest-grade synthetic replacement grip, made in Japan. \"最強\" (Saikyo) means \"strongest.\" Soft feel with high grip power and durability. Polyurethane construction. A synthetic alternative for players who want cushioning and tackiness in their base grip without leather's firmness. At 1.70mm and 23mm width, thicker and narrower than leather options."
           " "
     <div class="gfilter-brand-header gfilter-header-yonex gfilter-show" id="gfh-yonex">
       "Yonex"
@@ -341,12 +341,12 @@
                 <span class="tag tag-firm">
                   "Classic"
                 <br>
-                "Premium 100% leather"
+                "100% leather"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Brown, Black"
               <td class="notes">
-                "Yonex's premium 100% leather replacement grip. Thin at 1.40mm for excellent bevel feel and direct feedback. At 37g, adds useful weight to the handle for a more headlight balance. A thin, firm leather base that transmits frame feedback directly; commonly used under an overgrip such as Super Grap."
+                "Yonex's 100% leather replacement grip. Thin at 1.40mm for sharp bevel feel and direct feedback. At 37g, it adds weight to the handle for a more headlight balance. A thin, firm leather base that transmits frame feedback directly; commonly used under an overgrip such as Super Grap."
             <tr data-grip-feel="synthetic,firm" data-grip-type="replacement" data-id="yonex-synthetic-leather-tour-grip">
               <td class="string-name">
                 "Synthetic Leather Tour Grip"
@@ -369,7 +369,7 @@
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black"
               <td class="notes">
-                "Designed to mimic natural leather feel with the benefits of synthetic PU – better sweat absorption and a slightly softer touch. At 1.60mm, one of the thinnest synthetic grips available. Great for players who want leather-like bevel feel with improved moisture management. A compromise between leather's firm feedback and synthetic's cushioned response."
+                "Designed to mimic natural leather feel with the benefits of synthetic PU – better sweat absorption and a slightly softer touch. 1.60mm thick. Gives a leather-like bevel feel with improved moisture management. A compromise between leather's firm feedback and synthetic's cushioned response."
             <tr data-grip-feel="synthetic,tacky,cushioned" data-grip-type="replacement" data-id="yonex-synthetic-leather-excel-grip">
               <td class="string-name">
                 "Synthetic Leather Excel Grip"
@@ -392,7 +392,7 @@
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black, White"
               <td class="notes">
-                "Extra-firm synthetic replacement grip with a dimpled surface for maximized gripping performance. PU construction at 1.60mm provides good cushioning while maintaining feedback. The dimpled texture increases surface area contact for better hold. Comes pre-installed on many Yonex rackets. The standard Yonex replacement grip – reliable and widely available."
+                "Extra-firm synthetic replacement grip with a dimpled surface for added grip. PU construction at 1.60mm cushions while keeping feedback. The dimpled texture increases surface contact for a better hold. Yonex's standard replacement grip, pre-installed on many Yonex rackets and widely stocked."
           " "
     <div class="gfilter-brand-header gfilter-header-tourna gfilter-show" id="gfh-tourna">
       "Tourna"
@@ -537,12 +537,12 @@
                 <span class="tag tag-firm">
                   "Classic"
                 <br>
-                "Premium leather"
+                "Calf leather"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Black, Brown"
               <td class="notes">
-                "An alternative to Kimony's Fairway Leather: slightly more textured surface, bevels a touch sharper. Less widely stocked than Fairway. Pricing typically €18-22 vs Fairway's €25-30."
+                "An alternative to Kimony's Fairway Leather: slightly more textured surface, bevels a touch sharper. Less widely stocked than Fairway."
           " "
     <div class="legend">
       " "

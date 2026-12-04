@@ -23,6 +23,9 @@
 // conversion prints splits that way (legacyTension) and every other kind by tensionLabel.
 // v1.19 revises every note of the three original rackets (scripts/revise-notes.ts): 246
 // pairing notes and 21 gut notes, each replaced whole by its declared text, applied last.
+// v1.20 revises 46 fields of 28 grips and the two gut string descriptions the same way
+// (scripts/revise-grips.ts), and the three grip About boxes and the gut intro, which are undone
+// on the copy before it meets v0.990's.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
@@ -37,6 +40,7 @@ import { specHtml } from '../../src/ui/tables';
 import { GRIP_TAG_CHANGES } from '../../scripts/derive-tag-colours';
 import { RACKET_ABOUT_EDITS, RACKET_GRIP_EDITS } from '../../scripts/racket-spelling';
 import { REGNA_RA } from '../../scripts/regna-ra';
+import { REVISED_GRIPS } from '../../scripts/revise-grips';
 import { REVISED_NOTES } from '../../scripts/revise-notes';
 import { STIFFNESS_WORD_EDITS } from '../../scripts/stiffness-words';
 import { NEW_BAR_SENTENCE, OLD_BAR_SENTENCE } from '../../scripts/derive-stiffness-widths';
@@ -251,6 +255,28 @@ const expected = (): unknown => {
     expect(g.notes).not.toBe(to);
     g.notes = to;
   }
+  // v1.20: 46 fields of 28 grips, each replaced whole (scripts/revise-grips.ts), after v1.8's
+  // "racket" in two of them.
+  let gripFields = 0;
+  for (const [id, fields] of Object.entries(REVISED_GRIPS.grips)) {
+    const g = grips.find((x) => x.id === id) as unknown as Record<string, string>;
+    for (const [field, { from, to }] of Object.entries(fields)) {
+      expect(g[field]).toBe(from);
+      g[field] = to;
+      gripFields++;
+    }
+  }
+  expect(gripFields).toBe(46);
+  // v1.20 also: the two gut string cards' descriptions.
+  const gutStrings = (db as unknown as { gutStrings: { id: string; description: string }[] })
+    .gutStrings;
+  const revisedGutStrings = Object.entries(REVISED_GRIPS.gutStrings);
+  expect(revisedGutStrings).toHaveLength(2);
+  for (const [id, { from, to }] of revisedGutStrings) {
+    const g = gutStrings.find((x) => x.id === id)!;
+    expect(g.description).toBe(from);
+    g.description = to;
+  }
   return db;
 };
 
@@ -286,13 +312,20 @@ describe('content/copy.json against legacy v0.990', () => {
     l.label,
   ]);
 
-  // v1.8 changed "racquet" to "racket" in one About box; undone here, the rest is v0.990's.
-  const about = Object.entries(copy.gripAbout).map(([brand, text]) =>
-    RACKET_ABOUT_EDITS.filter((e) => e.brand === brand).reduce((t, e) => {
-      expect(t.split(e.to)).toHaveLength(2);
-      return t.replace(e.to, () => e.from);
-    }, text),
-  );
+  // v1.20 replaced the three About boxes whole and v1.8 changed "racquet" to "racket" in one;
+  // both undone here, in that order, and the rest is v0.990's.
+  expect(Object.keys(REVISED_GRIPS.about)).toHaveLength(3);
+  const about = Object.entries(copy.gripAbout).map(([brand, text]) => {
+    const revised = REVISED_GRIPS.about[brand];
+    if (revised) expect(text).toBe(revised.to);
+    return RACKET_ABOUT_EDITS.filter((e) => e.brand === brand).reduce(
+      (t, e) => {
+        expect(t.split(e.to)).toHaveLength(2);
+        return t.replace(e.to, () => e.from);
+      },
+      revised ? revised.from : text,
+    );
+  });
 
   test.each([...footers, ...cards, ...about, ...legendText])(
     'appears verbatim in the legacy source: %s',
@@ -307,6 +340,8 @@ describe('content/copy.json against legacy v0.990', () => {
       .match(/'((?:[^'\\]|\\.)*)'/g)!
       .map((s) => s.slice(1, -1))
       .join('');
-    expect(copy.gutIntro).toBe(literals);
+    // v1.20 rewrote it (scripts/revise-grips.ts); the text it replaced is v0.990's.
+    expect(copy.gutIntro).toBe(REVISED_GRIPS.gutIntro.to);
+    expect(REVISED_GRIPS.gutIntro.from).toBe(literals);
   });
 });

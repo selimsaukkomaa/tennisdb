@@ -6,6 +6,162 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.20 — Grip texts and the gut intro revised
+
+**Date:** 2026-12-04
+**Base:** v1.19 (the three rackets' notes revised)
+**Status:** content release. The grip texts, the three grip About boxes, the Natural gut intro
+and the two gut string cards beneath it are held to the rules the notes follow: no praise,
+popularity or reputation, no players or pros, no rankings the app can't back, no dated words or
+prices. No rating, tag or other field changes. The owner's calls:
+- the grip texts and the gut intro next, from the open to-dos (2026-12-04);
+- the whole sweep rather than only the four lines flagged since v0.991, after a sample of six
+  (2026-12-04);
+- every text approved as drafted (2026-12-04);
+- the two gut string cards' descriptions too, their prices kept (2026-12-04).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## Grips
+
+- **46 fields of 28 grips, each replaced whole:** 27 notes, 10 feel lines and 9 summaries, from
+  1,286 words to 1,164. Seven grips have nothing to change: Hi-Soft EX Ultra-Thin, Ana Spa
+  Twin, Ana Spiral, Wave Grap, Clean Grap, Tourna Grip XL and Tourna Grip Pro Thin.
+- **Taken out:**
+  - **Praise:** exceptional, outstanding, superior, excellent, great, impressive, premium,
+    reliable, "a good middle ground", "competitive but not distinctive", "decorative yet
+    functional", "fits the hand well", and "The default choice for maximum grip security and
+    control" (Hi-Soft EX).
+  - **Popularity and reputation:** "widely regarded as the tackiest overgrip on the market",
+    "one of the most popular grips in the lineup", world-famous, renowned, "long regarded as the
+    reference", "a tour staple for decades", "the most copied overgrip in tennis", "one of the
+    world's best-selling grips", "Most players already get this from their racket manufacturer".
+  - **Players and pros:** Wawrinka, Tiafoe and Shapovalov (Wet Super Grap), "world-class touring
+    professionals" (Neo-Dry), "many touring pros" (Kimony's Tourna), "typical tour pro changes
+    it every match" (Tourna Grip Original).
+  - **Market rankings the app can't back:** the thinnest leather grip, overgrip or synthetic
+    grip "available", "Japan's highest-grade", "highest-quality", "outlasts most competitors",
+    "thicker than many competitors", "unique design".
+  - **Dated words and a price:** "recently rebranded", "one of Kimony's newer additions",
+    "celebrating its 30th+ anniversary", Pro Tour Leather's "€18-22 vs Fairway's €25-30".
+  - **One instruction:** Neo-Dry's "overlap less when wrapping" now reads "so it wraps with less
+    overlap".
+- **Kept:** construction, thickness, origin and dates; the makers' names for their lineups
+  ("flagship", "standard"); and comparisons within the app that the rating bars back: Hi-Soft
+  EX Ultra-Thin's bevel feel within the Hi-Soft family, Punch against Hi-Soft EX, Last Dry's ~3×
+  the durability of Tourna Grip Original, Wet Super Grap (JP) tackier than the standard one, Dry
+  Super Grap's tack among the Yonex dry grips, and the two claims the `bar-claims` rule checks
+  (Mega Tac, Tourna Grip Original).
+- **Rankings the bars contradicted, dropped:** Legend's "maximum sweat absorption" and "maximum
+  tackiness" (its 92 and 90; the highest are 96 and 97), Legend Rocky's "the strongest grip
+  security in the lineup" (tackiness 92 against Hi-Soft EX's 97), Last Dry's "Outstanding
+  durability" (its 92 reads Excellent on the app's scale). Where a level is still named it is
+  the bar's own: "very high" absorption for Legend, Legend Rocky and Dry Grap (88–92).
+
+## About boxes, gut intro and gut cards
+
+- **Kimony:** "Renowned for … widely considered the tackiest overgrip material available"
+  becomes "The Hi-Soft polyurethane formula is the base of its flagship wet grip"; its
+  replacement grips are no longer "premium".
+- **Yonex:** "The world's largest racket sports manufacturer" becomes "Japanese racket sports
+  manufacturer"; "one of the best-selling overgrips globally – enough tape sold to wrap around
+  the world six times" becomes "The Super Grap line launched in 1987"; Ultimum Leather is "the
+  leather replacement grip", no longer "the premium" one.
+- **Tourna:** "built its reputation on … the most copied grip in tennis" becomes "Tourna's line
+  starts from the original blue dry overgrip of the 1970s"; Tourna Grip Original, "the
+  reference for sweat absorption (… typical pro changes it every match)", now "has the highest
+  absorption rating here, with intentionally low durability".
+- **The Natural gut intro** no longer calls gut "the most elastic, comfortable, and powerful
+  string material available" or names "the Federer setup" and "the Djokovic setup". It reads
+  "its elasticity gives it its comfort and power", and the two configurations keep their
+  trade-offs.
+- **The gut string cards:** Babolat VS Touch's "The reference natural gut since 1925 … Premium
+  feel and exceptional tension stability" becomes "Babolat's natural gut, made since 1925 …
+  Holds tension well"; Wilson Natural Gut's "17 gauge is the thinnest mainstream gut available"
+  becomes "The 17 gauge (1.25) is thinner than any VS Touch gauge (1.30)". The prices stay (the
+  owner's call): they are a field of their own.
+
+## How it is applied
+
+- **`scripts/revise-grips.ts`**, a one-off kept for provenance, writes the texts in
+  `scripts/revise-grips.json` into `grips.json`, `copy.json` and `gutStrings.json`. Each entry
+  holds the new text and the one it replaces. The script asserts 28 grips and 46 fields, the
+  three About boxes, the intro and two gut strings, and that every field still reads its old
+  text, so a second run stops at its first field.
+- **The round trip** applies the grip and gut string texts to v0.990's data (46 and 2,
+  asserted), after v1.8's "racket", which two of these grip notes carry. The About boxes and the
+  intro are undone on the copy before it meets v0.990's page.
+
+## Baselines updated
+
+Shown with the texts on 2026-12-04, then `--update-snapshots=all` after the owner's pick for the
+gut cards:
+
+- **Pixel views, 9:** the Grips page (desktop and phone), the grip filters with Dry active, the
+  Yonex Dry Grap row (desktop and phone), Natural gut on the Regna 100 and the Pro Tour 630's gut
+  table (each desktop and phone). Eight images differed only below the per-pixel threshold and
+  were restored.
+- **DOM scenarios, 14:** 90 lines, each an old text replaced by its new one: the ten Natural gut
+  scenarios (the intro and the two cards) and four grip scenarios (Tourna sorted by tackiness,
+  the Dry chip, grip search, search jumping to a grip). No scenario gains or loses a line.
+
+---
+
+## Data corrections
+
+- **Forte:** its notes called it the most durable overgrip in the Kimony lineup and more durable
+  than the Hi-Soft EX, and its feel line gave it "the longest lifespan of any Kimony overgrip";
+  the durability bars put Hi-Soft EX at 93, Forte at 92. Now "about as durable as the Hi-Soft
+  EX", closing with "(Earlier notes called it the most durable Kimony overgrip - the durability
+  data puts Hi-Soft EX a point higher.)".
+- **Super Grap Pure:** its notes gave it "enhanced absorbency"; the bars put it at 80, the Wet
+  Super Grap at 82. Closing line: "(Earlier notes gave it more absorbency than the standard
+  Super Grap - the absorption data puts it 2 points lower.)".
+- **Mega Tac's summary,** "Maximum stickiness", becomes "Tourna's stickiest". Its note has
+  carried the correction since v0.990 (Hi-Soft EX and Wet Super Grap (JP) rate tackier); the
+  summary had been missed.
+
+## Flags left open
+
+Unchanged from v1.19.
+
+## Verification
+
+`npm run check` passes: 388 Vitest tests (the round trip extended; none added), and the browser
+suite, 93 passed and 41 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  revised notes and texts, and the seven added rackets set aside. The About boxes and the gut
+  intro, undone, still match v0.990's page.
+- **iOS:** not rebuilt; nothing native changed. The app takes the new texts at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.19 | v1.20 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 712,635 | 710,906 | −1,729 |
+| gzip | 105,715 | 105,026 | −689 bytes |
+
+Shorter texts: the changed grip fields from 1,286 words to 1,164, the About boxes from 230 to
+195, the gut intro from 51 to 43.
+
+## Still open
+
+Unchanged from v1.19, except:
+
+- **Grip texts with verdict-like phrasing** (listed since v0.991) **and the gut intro's player
+  names:** done.
+- **New: the string feel texts.** The summary and feel line under each string were part of
+  neither v1.19's notes nor this release, and at least 8 carry the same kind of wording: ALU
+  Power "the ATP standard for two decades", 4G "For pros who want…", Big Hitter Black 7 "A
+  favorite among…", Poly Tour Strike "the best tension hold in the Yonex range". A sweep like
+  this one, a sample first.
+
+---
+
 # v1.19 — The three rackets' notes revised
 
 **Date:** 2026-12-04

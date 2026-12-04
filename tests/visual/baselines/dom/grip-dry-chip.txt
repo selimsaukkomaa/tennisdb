@@ -235,7 +235,7 @@
               <td>
                 "1 / 3"
               <td class="notes">
-                "Kimony's proprietary dry-type overgrip. Used by world-class touring professionals. Gets grippier when wet (opposite of tacky grips). Slightly shorter tape (98cm vs 105cm) – overlap less when wrapping. Designed for heavy sweat without a sticky surface."
+                "Kimony's proprietary dry-type overgrip. Gets grippier when wet (opposite of tacky grips). Slightly shorter tape (98cm vs 105cm), so it wraps with less overlap. Designed for heavy sweat without a sticky surface."
             <tr data-grip-feel="dry,durable" data-grip-type="dry" data-id="kimony-last-dry">
               <td class="string-name">
                 "Last Dry"
@@ -279,7 +279,7 @@
               <td>
                 "1 / 3 / 12"
               <td class="notes">
-                "Outstanding durability for a dry grip – surface resists peeling and feel doesn't change after absorbing sweat. Has a subtle tackiness within its dry feel that fits the hand well. At 0.68mm, softer and more comfortable than typical papery dry grips. The name plays on \"lasting\" and on being the last dry grip a player needs. Improved materials for superior abrasion resistance."
+                "Long-lived for a dry grip: the surface resists peeling and its feel doesn't change after absorbing sweat. A subtle tackiness sits within the dry feel. At 0.68mm, softer and more cushioned than typical papery dry grips. The name plays on \"lasting\". Its materials are made to resist abrasion."
             <tr data-grip-feel="dry,cushioned" data-grip-type="dry" data-id="kimony-dry-spiral">
               <td class="string-name">
                 "Dry Spiral"
@@ -316,7 +316,7 @@
               <td>
                 "1"
               <td class="notes">
-                "Dry-type overgrip with spiral foam ridge design (similar to Ana Spiral) for added cushioning and grip stability, combined with a dry surface feel. Brings the spiral sponge ridge to a dry-type surface. One of Kimony's newer additions."
+                "Dry-type overgrip with spiral foam ridge design (similar to Ana Spiral) for added cushioning and grip stability, combined with a dry surface feel. Brings the spiral sponge ridge to a dry-type surface."
             <tr data-grip-feel="dry,absorbent" data-grip-type="dry" data-id="kimony-tourna">
               <td class="string-name">
                 "Tourna"
@@ -352,14 +352,14 @@
                 <span class="tag tag-firm">
                   "Classic"
                 <br>
-                "World-famous Tourna feel"
+                "The Tourna dry feel"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Blue"
               <td>
                 "1 / 30"
               <td class="notes">
-                "The classic US-made Tourna Grip, distributed by Kimony in Japan. World-famous dry-feel overgrip renowned for exceptional sweat absorption. Used by many touring pros. The only non-Japan-made grip in the Kimony catalog. Maximum absorption but lowest durability – designed to be replaced frequently."
+                "The classic US-made Tourna Grip, distributed by Kimony in Japan. A dry-feel overgrip built around sweat absorption. The only non-Japan-made grip in the Kimony catalog. Maximum absorption but lowest durability – designed to be replaced frequently."
           " "
     <div class="gfilter-brand-header gfilter-header-yonex gfilter-show" id="gfh-yonex">
       "Yonex"
@@ -446,7 +446,7 @@
               <td>
                 "3"
               <td class="notes">
-                "Yonex's original dry-type overgrip. PU construction provides a smooth, dry surface with excellent sweat absorption. At 0.65mm, slightly thicker than the standard Super Grap. Gets grippier as it absorbs moisture. Designed for heavy sweat without a tacky surface. Comparable to Tourna Grip's concept but with a smoother, softer surface feel."
+                "Yonex's original dry-type overgrip. PU construction provides a smooth, dry surface with very high sweat absorption. At 0.65mm, slightly thicker than the standard Super Grap. Gets grippier as it absorbs moisture. Designed for heavy sweat without a tacky surface. Comparable to Tourna Grip's concept but with a smoother, softer surface feel."
             <tr data-grip-feel="dry,thin" data-grip-type="dry" data-id="yonex-dry-super-grap">
               <td class="string-name">
                 "Dry Super Grap"
@@ -490,7 +490,7 @@
               <td>
                 "3 / 30 / 60"
               <td class="notes">
-                "The premium dry overgrip in the Yonex lineup. At just 0.45mm, it's one of the thinnest overgrips available – minimal grip size increase with excellent bevel feel. Wider at 27mm but shorter at 1100mm than the standard grips. Maintains impressive tack even during extreme perspiration. The Yonex dry grip that keeps the most tack under heavy sweat."
+                "A thin dry overgrip: at just 0.45mm, it adds little to the grip size and lets the bevel shape through. Wider at 27mm but shorter at 1100mm than the standard grips. Of the Yonex dry grips, it keeps the most tack under heavy sweat."
           " "
     <div class="gfilter-brand-header gfilter-header-tourna gfilter-show" id="gfh-tourna">
       "Tourna"
@@ -579,14 +579,14 @@
                 <span class="tag tag-firm">
                   "Classic"
                 <br>
-                "Reference dry grip"
+                "The original blue dry grip"
               <td>
                 <span style="font-size: 0.72rem; color: rgb(136, 136, 136);">
                   "Blue"
               <td>
                 "1 / 3 / 10 / 30"
               <td class="notes">
-                "The reference dry overgrip, with the highest absorption rating in the database. Trade-off: durability is intentionally low (the absorption mechanism wears the surface). For comparison: Kimony Last Dry has subtle tackiness and ~3x the durability; Yonex Dry Grap is similar to Tourna but slightly less absorbent."
+                "The original dry overgrip, with the highest absorption rating in the database. Trade-off: durability is intentionally low (the absorption mechanism wears the surface). For comparison: Kimony Last Dry has subtle tackiness and ~3x the durability; Yonex Dry Grap is similar to Tourna but slightly less absorbent."
             <tr data-grip-feel="dry,absorbent" data-grip-type="dry" data-id="tourna-tourna-grip-xl">
               <td class="string-name">
                 "Tourna Grip XL"

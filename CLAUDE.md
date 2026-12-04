@@ -33,6 +33,13 @@ These are the owner's rules. Follow them exactly.
   (`racquets.json`, `racquetId`, `data-racquet`): nobody reads them. So do the frame sources'
   web addresses, which are never shown (the rule skips `url` fields, the owner's call, v1.12).
 
+### Content (grip texts and copy)
+
+The grip texts (summary, feel line, notes), the grip About boxes, the Natural gut intro and the
+gut string cards follow the same rules (the owner's call, v1.20): no praise, popularity or
+reputation, no players or pros, no rankings the app can't back, no dated words or prices; the
+gut cards' price field stays. Comparisons within the app stay where the rating bars back them.
+
 ### Content (frame profiles)
 
 Each racket has a `profile` in `racquets.json` (since v1.12; `src/core/frame.ts`): edition,
@@ -136,8 +143,8 @@ scripts/           validate-data, export-schemas, make-icons, vendor-fonts; one-
                    migrate-racquets, migrate-stiffness, migrate-ratings, migrate-specs,
                    derive-stiffness-bands, stiffness-words, derive-stiffness-widths,
                    derive-tag-colours, recheck-stiffness, derive-rating-words,
-                   racket-spelling, regna-ra, revise-notes with its revise-notes.json) are
-                   not meant to run again
+                   racket-spelling, regna-ra, revise-notes and revise-grips with their
+                   JSON files) are not meant to run again
 tests/             data/, unit/, smoke/ (Vitest); visual/ (Playwright, with baselines/)
 ios/               Capacitor project (SPM)
 legacy/            v0.990 HTML, build_990.py, smoke_v990.js, v0.989/v0.990 changelogs (reference)
@@ -219,7 +226,10 @@ to the v0.990 shape, with every declared data change applied to the v0.990 blob
 Pro Staff 97 Classic, the Blade 98 v10, the Speed MP 2026 and the Clash 100 v3) are set aside
 first, their pairing and gut counts asserted, since v0.990 had none of them. The three original
 rackets' 267 notes, revised in v1.19, are applied last, each replaced whole by its text in
-`scripts/revise-notes.json`, so a later edit to one of them still fails the test.
+`scripts/revise-notes.json`, so a later edit to one of them still fails the test. v1.20's grip
+and gut string texts are applied the same way from `scripts/revise-grips.json`, which also
+holds the About boxes and the gut intro it revised; those are undone on the copy before it is
+compared with v0.990's page.
 
 ## Data validation
 
