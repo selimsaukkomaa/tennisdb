@@ -285,7 +285,7 @@
                     <span class="tension-side">
                       "Crosses 19"
                   <td class="gut-notes-cell">
-                    "Gut mains over Caviar hex crosses: the hex crosses supply the edge bite the 18×20 can't get elsewhere, and the 58 RA frame absorbs enough of the edges' aggression that gut life runs longer than the Regna equivalent (~9–11 hours). Twaron damping plus gut makes a very quiet, high-dwell bed."
+                    "Gut mains over Caviar hex crosses. In the very flexible, damped 58 RA frame the Twaron damping and the gut make a very quiet, plush, high-dwell bed, and the flex absorbs enough of the edges' aggression to spare the gut somewhat. The hex crosses supply the edge bite the dense 18×20 can't get from snapback. 22/19 kg."
                 <tr data-config="gut-mains" data-id="gh-pt630-2">
                   <td class="gut-config-cell gut-config-mains">
                     <span class="gut-config-icon">
@@ -337,7 +337,7 @@
                     <span class="tension-side">
                       "Crosses 19"
                   <td class="gut-notes-cell">
-                    "Gut mains over ALU Power Spin pentagonal crosses: slightly gentler on the gut than Caviar's hex edges while still giving the 18×20 a shaped cross. A touch more power and forgiveness than the Caviar version, with the same plush gut contact."
+                    "Gut mains over ALU Power Spin pentagonal crosses: a shaped cross, slightly gentler on the gut than Caviar's hex edges. In the very flexible, damped 58 RA frame the gut and the flex make a plush bed, with a touch more power and forgiveness than the Caviar version. The pentagonal crosses give the dense 18×20 the bite snapback can't. 22/19 kg."
                 <tr data-config="gut-mains" data-id="gh-pt630-3">
                   <td class="gut-config-cell gut-config-mains">
                     <span class="gut-config-icon">
@@ -389,7 +389,7 @@
                     <span class="tension-side">
                       "Crosses 19"
                   <td class="gut-notes-cell">
-                    "Thicker 15L gut mains over ALU Power Rough crosses: the 1.35 gauge maximises gut durability, the main concern in a dense pattern, and the textured round cross adds friction where a smooth cross would leave the 18×20 spin-poor. More power, a little less spin than the shaped-cross versions."
+                    "Thick 1.35 gut mains over ALU Power Rough crosses: the heavier gauge for gut durability in a dense pattern, the textured round cross for friction. In the very flexible, damped 58 RA frame the bed is plush and powerful, with a little less spin than the shaped-cross setups. Texture adds friction where the dense 18×20 pins snapback. 22/19 kg."
                 <tr data-config="gut-crosses" data-id="gh-pt630-4">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -438,7 +438,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="gut-notes-cell">
-                    "The Murray PT57A configuration: Caviar mains over gut crosses. Hex mains handle the dense pattern's spin demand and hold launch low; gut crosses add the power a low-RA frame lacks. Crosses move less, so gut life is long — the economical gut option on this frame."
+                    "Caviar hex mains over gut crosses. In the very flexible, damped 58 RA frame the gut crosses add the power the frame lacks, and the hex mains keep a low launch: a controlled, med-firm bed. Hex bite carries the spin in the dense 18×20; crosses move less than mains, so the gut lasts: an economical gut setup. 21/23 kg."
                 <tr data-config="gut-crosses" data-id="gh-pt630-5">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -487,7 +487,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="gut-notes-cell">
-                    "4G mains over gut crosses in the 58 RA frame: the flex softens 4G's very firm response, and the gut crosses add the dwell a dense pattern otherwise lacks. Exceptional tension stability from both materials. Round mains leave the 18×20 with limited spin access."
+                    "4G mains over gut crosses: very firm, round mains with exceptional tension hold, plus the gut's elastic recovery. In the very flexible, damped 58 RA frame the flex softens the very firm mains, and the gut crosses add the dwell a dense bed otherwise lacks: a stable, low-powered setup. With round mains, spin in the dense 18×20 is limited. 20/22 kg."
                 <tr data-config="gut-crosses" data-id="gh-pt630-6">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -536,7 +536,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="gut-notes-cell">
-                    "Adrenaline pentagonal mains over gut crosses: sharper edges than the Caviar version for more aggressive bite in the 18×20. Gut crosses bring power and dwell against the firm mains. Firm-launching, medium contact after the 58 RA flex does its work."
+                    "Adrenaline pentagonal mains over gut crosses: sharper edges than the Caviar version, for more aggressive bite. In the very flexible, damped 58 RA frame the flex softens the firm mains, and the gut crosses bring power and dwell: a low-launching bed with medium contact. Sharp edge bite carries the spin in the dense 18×20, where snapback is pinned. 20/22 kg."
                 <tr data-config="gut-crosses" data-id="gh-pt630-7">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -585,7 +585,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="gut-notes-cell">
-                    "O-Toro Tour hex mains over Wilson 17 gut crosses: the thinner gut adds slightly more elasticity than VS Touch 16 in the dense pattern; the mains' tension stability pairs with gut's slow decline. A lower-cost gut option — Wilson runs cheaper than VS Touch."
+                    "O-Toro Tour hex mains over thin Wilson 17 gut crosses, a lower-cost gut than VS Touch. In the very flexible, damped 58 RA frame the firm mains keep the launch low, and the thin gut adds elasticity. Hex bite carries the spin in the dense 18×20; both strings age slowly. 20/22 kg."
         " "
     <div class="legend">
       " "

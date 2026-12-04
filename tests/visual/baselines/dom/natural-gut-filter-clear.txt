@@ -342,7 +342,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="gut-notes-cell">
-                    "The Federer configuration: gut mains over ALU Power crosses. ALU's smooth surface is gentle on the gut and gives the bed a firm, controlled floor under the gut's power and dwell. The open 16×19 already spins well, so a round cross costs little here and extends gut life (15+ hours typical). Plush, powerful, all-court."
+                    "Gut mains over ALU Power crosses. In the medium-flex 65 RA frame the gut's elasticity and dwell make a plush, powerful bed on top of the frame's pop; the firm, smooth cross gives a controlled floor and keeps the ball carrying on the medium launch. A round cross costs little spin in the open 16×19 and is gentle on the gut. 26/24 kg."
                 <tr data-config="gut-mains" data-id="gh-regna-2">
                   <td class="gut-config-cell gut-config-mains">
                     <span class="gut-config-icon">
@@ -394,7 +394,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="gut-notes-cell">
-                    "Gut mains over Caviar hex crosses: more bite than the ALU version, at the cost of gut life — hex edges saw at the mains, so expect 6–8 hours rather than 15+. Livelier, firmer contact than ALU Power crosses. A frequent-restring setup."
+                    "Gut mains over Caviar hex crosses: more bite than with ALU Power, at the cost of gut life, as the hex edges saw at the mains. In the medium-flex 65 RA frame the gut adds power and dwell; the firm cross keeps the response lively and firmer than with ALU. Bite plus snapback in the open 16×19. A frequent-restring setup. 26/23 kg."
                 <tr data-config="gut-mains" data-id="gh-regna-3">
                   <td class="gut-config-cell gut-config-mains">
                     <span class="gut-config-icon">
@@ -446,7 +446,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="gut-notes-cell">
-                    "The softest gut hybrid here: thinner Wilson 17 mains add elasticity, ALU Power Soft's 0.85 kg/mm keeps the crosses from firming the bed up. Very high power and dwell, plush contact, spin modest from two round strings in the open pattern. Gut life is long with a smooth, soft cross."
+                    "Thin Wilson 17 gut mains over ALU Power Soft crosses, the softest of these gut setups. In the medium-flex 65 RA frame the softnesses stack: very high power and dwell, plush contact, a launch above the medium arc. Spin is modest from two round strings in the open 16×19; gut life is long with a smooth, soft cross. 25/23 kg."
                 <tr data-config="gut-crosses" data-id="gh-regna-4">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -495,7 +495,7 @@
                     <span class="tension-side">
                       "Crosses 26"
                   <td class="gut-notes-cell">
-                    "Djokovic-style poly-mains configuration: Caviar mains set spin and low launch; gut crosses add power, feel and comfort. Crosses move less than mains, so the gut lasts noticeably longer (~12–15 hours) — the economical way to run gut. Firmer, more controlled bed than the gut-mains versions."
+                    "Caviar hex mains over gut crosses: the mains set spin and a low launch, the gut adds power, feel and comfort. In the medium-flex 65 RA frame the bed is firmer and more controlled than with gut mains, the gut softening the direct contact. Crosses move less than mains, so the gut lasts longer. Bite plus snapback in the open 16×19. 24/26 kg."
                 <tr data-config="gut-crosses" data-id="gh-regna-5">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -544,7 +544,7 @@
                     <span class="tension-side">
                       "Crosses 25"
                   <td class="gut-notes-cell">
-                    "O-Toro Tour hex mains over gut crosses: the mains' 1.10 stiffness and tension stability define a firm, low-launch bed; gut crosses add dwell and feel. Hex edges wear the gut less as crosses than they would as mains. Higher power than the Caviar version, same firm launch."
+                    "O-Toro Tour hex mains at 1.10 kg/mm over gut crosses. The firm, tension-stable mains keep the ball low under the medium-flex 65 RA frame's medium launch; the gut adds dwell, feel and more power than with Caviar mains. Hex bite plus snapback in the open 16×19, and the hex edges wear the gut less as crosses than they would as mains. 23/25 kg."
                 <tr data-config="gut-crosses" data-id="gh-regna-6">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -593,7 +593,7 @@
                     <span class="tension-side">
                       "Crosses 25"
                   <td class="gut-notes-cell">
-                    "Djokovic's actual pairing: 4G mains over gut crosses. 4G's lockdown control and exceptional tension hold, gut's feel and comfort in the crosses. The lowest-powered gut hybrid here — round, very firm mains — with the best tension stability of any pairing in this section."
+                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and exceptional tension hold, the gut feel and comfort. In the medium-flex 65 RA frame this is a low-powered gut setup: the frame's pop is tempered, the pace comes from the swing and the ball stays low. Spin comes from snapback in the open 16×19. 23/25 kg."
                 <tr data-config="gut-crosses" data-id="gh-regna-7">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -642,7 +642,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="gut-notes-cell">
-                    "Spin-oriented: Tour Bite 1.20 square mains over Wilson 17 gut crosses. Square edges supply bite, the thin gut crosses add elasticity and power. Firm mains make this the least plush gut configuration here; the gut in the crosses sees less wear than it would under square mains."
+                    "Tour Bite 1.20 square mains over thin Wilson 17 gut crosses. The edges bite, the gut adds elasticity and power, and the firm mains keep the medium-flex 65 RA frame's ball low: the least plush of these gut setups. Bite plus snapback in the open 16×19; as crosses the gut sees less wear than it would under square mains. 22/24 kg."
         " "
     <div class="legend">
       " "

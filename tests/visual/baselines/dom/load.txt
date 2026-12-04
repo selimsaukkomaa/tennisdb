@@ -277,7 +277,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Firmest in the O-Toro family — Racketpedia 1.10 kg/mm, roughly 15% above standard O-Toro. In the 65 RA frame the bed stays firm at 23 kg: low launch, short dwell, high-frequency feedback passing through the handle largely unfiltered. Hex edges give bite-driven spin that fades as the edges wear rather than as tension drops. 1.20 adds liveliness, 1.23 control. Arm load at 23 kg here is at the higher end of this database."
+                    "Firm hexagonal co-poly, 1.10 kg/mm. In the medium-flex 65 RA frame the bed stays firm and direct: short dwell, clear feedback, shock taken up without muting. A low, penetrating ball under the frame's medium launch; hex bite plus snapback in the open 16×19, the bite fading as the edges wear. 22–24 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="toroline-caviar" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-caviar" type="checkbox">
@@ -328,7 +328,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Racketpedia 1.00 kg/mm — firm, a step below O-Toro Tour. In the 65 RA frame: low launch, short dwell, clear feedback, low power. Hex edges supply bite-driven spin that the open 16×19 lets breathe. Tension maintenance is the standout — stays playable 10+ hours. Three gauges give a fine control/liveliness lever."
+                    "Firm hex co-poly, 1.00 kg/mm, with low power and a narrow launch window. In the medium-flex 65 RA frame it tempers the frame's pop and lowers its medium launch: a controlled, carrying ball and precise placement. Short dwell, clear feedback, hex bite plus snapback in the open 16×19, long tension hold. 22–24 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
                 <tr data-feel="crisp,soft" data-id="toroline-vamos" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-vamos" type="checkbox">
@@ -375,7 +375,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "NEW (Jun 2026) — Toroline × Tennisnerd collaboration; Jonas Eriksson's stated brief was a firmer, shaped option in Toroline's range. No Racketpedia data yet: the A5 base measures 0.90 kg/mm, but Toroline's own ranking puts A5 near the stiff end, so the sources conflict. Higher launch is a design goal, which the Regna's flat trajectory will show. Hex bite in the open 16×19. Single gauge (1.23), single colour — no gauge lever."
+                    "Hexagonal co-poly on the A5 polymer, medium in stiffness, built for a higher launch than its round base. In the medium-flex 65 RA frame that lift turns the frame's flat, carrying ball into a higher, deeper one; contact stays solid and direct, with clear feedback. Hex bite plus snapback in the open 16×19. 22–24 kg; single gauge 1.23. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="toroline-cash" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-cash" type="checkbox">
@@ -424,7 +424,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Developed with ATP doubles specialist Julien Cash. The July 2026 Tennisnerd review describes a firm, control-oriented response with strong tension maintenance, firmer than both A5 and O-Toro. Round profile: spin is snapback-driven — decent for a round poly, well short of O-Toro Tour or Caviar; the open 16×19 helps. No lab stiffness — the Med-Firm placement is inferred from review comparisons."
+                    "Firm round co-poly with a control-oriented response and strong tension hold. In the medium-flex 65 RA frame it tempers the frame's pop and keeps the ball low and penetrating; contact is solid, with clear feedback. Spin comes from snapback in the open 16×19, with no edges to bite. 22–24 kg; single gauge 1.25. Full bed or crosses."
                 <tr data-feel="crisp,soft" data-id="toroline-a5" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-a5" type="checkbox">
@@ -471,7 +471,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–24"
                   <td class="notes">
-                    "The base polymer Vamos was built on. Racketpedia has the 1.25 Carbon Gray at 0.90 kg/mm — below Caviar and O-Toro Tour — but Toroline's own ranking places A5 near the stiff end of its line; treat the number as provisional. Round, so spin is entirely snapback-driven (Toroline cites a 100/100 Racketpedia spin score), which the open 16×19 supports, and it persists as the string ages."
+                    "Round co-poly whose spin comes from snapback alone and holds up as the string ages. In the medium-flex 65 RA frame it gives a predictable, flat, carrying ball on the frame's medium launch, with solid contact and clear feedback; the open 16×19 gives the snapback room. Medium dwell, stable through contact. 23–24 kg; single gauge 1.25. Full bed or crosses."
                 <tr data-feel="soft,plush" data-id="toroline-a5-infrared" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-a5-infrared" type="checkbox">
@@ -518,7 +518,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–24"
                   <td class="notes">
-                    "The soft 1.20 variant of A5. Toroline's own stiffness ranking places it well below Caviar and O-Toro Tour — one of the softer strings they make. Full bed in the 65 RA frame: deep pocketing, higher launch, more power, softened feedback. Player reports pair it as crosses under O-Toro Tour mains for added pocketing without killing the mains' snapback."
+                    "The softened 1.20 version of A5: deeper pocketing, more launch, less firmness. In the medium-flex 65 RA frame the extra give adds dwell and some pace to the frame's pop and lifts the ball above its medium launch. Feedback is soft; spin is snapback in the open 16×19. 23–24 kg; single gauge 1.20. Full bed, or crosses under a firm hex main."
                 <tr data-feel="soft,lively" data-id="toroline-o-toro" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro" type="checkbox">
@@ -569,7 +569,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "The flagship. Top spin numbers in lab tests; softer and more elastic than Tour (0.95 vs 1.10 kg/mm). Full bed in the 65 RA frame: more pocketing and launch than Tour, more damped feedback, spin from both hex bite and snapback in the open 16×19. Common hybrid role is mains over a slick round cross (the 101 and O-Snap recipes)."
+                    "Hexagonal co-poly at 0.95 kg/mm, more elastic and damped than the Tour version. In the medium-flex 65 RA frame it softens the direct contact: more pocketing, longer dwell, quieter feedback and a launch a little above the frame's medium arc. Hex bite plus snapback in the open 16×19. 23–25 kg; single gauge 1.23. Full bed, or mains over a slick round cross."
                 <tr data-feel="crisp,firm" data-id="toroline-o-toro-octa" data-shape="octagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-octa" type="checkbox">
@@ -616,7 +616,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Tour formula in an octagonal profile. Lower launch and a more penetrating flight than the hex Tour; eight shallower edges bite a little less per edge but hold up longer. Firm (~1.10) in the 65 RA frame: short dwell, clear feedback, low launch. Single gauge 1.25. The flattest-trajectory shaped Toroline in the open 16×19."
+                    "Octagonal take on the Tour formula, about 1.10 kg/mm; eight shallower edges bite less but last longer. In the medium-flex 65 RA frame the bed plays firm and direct: short dwell, clear feedback and a low, penetrating ball under the medium launch. Bite plus snapback in the open 16×19. 22–24 kg; single gauge 1.25. Full bed or mains."
                 <tr data-feel="soft" data-id="toroline-o-toro-spin" data-shape="pentagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-spin" type="checkbox">
@@ -665,7 +665,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Pentagonal profile with the highest string-to-ball friction in the Toroline lineup. Higher launch than Tour or Caviar, and a more elastic, damped feel at ~0.95 kg/mm. In the open 16×19, spin comes from both bite and snapback — the heavy-topspin configuration in this brand. Directional precision is lower than the firm hex options."
+                    "Pentagonal co-poly, about 0.95 kg/mm, with a grippy surface and an elastic, damped feel. In the medium-flex 65 RA frame its higher launch lifts the frame's flat, carrying ball into a heavier topspin arc; feedback is quieter, and direction less precise than with firm hex strings. Bite plus snapback in the open 16×19. 23–25 kg; single gauge 1.23. Full bed or mains."
                 <tr data-feel="soft" data-id="toroline-o-toro-snap" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-snap" type="checkbox">
@@ -713,7 +713,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Round, ultra-slick surface — the lowest string-to-string friction in the Toroline lineup. Lower launch and less bite than the shaped O-Toros; spin is snapback-driven, which the open 16×19 supports. Medium stiffness (~0.95) gives a smooth, moderately damped bed. Its main role is hybrid crosses under a shaped main (Dreddy, 101)."
+                    "Round co-poly with an ultra-slick surface, about 0.95 kg/mm. In the medium-flex 65 RA frame it gives a smooth, moderately damped bed and a flat, carrying ball on the frame's medium launch. Spin is snapback with little bite, the slick surface sliding freely in the open 16×19. 23–25 kg; single gauge 1.25. Mostly crosses under a shaped main."
                 <tr data-feel="soft" data-id="toroline-wasabi" data-shape="square" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-wasabi" type="checkbox">
@@ -762,7 +762,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Square profile — the sharpest edges in the Toroline lineup — at medium stiffness (0.95–1.00). Strong bite-driven spin in the open 16×19 with a moderately damped feel. Reviewers describe a \"plasticky\" contact in stiffer frames, and the 65 RA Regna is firm enough to show it. Mains in K-Pop, Wasabi Pro and What The Hybrid."
+                    "Square co-poly at 0.95–1.00 kg/mm, sharp-edged and moderately damped. Its contact turns plasticky in stiff frames, and the medium-flex 65 RA frame is firm enough to show some of it: direct contact, clear feedback. Strong bite plus snapback in the open 16×19 for high spin, on the frame's medium launch. 22–24 kg; single gauge 1.23. Full bed, or mains over a slick cross."
                 <tr data-feel="soft" data-id="toroline-toro-toro" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-toro-toro" type="checkbox">
@@ -813,7 +813,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Hex profile at 0.95 kg/mm with more pocketing and a more damped feel than the O-Toro family. In the 65 RA frame it produces a medium-dwell, moderately muted bed with hex-driven spin the open pattern supports. Two gauges (1.23, 1.27). Used as mains in the Toro Pro hybrid and as crosses in What The Hybrid."
+                    "Hexagonal co-poly at 0.95 kg/mm, more pocketing and damping than the O-Toros. In the medium-flex 65 RA frame it softens the direct contact: medium dwell, moderately muted feedback, a little more pace and a launch slightly above the frame's medium arc. Hex bite plus snapback in the open 16×19. 23–25 kg; 1.27 firms and steadies the bed. Full bed, mains or crosses."
                 <tr data-feel="soft" data-id="toroline-enso-pro-carbon" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-enso-pro-carbon" type="checkbox">
@@ -866,7 +866,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Non-polyester PEEK polymer; the carbon-grey version plays firmer than pink. Low-friction surface built for snapback under a shaped main — its designed role is crosses. Full bed in the Regna: soft, high-dwell, lively, low feedback. Racketpedia 0.90 kg/mm; Toroline's knot-tension ceiling for its PEEK strings is 16 kg. Pairs with O-Toro Tour or Caviar mains."
+                    "Low-friction PEEK polymer at 0.90 kg/mm; carbon plays firmer than pink. As a full bed in the medium-flex 65 RA frame it plays soft and lively, with long dwell, extra pace and lift, and little feedback. 23–25 kg, knots at 16 kg or below; gauges 1.24–1.27. Built as crosses under a firm hex main, freeing snapback in the open 16×19."
                 <tr data-feel="soft" data-id="toroline-snapper" data-shape="octagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-snapper" type="checkbox">
@@ -913,7 +913,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "24–26"
                   <td class="notes">
-                    "Softest co-poly in the Toroline lineup (0.85 kg/mm) with an octagonal profile. Full bed in the 65 RA frame: soft, high-dwell, damped, launch on the high side; spin from the edges plus generous snapback in the open pattern. Mains in the Snapaholic hybrid, where a firm slick cross tightens the launch. Part of the Chef's Choice series."
+                    "Octagonal co-poly at 0.85 kg/mm, soft and damped. In the medium-flex 65 RA frame it turns the direct contact plush: long dwell, quiet feedback, some free pace and a launch above the frame's medium arc. Edge bite plus generous snapback in the open 16×19. 24–26 kg; single gauge 1.23. Full bed, or mains over a firm slick cross."
                 <tr data-feel="soft" data-id="toroline-super-toro" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-super-toro" type="checkbox">
@@ -961,7 +961,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "24–26"
                   <td class="notes">
-                    "Budget-tier hex at 0.90 kg/mm with a simpler construction than the O-Toro family. Full bed in the 65 RA frame: softer, more damped, moderate dwell, hex-driven spin in the open pattern. Tension maintenance sits below the premium Toroline strings, so the playable window is shorter. Toroline's tagline is \"comfortably crisp\"; the stiffness number says medium-soft."
+                    "Budget hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the medium-flex 65 RA frame it gives a soft, muted bed with moderate dwell and a launch a little above the frame's medium arc. Hex bite plus snapback in the open 16×19; tension drops sooner. 24–26 kg; single gauge 1.23. Full bed."
                 <tr data-feel="soft,plush" data-id="toroline-truffle-x" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-truffle-x" type="checkbox">
@@ -1008,7 +1008,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "25 (5% PS)"
                   <td class="notes">
-                    "Not polyester — a PEEK polymer. Lowest static stiffness in the Toroline range; Toroline recommends 5% pre-stretch and a 16 kg knot ceiling, which caps how firm a full bed can be made. Full bed in the Regna: very high dwell and launch, high power, low feedback — the string, not the 65 RA frame, sets the character. Designed role is crosses (the Stevie recipe under O-Toro Tour mains)."
+                    "Very soft PEEK polymer. As a full bed in the medium-flex 65 RA frame the string sets the character: very high dwell and power, a launch well above the frame's medium arc, and little feedback. 25 kg with 5% prestretch, knots at 16 kg or below; single gauge 1.30. Built as crosses under a firm hex main, freeing snapback in the open 16×19."
                 <tr data-feel="firm" data-id="toroline-o-toro-snap-tour-flex" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-snap-tour-flex" type="checkbox">
@@ -1056,7 +1056,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Stiffer version of O-Toro Snap — more control, stability and tension hold, same ultra-slick round surface. Full bed in the 65 RA frame: firm, low-launch, smooth contact, spin entirely from snapback in the open 16×19. Crosses in the Snapaholic and O-Snap recipes, where the firmness gives a soft shaped main definition."
+                    "The stiffer version of O-Toro Snap: the same ultra-slick round surface with more control and tension hold. In the medium-flex 65 RA frame it plays firm and direct, with a low ball, smooth contact and little free pace. Spin is snapback in the open 16×19. 22–24 kg; single gauge 1.25. Mostly crosses, giving a softer shaped main definition."
               " "
           <div class="card" style="margin-top: 1rem;">
             " "
@@ -1143,7 +1143,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="notes">
-                    "The flagship Toroline hybrid — Karue Sell's setup. Wasabi square mains bite the ball; Caviar hex crosses hold tension and keep launch low. In the open 16×19: high spin from edge bite plus snapback, low power, tight directional response. Med-firm bed in the 65 RA frame, feedback clear."
+                    "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the medium-flex 65 RA frame it tempers the frame's pop and holds the ball low: a tight, controlled line with clear feedback. Edge bite plus snapback in the open 16×19 for high spin; Caviar holds tension. 23/24 kg, gauges set by the pack."
                 <tr data-feel="soft,plush,lively" data-id="toroline-k-pop-spin" data-shape="hexagonal,pentagonal" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-k-pop-spin" type="checkbox">
@@ -1187,7 +1187,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Maximum-spin recipe: O-Toro Spin mains carry the highest string-to-ball friction in the lineup; O-Toro crosses the lowest string-to-string friction, for snapback. Both strings sit around 0.95 kg/mm, so the bed is medium, pocketing and high-launch in the open 16×19. Heavy topspin arc with a steep drop."
+                    "O-Toro Spin pentagonal mains, with high string-to-ball friction, over slick O-Toro hex crosses for snapback; both about 0.95 kg/mm. In the medium-flex 65 RA frame the bed turns medium and pocketing, lifting the flat, carrying ball into a heavy topspin arc with a steep drop; feedback is quieter. High spin in the open 16×19. 22/23 kg."
                 <tr data-feel="crisp,firm,lively" data-id="toroline-dreddy" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-dreddy" type="checkbox">
@@ -1231,7 +1231,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="notes">
-                    "Dustin Brown's setup. Firm O-Toro Tour hex mains (1.10) bite the ball; slick, medium-stiffness O-Toro Snap crosses (~0.95) give snapback and add feel. In the 65 RA frame: firm-launching mains, softer contact than a full Tour bed, high spin from edge bite plus snapback in the open 16×19. 23/24 kg."
+                    "Firm O-Toro Tour hex mains at 1.10 kg/mm over slick, medium O-Toro Snap round crosses. The mains bite and keep the ball low under the medium-flex 65 RA frame's medium launch; the crosses add snapback and feel, for softer contact than a full Tour bed. Clear feedback, little free pace, high spin from edge bite plus snapback in the open 16×19. 23/24 kg."
                 <tr data-feel="firm,plush" data-id="toroline-stevie" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-stevie" type="checkbox">
@@ -1275,7 +1275,7 @@
                     <span class="tension-side">
                       "Crosses 25"
                   <td class="notes">
-                    "Steve Johnson's blend: O-Toro Tour control mains over Truffle X (PEEK, non-polyester) crosses. The mains set launch and spin; the very soft crosses add power and pocketing the Regna doesn't supply on its own. The softest-contact Toroline hybrid with a firm-launching main. Truffle X crosses at 16 kg or below. 23/25 kg listed — cross tension is capped at the knot ceiling."
+                    "Firm O-Toro Tour hex mains over very soft Truffle X PEEK crosses. The mains set launch and spin; the crosses add pocketing and pace to the medium-flex 65 RA frame's direct contact, for a soft-feeling bed with a firm-launching main. In the open 16×19 the hex mains bite and snap back freely. 23/25 kg; Truffle X knots at 16 kg or below."
                 <tr data-feel="soft,plush,lively" data-id="toroline-101" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-101" type="checkbox">
@@ -1319,7 +1319,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Ben Johnson (TheTennis101) blend: medium-soft O-Toro hex mains for bite-plus-snapback spin, slick Snap round crosses for cross movement. Two ~0.95 strings — a medium-soft, pocketing bed in the 65 RA frame, higher launch and softer contact than K-Pop or Dreddy. 22/23 kg."
+                    "Medium-soft O-Toro hex mains over slick O-Toro Snap round crosses, both about 0.95 kg/mm. In the medium-flex 65 RA frame the bed turns medium-soft and pocketing, with softer contact and a little more launch than the frame's flat, carrying ball, and plenty of spin from bite plus snapback in the open 16×19. Quiet feedback. 22/23 kg."
                 <tr data-feel="crisp,soft,lively" data-id="toroline-o-snap" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-snap" type="checkbox">
@@ -1363,7 +1363,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Tuned by TennCom. Medium-soft O-Toro hex mains over the firmer Snap Tour Flex crosses: the stiffness contrast speeds snapback and gives the bed more definition than the 101. In the 65 RA frame: medium bed, high spin from bite plus snapback, lower launch and firmer contact than the 101. 22/23 kg."
+                    "Medium-soft O-Toro hex mains over the firmer, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and gives the bed definition, and the firm cross holds the medium-flex 65 RA frame's launch near its medium arc where an all-soft hybrid would lift it. A medium bed with firmer contact; high spin from bite plus snapback in the open 16×19. 22/23 kg."
                 <tr data-feel="firm" data-id="toroline-wasabi-pro" data-shape="round,square" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-wasabi-pro" type="checkbox">
@@ -1407,7 +1407,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Square Wasabi mains grip aggressively; slick round Wasabi X crosses let them snap back freely. More raw spin than K-Pop, less directional predictability. In the open 16×19 both mechanisms are fully available — the highest-spin Toroline hybrid here, with a medium-firm bed and a lively, less refined contact. 22/23 kg."
+                    "Square Wasabi mains over slick round Wasabi X crosses, so the sharp edges bite and snap back freely. In the medium-flex 65 RA frame the medium-firm bed is lively, adding to the frame's pop, with a launch a little above its medium arc and less refined contact. High spin in the open 16×19, with less directional predictability than K-Pop. 22/23 kg."
                 <tr data-feel="soft,plush" data-id="toroline-what-the-hybrid" data-shape="hexagonal,square" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-what-the-hybrid" type="checkbox">
@@ -1451,7 +1451,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Wasabi square mains for edge bite; Toro Toro's softer hex crosses (0.95) for pocketing and feel. Hex-on-square crosses don't slide as freely as Wasabi X, so snapback is lower than Wasabi Pro and the contact is softer and more damped. A medium bed in the 65 RA frame between K-Pop's control and Wasabi Pro's aggression. 22/23 kg."
+                    "Square Wasabi mains over softer Toro Toro hex crosses at 0.95 kg/mm. Hex crosses slide less freely than a round one, so snapback is lower and spin edge-led, even in the open 16×19; the contact is softer and more damped. In the medium-flex 65 RA frame the medium bed sits between K-Pop's control and Wasabi Pro's liveliness. 22/23 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-snapaholic" data-shape="octagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-snapaholic" type="checkbox">
@@ -1495,7 +1495,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Chef's Choice series debut: soft octagonal Snapper mains (0.85) over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast maximises snapback; the octagonal edges add bite. In the open 16×19: very high spin, med-firm bed, lively, elastic contact, launch held down by the firm cross. 22/23 kg."
+                    "Soft octagonal Snapper mains at 0.85 kg/mm over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and the edges add bite: very high spin in the open 16×19. In the medium-flex 65 RA frame the med-firm bed is lively and elastic, adding to the frame's pop, and the firm cross holds the launch down. 22/23 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-cole" data-shape="hexagonal" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-cole" type="checkbox">
@@ -1539,7 +1539,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Two flagship hex shapes: O-Toro Tour mains (1.10) for durability, control and tension hold; O-Toro crosses (0.95) for spin and a softer contact. Hex-on-hex crosses slide less freely than round crosses, so spin is edge-led. In the 65 RA frame: clean, low launch, penetrating flight, firmer than the 101, more spin than a full Tour bed. 22/23 kg."
+                    "Firm O-Toro Tour hex mains at 1.10 kg/mm for control and tension hold, over O-Toro hex crosses at 0.95 for spin and softer contact. Hex-on-hex crosses slide less, so spin is edge-led, though the open 16×19 frees some snapback. In the medium-flex 65 RA frame the bed is clean, with a low, penetrating flight and clear feedback. 22/23 kg."
               " "
           <div class="footer">
             " "

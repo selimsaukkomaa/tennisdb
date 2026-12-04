@@ -151,9 +151,10 @@ describe('rendering', () => {
   test('no highlight rows', () => expect($$('tr.highlight')).toHaveLength(0));
   test('no data-toppick="1"', () =>
     expect($$('[data-toppick="1"], [data-grip-toppick="1"]')).toHaveLength(0));
+  // v1.19 revised the note; the phrase is in the Regna 100's Hyper-G note alone.
   test('Hyper-G Regna note rendered', () => {
-    expect(JSON.stringify(DB)).toContain('markedly more vibration damping');
-    expect(document.body.textContent).toContain('markedly more vibration damping');
+    expect(JSON.stringify(DB)).toContain('the damping sets the character');
+    expect(document.body.textContent).toContain('the damping sets the character');
   });
   test('context line present', () => expect($$('.context-line').length).toBeGreaterThanOrEqual(1));
   test('the selector card names the racquet and its strings', () => {

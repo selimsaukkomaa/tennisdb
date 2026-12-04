@@ -21,6 +21,8 @@
 // v1.17 the Blade 98 v10 and v1.18 the Speed MP 2026 and the Clash 100 v3 the same way.
 // v1.15 also names a split's sides ("Mains 23 / Crosses 24"); v0.990 printed "23/24", so the
 // conversion prints splits that way (legacyTension) and every other kind by tensionLabel.
+// v1.19 revises every note of the three original rackets (scripts/revise-notes.ts): 246
+// pairing notes and 21 gut notes, each replaced whole by its declared text, applied last.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
@@ -35,6 +37,7 @@ import { specHtml } from '../../src/ui/tables';
 import { GRIP_TAG_CHANGES } from '../../scripts/derive-tag-colours';
 import { RACKET_ABOUT_EDITS, RACKET_GRIP_EDITS } from '../../scripts/racket-spelling';
 import { REGNA_RA } from '../../scripts/regna-ra';
+import { REVISED_NOTES } from '../../scripts/revise-notes';
 import { STIFFNESS_WORD_EDITS } from '../../scripts/stiffness-words';
 import { NEW_BAR_SENTENCE, OLD_BAR_SENTENCE } from '../../scripts/derive-stiffness-widths';
 import {
@@ -222,6 +225,31 @@ const expected = (): unknown => {
     const g = grips.find((x) => x.id === e.gripId) as unknown as Record<string, string>;
     expect(g[e.field]!.split(e.from)).toHaveLength(2);
     g[e.field] = g[e.field]!.replace(e.from, () => e.to);
+  }
+  // v1.19: the three rackets' 246 pairing notes and 21 gut notes, each replaced whole
+  // (scripts/revise-notes.ts), after the earlier edits to some of them.
+  type V0990Item = { id: string; perRacquet: Record<string, { note: string }> };
+  const items = [
+    ...(db as unknown as { strings: V0990Item[] }).strings,
+    ...(db as unknown as { hybrids: V0990Item[] }).hybrids,
+  ];
+  const revised = Object.entries(REVISED_NOTES.pairings);
+  expect(revised).toHaveLength(246);
+  for (const [key, to] of revised) {
+    const [id, racquet] = key.split('|') as [string, string];
+    const holder = items.find((x) => x.id === id)!.perRacquet[racquet]!;
+    expect(holder.note).not.toBe(to);
+    holder.note = to;
+  }
+  const gutNotes = Object.values(
+    (db as unknown as { gutHybrids: Record<string, { id: string; notes: string }[]> }).gutHybrids,
+  ).flat();
+  const revisedGut = Object.entries(REVISED_NOTES.gut);
+  expect(revisedGut).toHaveLength(21);
+  for (const [id, to] of revisedGut) {
+    const g = gutNotes.find((x) => x.id === id)!;
+    expect(g.notes).not.toBe(to);
+    g.notes = to;
   }
   return db;
 };

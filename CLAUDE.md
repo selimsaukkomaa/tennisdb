@@ -136,7 +136,8 @@ scripts/           validate-data, export-schemas, make-icons, vendor-fonts; one-
                    migrate-racquets, migrate-stiffness, migrate-ratings, migrate-specs,
                    derive-stiffness-bands, stiffness-words, derive-stiffness-widths,
                    derive-tag-colours, recheck-stiffness, derive-rating-words,
-                   racket-spelling, regna-ra) are not meant to run again
+                   racket-spelling, regna-ra, revise-notes with its revise-notes.json) are
+                   not meant to run again
 tests/             data/, unit/, smoke/ (Vitest); visual/ (Playwright, with baselines/)
 ios/               Capacitor project (SPM)
 legacy/            v0.990 HTML, build_990.py, smoke_v990.js, v0.989/v0.990 changelogs (reference)
@@ -216,7 +217,9 @@ to the v0.990 shape, with every declared data change applied to the v0.990 blob
 (`tests/data/v0990-changes.ts`), it must equal v0.990's value for value. Rackets added since
 (`ADDED_RACQUETS` in that test: the Pure Drive 2025, the EZONE 100 2025, the Pure Aero 2026, the
 Pro Staff 97 Classic, the Blade 98 v10, the Speed MP 2026 and the Clash 100 v3) are set aside
-first, their pairing and gut counts asserted, since v0.990 had none of them.
+first, their pairing and gut counts asserted, since v0.990 had none of them. The three original
+rackets' 267 notes, revised in v1.19, are applied last, each replaced whole by its text in
+`scripts/revise-notes.json`, so a later edit to one of them still fails the test.
 
 ## Data validation
 

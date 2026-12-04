@@ -6,6 +6,151 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.19 — The three rackets' notes revised
+
+**Date:** 2026-12-04
+**Base:** v1.18 (the Speed MP 2026 and the Clash 100 v3)
+**Status:** content release. The 246 pairing notes and 21 gut notes of the three original
+rackets (Regna 100, Percept 100D, Pro Tour 630) are rewritten against their frame profiles, in
+the note order the seven newer rackets follow. No tension, rating or other field changes. The
+owner's calls:
+- revise the notes now, from the open to-dos (2026-12-04);
+- a sample of five approved (2026-12-04), with three decisions: the Regna 100 reads
+  "medium-flex" at 65 RA; claims that stopped holding as rackets were added are dropped and
+  listed here, not given correction lines; the 21 gut notes are included;
+- all 267 approved with the screens (2026-12-04).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## Notes
+
+- **267 notes, each replaced whole:** 82 pairing notes and 7 gut notes per racket. 47–63 words,
+  median 59 (the Regna 100's 47–63, median 60; the Percept 100D's 51–63 and the Pro Tour 630's
+  50–63, median 59 each). The old notes ran 29–73, median 51.
+- **Step 2 from each profile:**
+  - **Regna 100**, "medium-flex 65 RA": solid, direct contact with some pop, a medium launch
+    and a flat, carrying ball. The open 16×19 gives both bite and snapback.
+  - **Percept 100D**, "firm, crisp 66 RA": crisp contact, little free power and a low launch;
+    the flexing shaft smooths the contact. The dense 18×19 restricts snapback, so the edges
+    carry the spin, and the dense bed shows tension loss early.
+  - **Pro Tour 630**, "very flexible, damped 58 RA": the graphite and Twaron layup makes a firm
+    string play soft and quiet, with no ping; low power and a low launch. The dense 18×20 pins
+    snapback, so the edges carry the spin, and a round string gets little.
+- **As for the seven newer rackets:** each note states its band in kilograms with the gauge
+  lever, gives no figure for a disputed stiffness (20 strings), and names no reviewer, lab or
+  player. Every figure and gauge the 216 string notes cite was checked against `strings.json`:
+  129 figures and 335 gauges.
+- **Taken out of the old notes** (counts over the 267):
+  - **Rankings within the app, in 38:** "the most flexible frame here", "the firmest frame here",
+    "the least spin-friendly combination in this database", "the softest Yonex poly",
+    "the middle Grapplesnake option on this frame" and the like. Several stopped holding when
+    the seven rackets came in, and the note rules exclude them anyway.
+  - **"N kg below the Regna", 132:** the band is stated instead.
+  - **People named, in 15:** the players Ruud, Shapovalov, Osaka, Shelton, Kyrgios, Julien
+    Cash, Karue Sell, Dustin Brown, Steve Johnson, Federer, Djokovic and Murray, and Ben Johnson
+    of TheTennis101, in Yonex and Toroline notes and four gut notes.
+  - **Reviewers and labs named, in 19**, and **hours of play, in 8** ("stays playable 10+
+    hours", "expect 6–8 hours rather than 15+").
+  - **Stiffness doubts, 8**, now in the flags below (the owner's call of 2026-11-18): A5's
+    figure (Regna and Pro Tour 630), Vamos's (Percept and Pro Tour 630), Poly Tour Force's
+    (Percept and Pro Tour 630), Poly Tour Pro's and Eco Power's (Regna).
+  - **Em dashes, in 135.**
+- **One reading aligned:** the Pro Tour 630's O-Toro Octa note said the octagonal profile
+  maximises edge contact; it now reads, as in the other nine rackets' notes, that the eight
+  shallower edges bite less but last longer.
+- **The Pro Tour 630's PEEK strings:** Enso Pro Carbon and Truffle X are listed at a 16 kg
+  maximum, their knot ceiling. Their notes say "Up to 16 kg, the knot ceiling, so tension can't
+  firm it."
+- **Search reads the notes,** so "caviar" on the Regna 100 now finds five strings fewer: A5,
+  A5 Infrared, Cash, Enso Pro Carbon and O-Toro Spin, whose old notes compared them with
+  Caviar.
+
+## How it is applied
+
+- **`scripts/revise-notes.ts`**, a one-off kept for provenance, writes the texts in
+  `scripts/revise-notes.json` into `pairings.json` and `gutHybrids.json`. It asserts the file
+  holds exactly the three rackets' 246 pairings and 21 gut setups and that every note changes.
+  `--sample` printed the five approved first.
+- **The round trip** applies the same texts to v0.990's data, last, each replacing its note
+  whole (246 and 21, asserted), so a later edit to any of these notes still fails it.
+- **The smoke test** that finds the Hyper-G note on the Regna 100 looks for a phrase of the new
+  note.
+
+## Baselines updated
+
+Approved with the notes on 2026-12-04, then `--update-snapshots=all`:
+
+- **Pixel views, 14:** every view with a note of the three rackets on screen, at desktop size
+  (default, racket menu open, Percept 100D, Pro Tour 630, Natural gut on the Regna and the Pro
+  Tour 630, filters open, compare open, compare modal on the Percept, search "caviar", search
+  results "gut") and three at phone size (the Pro Tour 630's gut table, search "caviar", search
+  results "gut"). Nine images differed only below the per-pixel threshold and were restored.
+- **DOM scenarios, 22:** in 20 of them, 424 lines, each an old note replaced by its new one;
+  in the two "caviar" scenarios (the search palette and the filter panel's text filter), the
+  new notes and the five strings above gone from the results.
+
+---
+
+## Data corrections
+
+None new. The 12 corrections the old notes carried stay, as a closing line without the old
+source names:
+
+- **Regna 100:** Revolution "(Earlier notes called it five-sided.)", 4G "(Earlier notes gave
+  1.10 kg/mm.)".
+- **Pro Tour 630:** Poly Tour Rev "(Earlier notes called it round.)", Poly Tour Drive "(Earlier
+  notes described it as a round power poly.)", Zero "(Earlier notes called it square.)", Aspera
+  Triplum "(Earlier notes called it triangular.)", Irukandji "(Earlier notes gave 0.45 kg/mm.)",
+  Dreddy "(Earlier notes described a Caviar and O-Toro pairing.)", 101 "(Earlier notes described
+  Toro Toro mains.)", Wasabi Pro "(Earlier notes described Wasabi over Caviar.)", What The Hybrid
+  "(Earlier notes described Snapper over O-Toro.)", Snapaholic "(Earlier notes described O-Toro
+  Tour over Snap.)".
+
+## Flags left open
+
+Since v1.18, plus these, which until now were stated in the notes:
+
+- **A5's stiffness:** Racketpedia measures 0.90 kg/mm, while Toroline's own ranking puts A5 near
+  the stiff end of its line. Kept 0.90; the notes give no figure.
+- **Poly Tour Pro's stiffness:** 1.05 kg/mm (Racketpedia), above Strike's 0.92, while every
+  source describes Pro as the softer string. Kept 1.05; the notes give no figure.
+- **Eco Power's stiffness:** the dispute in the data since v1.5 (ours 1.00, Racketpedia 1.05).
+- **No lab stiffness:** Vamos, Poly Tour Force and Cash, their bands inferred, as since v0.989.
+  The notes give no figure.
+
+## Verification
+
+`npm run check` passes: 388 Vitest tests (one smoke test changed; none added), and the browser
+suite, 93 passed and 41 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  267 revised notes and the seven added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the new notes at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.18 | v1.19 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 702,819 | 712,635 | +9,816 |
+| gzip | 117,087 | 105,715 | −11,372 bytes |
+
+All of it is the notes: longer (median 59 words against 51), so more bytes, but they compress
+better. A string's ten notes sit together in the data, and 712 of the 820 pairing notes now
+open with the same sentence as most of that string's other notes; `pairings.json` alone goes
+from 48,363 to 37,138 bytes gzipped.
+
+## Still open
+
+Unchanged from v1.18, except:
+
+- **The three rackets' notes:** done. All ten rackets' notes now follow the same order and
+  rules.
+
+---
+
 # v1.18 — The Speed MP 2026 and the Clash 100 v3
 
 **Date:** 2026-12-03

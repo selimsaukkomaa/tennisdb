@@ -348,7 +348,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Firmest in the O-Toro family — Racketpedia 1.10 kg/mm, roughly 15% above standard O-Toro. In the 65 RA frame the bed stays firm at 23 kg: low launch, short dwell, high-frequency feedback passing through the handle largely unfiltered. Hex edges give bite-driven spin that fades as the edges wear rather than as tension drops. 1.20 adds liveliness, 1.23 control. Arm load at 23 kg here is at the higher end of this database."
+                    "Firm hexagonal co-poly, 1.10 kg/mm. In the medium-flex 65 RA frame the bed stays firm and direct: short dwell, clear feedback, shock taken up without muting. A low, penetrating ball under the frame's medium launch; hex bite plus snapback in the open 16×19, the bite fading as the edges wear. 22–24 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="toroline-caviar" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-caviar" type="checkbox">
@@ -399,7 +399,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Racketpedia 1.00 kg/mm — firm, a step below O-Toro Tour. In the 65 RA frame: low launch, short dwell, clear feedback, low power. Hex edges supply bite-driven spin that the open 16×19 lets breathe. Tension maintenance is the standout — stays playable 10+ hours. Three gauges give a fine control/liveliness lever."
+                    "Firm hex co-poly, 1.00 kg/mm, with low power and a narrow launch window. In the medium-flex 65 RA frame it tempers the frame's pop and lowers its medium launch: a controlled, carrying ball and precise placement. Short dwell, clear feedback, hex bite plus snapback in the open 16×19, long tension hold. 22–24 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
                 <tr data-feel="crisp,firm" data-id="toroline-cash" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-cash" type="checkbox">
@@ -448,7 +448,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Developed with ATP doubles specialist Julien Cash. The July 2026 Tennisnerd review describes a firm, control-oriented response with strong tension maintenance, firmer than both A5 and O-Toro. Round profile: spin is snapback-driven — decent for a round poly, well short of O-Toro Tour or Caviar; the open 16×19 helps. No lab stiffness — the Med-Firm placement is inferred from review comparisons."
+                    "Firm round co-poly with a control-oriented response and strong tension hold. In the medium-flex 65 RA frame it tempers the frame's pop and keeps the ball low and penetrating; contact is solid, with clear feedback. Spin comes from snapback in the open 16×19, with no edges to bite. 22–24 kg; single gauge 1.25. Full bed or crosses."
                 <tr data-feel="crisp,firm" data-id="toroline-o-toro-octa" data-shape="octagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-octa" type="checkbox">
@@ -495,7 +495,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Tour formula in an octagonal profile. Lower launch and a more penetrating flight than the hex Tour; eight shallower edges bite a little less per edge but hold up longer. Firm (~1.10) in the 65 RA frame: short dwell, clear feedback, low launch. Single gauge 1.25. The flattest-trajectory shaped Toroline in the open 16×19."
+                    "Octagonal take on the Tour formula, about 1.10 kg/mm; eight shallower edges bite less but last longer. In the medium-flex 65 RA frame the bed plays firm and direct: short dwell, clear feedback and a low, penetrating ball under the medium launch. Bite plus snapback in the open 16×19. 22–24 kg; single gauge 1.25. Full bed or mains."
                 <tr data-feel="firm" data-id="toroline-o-toro-snap-tour-flex" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-snap-tour-flex" type="checkbox">
@@ -543,7 +543,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Stiffer version of O-Toro Snap — more control, stability and tension hold, same ultra-slick round surface. Full bed in the 65 RA frame: firm, low-launch, smooth contact, spin entirely from snapback in the open 16×19. Crosses in the Snapaholic and O-Snap recipes, where the firmness gives a soft shaped main definition."
+                    "The stiffer version of O-Toro Snap: the same ultra-slick round surface with more control and tension hold. In the medium-flex 65 RA frame it plays firm and direct, with a low ball, smooth contact and little free pace. Spin is snapback in the open 16×19. 22–24 kg; single gauge 1.25. Mostly crosses, giving a softer shaped main definition."
               " "
           <div class="card" style="margin-top: 1rem;">
             " "
@@ -630,7 +630,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="notes">
-                    "The flagship Toroline hybrid — Karue Sell's setup. Wasabi square mains bite the ball; Caviar hex crosses hold tension and keep launch low. In the open 16×19: high spin from edge bite plus snapback, low power, tight directional response. Med-firm bed in the 65 RA frame, feedback clear."
+                    "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the medium-flex 65 RA frame it tempers the frame's pop and holds the ball low: a tight, controlled line with clear feedback. Edge bite plus snapback in the open 16×19 for high spin; Caviar holds tension. 23/24 kg, gauges set by the pack."
                 <tr data-feel="crisp,firm,lively" data-id="toroline-dreddy" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-dreddy" type="checkbox">
@@ -674,7 +674,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="notes">
-                    "Dustin Brown's setup. Firm O-Toro Tour hex mains (1.10) bite the ball; slick, medium-stiffness O-Toro Snap crosses (~0.95) give snapback and add feel. In the 65 RA frame: firm-launching mains, softer contact than a full Tour bed, high spin from edge bite plus snapback in the open 16×19. 23/24 kg."
+                    "Firm O-Toro Tour hex mains at 1.10 kg/mm over slick, medium O-Toro Snap round crosses. The mains bite and keep the ball low under the medium-flex 65 RA frame's medium launch; the crosses add snapback and feel, for softer contact than a full Tour bed. Clear feedback, little free pace, high spin from edge bite plus snapback in the open 16×19. 23/24 kg."
                 <tr data-feel="firm,plush" data-id="toroline-stevie" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-stevie" type="checkbox">
@@ -718,7 +718,7 @@
                     <span class="tension-side">
                       "Crosses 25"
                   <td class="notes">
-                    "Steve Johnson's blend: O-Toro Tour control mains over Truffle X (PEEK, non-polyester) crosses. The mains set launch and spin; the very soft crosses add power and pocketing the Regna doesn't supply on its own. The softest-contact Toroline hybrid with a firm-launching main. Truffle X crosses at 16 kg or below. 23/25 kg listed — cross tension is capped at the knot ceiling."
+                    "Firm O-Toro Tour hex mains over very soft Truffle X PEEK crosses. The mains set launch and spin; the crosses add pocketing and pace to the medium-flex 65 RA frame's direct contact, for a soft-feeling bed with a firm-launching main. In the open 16×19 the hex mains bite and snap back freely. 23/25 kg; Truffle X knots at 16 kg or below."
                 <tr data-feel="firm" data-id="toroline-wasabi-pro" data-shape="round,square" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-wasabi-pro" type="checkbox">
@@ -762,7 +762,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Square Wasabi mains grip aggressively; slick round Wasabi X crosses let them snap back freely. More raw spin than K-Pop, less directional predictability. In the open 16×19 both mechanisms are fully available — the highest-spin Toroline hybrid here, with a medium-firm bed and a lively, less refined contact. 22/23 kg."
+                    "Square Wasabi mains over slick round Wasabi X crosses, so the sharp edges bite and snap back freely. In the medium-flex 65 RA frame the medium-firm bed is lively, adding to the frame's pop, with a launch a little above its medium arc and less refined contact. High spin in the open 16×19, with less directional predictability than K-Pop. 22/23 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-snapaholic" data-shape="octagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-snapaholic" type="checkbox">
@@ -806,7 +806,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Chef's Choice series debut: soft octagonal Snapper mains (0.85) over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast maximises snapback; the octagonal edges add bite. In the open 16×19: very high spin, med-firm bed, lively, elastic contact, launch held down by the firm cross. 22/23 kg."
+                    "Soft octagonal Snapper mains at 0.85 kg/mm over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and the edges add bite: very high spin in the open 16×19. In the medium-flex 65 RA frame the med-firm bed is lively and elastic, adding to the frame's pop, and the firm cross holds the launch down. 22/23 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-cole" data-shape="hexagonal" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-cole" type="checkbox">
@@ -850,7 +850,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Two flagship hex shapes: O-Toro Tour mains (1.10) for durability, control and tension hold; O-Toro crosses (0.95) for spin and a softer contact. Hex-on-hex crosses slide less freely than round crosses, so spin is edge-led. In the 65 RA frame: clean, low launch, penetrating flight, firmer than the 101, more spin than a full Tour bed. 22/23 kg."
+                    "Firm O-Toro Tour hex mains at 1.10 kg/mm for control and tension hold, over O-Toro hex crosses at 0.95 for spin and softer contact. Hex-on-hex crosses slide less, so spin is edge-led, though the open 16×19 frees some snapback. In the medium-flex 65 RA frame the bed is clean, with a low, penetrating flight and clear feedback. 22/23 kg."
               " "
           <div class="footer">
             " "
@@ -957,7 +957,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "The original Solinco poly and the firmest in the lineup (1.12 kg/mm). Full bed in the 65 RA frame: firm, low-launch, lively feedback with short dwell; square edges give strong bite-driven spin in the open 16×19. Seven gauges (1.05–1.30) make it the most tunable string here — thin for bite and liveliness, thick for control and durability. Arm load is at the top of this database."
+                    "Square co-poly at 1.12 kg/mm, Solinco's original poly, lively and firm. In the medium-flex 65 RA frame it plays direct: short dwell, clear feedback, the shock taken up without muting. A low, carrying ball under the frame's medium launch; strong edge bite plus snapback in the open 16×19. 22–24 kg; gauges 1.05–1.30, thin for bite, thick for control. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="solinco-confidential" data-shape="square" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="solinco-confidential" type="checkbox">
@@ -1006,7 +1006,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Sits between Tour Bite (firmer) and Hyper-G (softer) at 1.00 kg/mm; four-sided profile. Full bed in the 65 RA frame: low launch, penetrating flight, controlled feedback with a touch more dwell than Tour Bite. Tension maintenance is the standout — among the best in this database. Gauges 1.15–1.30 for tuning."
+                    "Four-sided co-poly at 1.00 kg/mm, between Tour Bite and Hyper-G in stiffness. In the medium-flex 65 RA frame it holds a low, penetrating flight under the frame's medium launch, with controlled feedback and a touch more dwell than Tour Bite. Edge bite in the open 16×19; tension holds very well. 22–24 kg; gauges 1.15–1.30. Full bed or mains."
                 <tr data-feel="firm" data-id="solinco-hyper-g" data-shape="square" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="solinco-hyper-g" type="checkbox">
@@ -1057,7 +1057,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Solinco's most popular string. Similar static stiffness to Tour Bite, but with markedly more vibration damping — feedback through the handle is quieter than the number suggests. Square profile with strong edge bite; spin is high and holds up well in the open 16×19. In a 65 RA frame the damping is the dominant character: a firm-but-quiet bed, low launch, controlled response. Seven gauges — thinner adds liveliness, thicker adds control."
+                    "Square co-poly at 1.10 kg/mm with strong damping, so the handle stays quieter than the stiffness suggests. In the medium-flex 65 RA frame the damping sets the character: a firm but quiet, controlled bed and a low, penetrating ball under the medium launch. Edge bite plus snapback in the open 16×19 for lasting spin. 22–24 kg; gauges 1.05–1.30. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="solinco-revolution" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="solinco-revolution" type="checkbox">
@@ -1108,7 +1108,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Six-sided profile (Tennis Warehouse: hexagonal — earlier notes here said 5-sided). Medium-firm (~1.00) with easy power for a firm string. Some reviewers describe a \"plastic-like\" contact at lower racket-head speeds; Tennis Warehouse's lab found high stiffness but unusually low vibration on court. Full bed in the 65 RA frame: firm, low-launch, hex bite in the open 16×19. Less refined contact than Tour Bite or Confidential."
+                    "Hexagonal co-poly, medium-firm, with easy power for a firm string and a hard, snappy contact that can feel plasticky at slower swings. In the medium-flex 65 RA frame it plays firm and direct, adding some pace on a low, penetrating line, with less refined contact than Tour Bite. Hex bite in the open 16×19. 23–25 kg; gauges 1.20–1.30. Full bed or mains. (Earlier notes called it five-sided.)"
               " "
           <div class="footer">
             " "
@@ -1216,7 +1216,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Firmest Yonex poly (1.08 kg/mm), pentagonal. Full bed in the 65 RA frame: low, direct ball flight, short dwell, clear feedback; five edges give bite-driven spin the open 16×19 supports. Used by Casper Ruud in a hybrid. Two gauges — 1.20 adds bite and liveliness, 1.25 control. Made in Japan, like the frame."
+                    "Pentagonal co-poly at 1.08 kg/mm, firm and direct, made in Japan like the frame. In the medium-flex 65 RA frame it plays firm: short dwell, clear feedback and a low, direct ball under the frame's medium launch. Edge bite plus snapback in the open 16×19. 22–24 kg; 1.20 livelier, 1.25 tighter. Full bed or mains."
                 <tr data-feel="firm" data-id="yonex-poly-tour-pro" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-pro" type="checkbox">
@@ -1268,7 +1268,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Yonex's most popular poly — used by Kyrgios. All-round playability with the most ball pocketing and the least spin bite in the lineup; round, so spin is snapback-driven in the open 16×19. Loses tension faster than Strike. Common role is crosses under Strike or Rev mains. The 1.05 kg/mm figure here sits above Strike's 0.92 despite the softer reported feel — flagged, not resolved."
+                    "Round all-round co-poly, with more pocketing and less bite than the rest of its line. In the medium-flex 65 RA frame it softens the direct contact: longer dwell, a muted feel, a launch a little above the medium arc. Snapback spin in the open 16×19; tension drops sooner than Strike's. 23–25 kg; gauges 1.20–1.30. Full bed, or crosses under Strike or Rev."
                 <tr data-feel="firm" data-id="yonex-poly-tour-force" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-force" type="checkbox">
@@ -1320,7 +1320,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Yonex's most power-oriented poly, positioned between Strike (firmer, more control) and Pro (softer). Used by João Fonseca. No Racketpedia stiffness yet — the Med-Firm placement is inferred from Yonex's positioning and early reports of a firm, controlled feel. In the 65 RA frame: more energy return and depth than Strike, a little more launch, less lockdown. Tension hold reported as good."
+                    "Round co-poly, medium-firm, built for power. In the medium-flex 65 RA frame its energy return adds to the frame's pop: more depth than Strike, a little more launch above the medium arc and less lockdown, on solid contact. Spin is snapback in the open 16×19; tension holds well. 22–24 kg; gauges 1.20–1.30, the thicker for control. Full bed or mains."
               " "
           <div class="footer">
             " "
@@ -1427,7 +1427,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Firmer than Sync (1.05 kg/mm), hexagonal, made from recycled polyester. Racketpedia scores its tension maintenance a perfect 100/100. Full bed in the 65 RA frame: firm, clear feedback, low launch, hex bite without excessive snapback in the open 16×19. Two gauges — 1.28 firms the bed further."
+                    "Firm hexagonal co-poly at 1.05 kg/mm from recycled polyester, with excellent tension hold. In the medium-flex 65 RA frame it plays firm and direct, with clear feedback and a low ball under the frame's medium launch. Hex bite plus snapback in the open 16×19. 22–24 kg; 1.28 firms the bed. Full bed or mains."
                 <tr data-feel="firm" data-id="restring-zero" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="restring-zero" type="checkbox">
@@ -1478,7 +1478,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "ReString's flagship spin string. Outspins Hyper-G and RPM Blast in the brand's testing, with 2–5× the playable life. Hexagonal with an ultra-slick coating — edge bite plus extreme snapback in the open 16×19. Firm (1.05–1.10 kg/mm) but muted: the coating and construction damp feedback. Full bed in the 65 RA frame: high spin, controlled launch, quiet contact."
+                    "Firm hexagonal co-poly at 1.05–1.10 kg/mm with an ultra-slick coating that keeps it muted. In the medium-flex 65 RA frame the bed plays firm but quiet, with a low, controlled launch under the frame's medium arc. Edge bite plus strong snapback in the open 16×19 for very high spin. 22–24 kg; 1.23 or 1.28. Full bed or mains."
               " "
           <div class="footer">
             " "
@@ -1585,7 +1585,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "The firmest Grapplesnake (1.05 kg/mm), pentagonal, pre-stretched for minimal break-in and strong tension maintenance. Comparable to ALU Power and Tour Bite. Full bed in the 65 RA frame: firm, low-launch, heavily damped contact — vibration is absorbed rather than transmitted — with five-edge bite in the open 16×19. Made in Germany."
+                    "Pentagonal co-poly at 1.05 kg/mm, pre-stretched for little break-in and strong tension hold. In the medium-flex 65 RA frame its heavy damping absorbs vibration rather than passing it on: a firm, quiet bed and a low, penetrating ball under the medium launch. Five-edge bite plus snapback in the open 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="grapplesnake-soldier" data-shape="heptagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="grapplesnake-soldier" type="checkbox">
@@ -1632,7 +1632,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Seven-sided profile with a micro-particle abrasive surface; ~1.00 kg/mm. Maximum tension maintenance in the Grapplesnake range. Needs 2–3 sessions of break-in before snapback kicks in — the bed plays stiff and grabby at first, then loosens into high spin and control. Full bed in the 65 RA frame: firm, low launch, edge-plus-texture bite in the open 16×19."
+                    "Seven-sided co-poly, about 1.00 kg/mm, with an abrasive surface and very strong tension hold; stiff and grabby for two or three sessions before snapback settles in. In the medium-flex 65 RA frame it then plays firm and controlled, with a low ball under the medium launch; edges plus texture bite in the open 16×19. 21–23 kg; single gauge 1.25. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="grapplesnake-tour-mako-short-fin" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="grapplesnake-tour-mako-short-fin" type="checkbox">
@@ -1679,7 +1679,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Limited-edition hexagonal variant of Tour Mako, firmer and more rigid than the round version. Edges are moderate — similar to Alpha and Tour Sniper, not sharp. Full bed in the 65 RA frame: medium-firm, hex bite on top of the abrasive surface, snapback in the open 16×19. The Mako formula's feel with more spin and more control than round Mako."
+                    "Hexagonal version of Tour Mako, firmer than the round string, with moderate edges over an abrasive surface. In the medium-flex 65 RA frame it plays medium-firm, with a controlled launch near the frame's medium arc and clear feedback. Hex bite plus texture and snapback in the open 16×19. 22–24 kg; single gauge 1.25. Full bed or mains; a limited edition."
               " "
           <div class="footer">
             " "
@@ -1790,7 +1790,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "The ATP control reference for two decades — aluminium-coated round co-poly at 1.05 kg/mm. Full bed in the 65 RA frame: firm, smooth, low launch, exceptionally consistent; spin is snapback-driven and the open 16×19 supports it. 1.25 is the common gauge; 1.15 and 1.20 add liveliness and feel. Made in Belgium."
+                    "Aluminium-coated round co-poly, made in Belgium: firm, smooth, consistent. In the medium-flex 65 RA frame it tempers the frame's pop and keeps the ball low and penetrating, with direct, consistent contact. Spin is snapback in the open 16×19, not bite. 22–24 kg; 1.25 usual, 1.15–1.20 livelier, 1.30 firmer. Full bed, or crosses under gut."
                 <tr data-feel="crisp,firm" data-id="luxilon-alu-power-rough" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="luxilon-alu-power-rough" type="checkbox">
@@ -1839,7 +1839,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "ALU Power with a textured surface: same 1.05 kg/mm and tension stability, noticeably more grip on the ball. Full bed in the 65 RA frame: firm, smooth contact with friction-driven spin on top of snapback in the open 16×19. The step up from standard ALU when the smooth version's spin runs short."
+                    "ALU Power with a textured surface: the same firm, smooth character and tension stability, with more grip on the ball. In the medium-flex 65 RA frame it keeps the ball low and the response consistent, with direct feedback. Friction-driven spin on top of snapback in the open 16×19. 22–24 kg; single gauge 1.25. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="luxilon-alu-power-spin" data-shape="pentagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="luxilon-alu-power-spin" type="checkbox">
@@ -1890,7 +1890,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Pentagonal sister to ALU Power at 1.00 kg/mm — slightly less smooth in contact, much more spin. Full bed in the 65 RA frame: firm, low launch, five-edge bite plus snapback in the open 16×19. The shape engages the ball at contact where smooth ALU relies on snapback alone. Two gauges (1.23, 1.27)."
+                    "Pentagonal sister to ALU Power: slightly less smooth in contact, with far more spin access. In the medium-flex 65 RA frame it plays firm, low and penetrating under the frame's medium launch, with clear feedback. Five-edge bite plus snapback in the open 16×19, where smooth ALU relies on snapback alone. 22–24 kg; 1.23 or 1.27. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="luxilon-4g" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="luxilon-4g" type="checkbox">
@@ -1941,7 +1941,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–23"
                   <td class="notes">
-                    "Firmer than ALU Power (1.18 kg/mm) with the best tension maintenance in the Luxilon mainline — stays playable 12+ hours. Full bed in the 65 RA frame: very firm, low power, lockdown control, minimal dwell; round, so spin is snapback-driven in the open 16×19. The narrow 22–23 band reflects how firm the bed already is. (Earlier notes gave 1.10 kg/mm.)"
+                    "Very firm round co-poly at 1.18 kg/mm with exceptional tension hold. In the medium-flex 65 RA frame it makes a very controlled bed: minimal dwell, low power, pace from the swing and a low ball under the medium launch. Snapback spin in the open 16×19. 22–23 kg; 1.25 or 1.30. Full bed, or mains over gut. (Earlier notes gave 1.10 kg/mm.)"
                 <tr data-feel="crisp,firm" data-id="luxilon-4g-rough" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="luxilon-4g-rough" type="checkbox">
@@ -1990,7 +1990,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–23"
                   <td class="notes">
-                    "4G with surface texture: the same 1.10 kg/mm and exceptional tension maintenance, with much more grip on the ball. Full bed in the 65 RA frame: very firm, low power, lockdown control, with friction-driven spin on top of snapback in the open 16×19. 22–23 kg."
+                    "4G with a textured surface: the same tension hold and very firm, low-powered response, with much more grip. In the medium-flex 65 RA frame it gives lockdown control and a low ball, pace left to the swing, with firm, direct contact. Texture plus snapback spin in the open 16×19. 22–23 kg; single gauge 1.25. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="luxilon-adrenaline" data-shape="pentagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="luxilon-adrenaline" type="checkbox">
@@ -2041,7 +2041,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Pentagonal at 1.00 kg/mm with sharper edges than ALU Power Spin — more aggressive grip, a little less smoothness in contact. Full bed in the 65 RA frame: firm, low launch, strong edge bite plus snapback in the open 16×19. Two gauges."
+                    "Pentagonal co-poly with sharper edges than ALU Power Spin: more aggressive grip, a little less smoothness. In the medium-flex 65 RA frame it plays firm, low and penetrating under the frame's medium launch, with direct contact and clear feedback. Strong edge bite plus snapback in the open 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="luxilon-eco-power" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="luxilon-eco-power" type="checkbox">
@@ -2090,7 +2090,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–24"
                   <td class="notes">
-                    "Bio-sourced polyester (~60% renewable feedstock). Luxilon positions it near ALU Power Soft in playability; the 1.00 kg/mm figure here sits closer to standard ALU Power — flagged, not resolved. Full bed in the 65 RA frame: medium-firm, smooth, low launch, snapback-driven spin in the open 16×19. Round, two gauges."
+                    "Bio-sourced co-poly, about 60% from renewable feedstock. In the medium-flex 65 RA frame it plays medium-firm and smooth, with a low launch under the frame's medium arc and clean, direct contact. Round, so spin is snapback in the open 16×19. 23–24 kg; 1.25 or 1.30. Full bed."
               " "
         <div class="filter-brand-header filter-show" id="fh-regna-tourna-section">
           "Tourna"
@@ -2194,7 +2194,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Seven-sided co-poly at 1.00 kg/mm with sharper edges than typical pentagonals — a favourite among NCAA and lower-tour players. Full bed in the 65 RA frame: firm, low launch, aggressive edge bite plus snapback in the open 16×19; spin profile slightly beyond ALU Power Spin. Three gauges."
+                    "Seven-sided co-poly with sharper edges than typical shaped strings. In the medium-flex 65 RA frame it plays firm and low under the frame's medium launch, with direct contact and clear feedback. Aggressive edge bite plus snapback in the open 16×19, a little beyond ALU Power Spin's. 22–24 kg; gauges 1.20–1.30. Full bed or mains."
                 <tr data-feel="firm" data-id="tourna-big-hitter-blue-rough" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="tourna-big-hitter-blue-rough" type="checkbox">
@@ -2243,7 +2243,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Textured round co-poly aimed at competitive juniors and college players; 1.05 kg/mm, priced below ALU Power Rough. Full bed in the 65 RA frame: firm, slightly firmer than ALU Rough overall, texture-driven spin plus snapback in the open 16×19. Less refined contact than the premium shaped strings here."
+                    "Textured round co-poly at 1.05 kg/mm. In the medium-flex 65 RA frame the bed is firm, with a low launch and clear feedback; the contact is less refined than that of the premium shaped strings. Texture-driven spin on top of snapback in the open 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
                 <tr data-feel="firm" data-id="tourna-pro-16" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="tourna-pro-16" type="checkbox">
@@ -2290,7 +2290,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "No-frills round co-poly at 0.98 kg/mm, 1.30 gauge only — tournament durability at an entry-level price. Full bed in the 65 RA frame: firm, flat, durable, snapback-driven spin in the open 16×19. A generic round poly: nothing distinctive in either direction."
+                    "No-frills round co-poly at 0.98 kg/mm, durable and inexpensive. In the medium-flex 65 RA frame it plays firm and flat; the string adds little pace, so depth comes from the frame's pop and the swing. Clear feedback; spin is snapback in the open 16×19. 22–24 kg; single gauge 1.30. Full bed."
               " "
     <div class="legend">
       " "
