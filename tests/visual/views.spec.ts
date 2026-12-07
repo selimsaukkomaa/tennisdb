@@ -58,6 +58,10 @@ const VIEWS: View[] = [
   // Wilson less 2 kg.
   { name: 'Speed MP 2026', clicks: racquet('speedmp2026') },
   { name: 'Clash 100 v3', clicks: racquet('clash100v3') },
+  // The eighth and ninth (v1.24): a fourth Yonex at the Regna's tensions, and a second Babolat
+  // less 1 kg.
+  { name: 'VCORE 100 2026', clicks: racquet('vcore1002026') },
+  { name: 'Pure Aero 98 2026', clicks: racquet('pureaero982026') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

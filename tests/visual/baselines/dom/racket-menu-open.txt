@@ -98,6 +98,13 @@
             <div aria-labelledby="rpick-card-g0" class="rpick-group" role="group">
               <div class="rpick-brand" id="rpick-card-g0">
                 "Babolat"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="pureaero982026" id="rpick-card-pureaero982026" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "Pure Aero 98 2026"
+                <span class="rpick-spec">
+                  "66 RA · 16×20 · 98 sq in"
               <div aria-selected="false" class="rpick-option" data-rpick-value="pureaero2026" id="rpick-card-pureaero2026" role="option">
                 <span aria-hidden="true" class="rpick-check">
                   "✓"
@@ -175,6 +182,13 @@
                   "✓"
                 <span class="rpick-model">
                   "Regna 100"
+                <span class="rpick-spec">
+                  "65 RA · 16×19 · 100 sq in"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="vcore1002026" id="rpick-card-vcore1002026" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "VCORE 100 2026"
                 <span class="rpick-spec">
                   "65 RA · 16×19 · 100 sq in"
       " "

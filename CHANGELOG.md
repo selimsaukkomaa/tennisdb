@@ -6,6 +6,202 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.24 — The VCORE 100 2026 and the Pure Aero 98 2026
+
+**Date:** 2026-12-07
+**Base:** v1.23 (a rule against praise and price words)
+**Status:** data release. The first two of nine more rackets: the VCORE 100 2026 (a fourth
+Yonex) and the Pure Aero 98 2026 (a third Babolat) join with their frame profiles, a pairing
+each for the 82 strings and hybrids, and seven gut setups each. The app now has twelve rackets.
+The owner's calls:
+- nine more rackets, two per release, the VCORE 100 and the Pure Aero 98 first (2026-12-07);
+- both profiles approved as drafted, the Pure Aero 98 at Tennis Warehouse's 66 RA rather than
+  Babolat's 71, before any note was written (2026-12-07);
+- the notes approved after a sample of five for each racket, then all 178 with the screens
+  (2026-12-07).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The rackets
+
+- **In `racquets.json`:** `vcore1002026`, Yonex VCORE 100 2026, 100 sq in, 16×19, 65 RA; and
+  `pureaero982026`, Babolat Pure Aero 98 2026, 98 sq in, 16×20, 66 RA (Tennis Warehouse's lab
+  figures). They come last in the file, so a first visit still opens on the Regna 100. The menu
+  lists the VCORE under Yonex after the Regna 100, and the Pure Aero 98 first under Babolat:
+  models sort with their numbers by value, so 98 comes before 2026.
+- **Which frames:** the VCORE 100 2026 is the eighth generation; the Pure Aero 98 2026 is the
+  ninth generation of the Pure Aero, the 98 sq in, 16×20 frame of the line. The app's Pure Aero
+  2026 is its 100; the two are frames of their own.
+- **The VCORE's profile:** two hands-on reviews (Tennis Warehouse, four testers; Tennisnerd),
+  and two articles for construction and specs only: Tennis Warehouse's and Yonex's product
+  pages. Specs: 318 g strung, 4 pts HL, swingweight 325, beam 24/26/23 mm. Construction: the
+  Isometric head, the top grommets (wider holes at the top of the hoop), the aerodynamic beam,
+  Servo Filter (an elastic film in the layup) and the Vibration Dampening Mesh (in the handle).
+- **The Pure Aero 98's profile:** three hands-on reviews (Tennis Warehouse, four testers;
+  Tennisnerd's review of the 98; Tennisnerd's review of the 98 and the 100 together), and two
+  articles for construction and specs only: Tennis Warehouse's and Babolat's product pages.
+  Specs: 323 g strung, 6 pts HL, swingweight 322, beam 21/23/22 mm. Construction: Aeromodular 4
+  (a reworked core, built-in grommets, a squarer throat), FSI Spin (the 16×20 with spin grommets
+  at 6 and 12 o'clock) and NF2 Tech 2.0 (flax at 3 and 9 o'clock).
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| VCORE 100 2026 | neutral | high | high | high | medium | medium | medium | 4 |
+| Pure Aero 98 2026 | neutral | medium-high | medium | high | medium | medium | high | 5 |
+
+- **The closest calls**, each flagged below: the VCORE's launch and spin high and its control
+  medium, where the two reviews disagree; the Pure Aero 98's feel neutral and its stability
+  medium, where reviewers split.
+- **Reworded before the notes:** the Pure Aero 98's feel line first said "clean and connected",
+  a word the validators retire; it now says "Clean, with feedback on touch shots and volleys".
+
+## Tensions
+
+- **The rule:** the VCORE has the Regna's 100 sq in, 16×19 and 65 RA, so the offset is 0.00 and
+  it takes the Regna's tensions as they are; it would stay 0 for any RA from 62 to 68. The Pure
+  Aero 98's denser 16×20 on a 98 gives a density term of −0.88 and its 66 RA +0.14: −0.74, so
+  −1. It would stay −1 for any RA from 61 to 67; at Babolat's 71 RA it would be 0 (flagged
+  below).
+- **The cap:** the VCORE is rated 45–60 lb, read as 20–27 kg, and the Pure Aero 98 46–55 lb,
+  read as 21–25 kg. The highest tensions after the shift are 26 and 25, so nothing is capped:
+  all 178 items (164 pairings, 14 gut setups) take the Regna's tensions, or the Regna's less 1
+  kg. Ranges keep their width; splits and prestretch move down whole.
+- **The minimum** floors nothing (the owner's call, 2026-12-01). The notes give the bands and
+  don't mention it.
+  - **VCORE 100 2026:** no item starts below 20 kg.
+  - **Pure Aero 98 2026:** 1 of 89 starts below 21 kg: Grapplesnake Soldier (20–22), by 1. It
+    is not wholly below.
+
+## Notes
+
+- **164 pairings and 14 gut notes**, written to the note order with each profile as step 2: the
+  VCORE's 53–63 words, median 61; the Pure Aero 98's 48–63, median 59. A sample of five for each
+  was approved first, then all 178.
+- **The texts:** as for the rackets before them, the band is stated in kilograms, a disputed
+  stiffness gets no figure, and no reviewer or player is named. The VCORE is "powerful" and
+  high-launching at 65 RA: solid contact, the shock filtered in the shaft and handle, where firm
+  strings bring the high launch down and soft ones lift it further; its notes name the
+  wide-grommet 16×19 for its snapback. The Pure Aero 98 is "firm", controlled and precise at 66
+  RA: clean feedback, the flax filtering the buzz, a moderate arc; its notes name the spin
+  grommets that free the 16×20.
+
+## Natural gut
+
+- **The Regna's seven setups** for each frame, at the Regna's tensions and at the Regna's less
+  1 kg, with new notes.
+- **Ratings set for each frame** from its profile against the Regna's, one step per rating for
+  all seven setups:
+  - **VCORE 100 2026:** power plus 4 (high, as the Pure Drive, the EZONE and the Pure Aero
+    took); spin plus 3 (high, with a high launch and wide top grommets: between the EZONE's plus
+    2 and the Pure Aero's plus 4); comfort minus 2 (medium, never harsh at 65 RA with the film
+    and the handle mesh, as the EZONE); gut protection minus 3 (the wide grommets free the
+    strings to move and wear the gut, as the Pure Aero). Two rating words differ from the
+    Regna's: setup 5's spin, Med-High to High, and setup 6's comfort, Outstanding to Excellent.
+  - **Pure Aero 98 2026:** power 0 (both medium-high; the 1 kg lower tension only evens out the
+    bed, as the tension rule intends); spin plus 2 (high, but the 16×20 and the moderate arc
+    hold it below the Pure Aero 2026's plus 4); comfort minus 3 (medium and firm at 66 RA with
+    flax, as the Pure Aero 2026); gut protection minus 2 (the spin grommets free the mains, the
+    denser 16×20 holds them back a little). Five rating words differ, all comfort: Excellent to
+    Very Good on setups 1, 2 and 5, Outstanding to Excellent on setup 6, Very Good to Good on
+    setup 7.
+- **The feel labels** are the Regna's on both frames: they describe the setup.
+
+## Tests
+
+- **The round trip** sets both aside as well (`ADDED_RACQUETS`: each racket, 82 pairings and 7
+  gut setups).
+- **Ten rackets** (the file keeps its name): the test runs on the data's twelve. The menu lists
+  the Pure Aero 98 2026 first under Babolat and the VCORE 100 2026 last under Yonex, with their
+  specs; Home in the keyboard test now lands on the Pure Aero 98, and the next option picked is
+  the Pure Aero 2026.
+- **Counts:** twelve rackets in the menu, the compare menu and search, three Babolats and four
+  Yonex in `racquetGroups`, 84 gut setups.
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-07, then `--update-snapshots=all`:
+
+- **New:** two pixel views, "VCORE 100 2026" and "Pure Aero 98 2026" (at both sizes), and four
+  DOM scenarios, each racket with Toroline and with Natural gut. That makes 27 views and 44
+  scenarios.
+- **Changed:**
+  - the racket menu, which gains the Pure Aero 98 under Babolat and the VCORE under Yonex: the
+    "racket menu open" view at both sizes and its DOM scenario (two options);
+  - the "Pure Aero 2026" view on the phone, 490 pixels: the Pure Aero 2026 is now the second
+    option, so after the pick the pointer rests over the Grapplesnake chip and shows its hover.
+    The app is unchanged.
+- **Restored:** ten images, from nine views, differed only below the per-pixel threshold.
+
+---
+
+## Data corrections
+
+None: the rackets are new.
+
+## Flags left open
+
+Since v1.23, plus these:
+
+- **VCORE sources:** two hands-on reviews only; Tennis Express's review blocks automated reads.
+- **VCORE launch:** Tennis Warehouse's four testers found it high; Tennisnerd found it lower than
+  the 2023 VCORE 100. Kept "high".
+- **VCORE spin:** Tennis Warehouse scored it 8.9; Tennisnerd wouldn't pick it for spin among the
+  100s. Kept "high".
+- **VCORE control:** Tennis Warehouse's weakest score (7.6), with two of four testers struggling
+  with depth; Tennisnerd found it easier to control than the 2023. Kept "medium".
+- **VCORE specs:** Tennis Warehouse gives 318 g strung, 4 pts HL, swingweight 325 and 65 RA;
+  Yonex lists 300 g unstrung and a 320 mm balance, and no RA.
+- **Pure Aero 98 stiffness:** Tennis Warehouse's lab gives 66 RA; Babolat lists 71 ± 3, and
+  retailers 69 and 71. The owner chose 66 (2026-12-07): every frame so far has taken Tennis
+  Warehouse's lab figure. At 71 the offset would be 0, and the 25 kg maximum would cap 11 items,
+  as on the Pure Aero 2026.
+- **Pure Aero 98 feel:** one Tennisnerd reviewer found it more muted and less crisp than the 2023
+  98; the other found the feedback better on touch shots. Kept "neutral".
+- **Pure Aero 98 spin:** Tennisnerd found less spin than on the 2023 98; Tennis Warehouse scored
+  topspin 9.2 and slice 9.1. Kept "high".
+- **Pure Aero 98 stability:** Tennis Warehouse's testers split (one found it steadier than
+  before, one scored it lowest, one wanted more on off-centre hits); Tennisnerd found it calm
+  against heavy balls. Kept "medium".
+- **Pure Aero 98 flax:** "at 3 and 9 o'clock" is Tennisnerd's; Babolat says only that the flax is
+  placed to filter vibration.
+- **Pure Aero 98 sources:** Tennis Express's review blocks automated reads.
+- **Tension ranges:** both from Tennis Warehouse's spec lists; the makers' stringing charts were
+  not read.
+
+## Verification
+
+`npm run check` passes: 396 Vitest tests (the tests above changed; none added), and the browser
+suite, 101 passed and 45 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes and the
+  nine added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the two new rackets at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.23 | v1.24 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 709,282 | 806,241 | +96,959 |
+| gzip | 104,619 | 111,946 | +7,327 bytes |
+
+All of it is the two rackets' data: the VCORE's 49,053 bytes (40,211 of pairings, 5,114 of gut
+setups and 3,728 of racket and profile) and the Pure Aero 98's 47,906 (38,888, 5,086 and 3,932).
+
+## Still open
+
+Unchanged from v1.23, except:
+
+- **Nine more rackets:** two of nine are in. Next, two per release, each profile shown first,
+  then a sample of five notes, then the rest: v1.25 the Radical MP 2025 and the Gravity Tour
+  2025; v1.26 the Boom MP 2026 and the Ultra 100 v5; v1.27 the Blade 100 v10 and the EZONE 98
+  2025; v1.28 the Prince Tour 98 2026 (the owner's pick over the 2022 ATS Textreme Tour 98), the
+  first Prince, a new brand in the menu.
+
+---
+
 # v1.23 — A rule against praise and price words
 
 **Date:** 2026-12-07

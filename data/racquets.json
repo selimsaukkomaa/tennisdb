@@ -1925,5 +1925,340 @@
         }
       ]
     }
+  },
+  {
+    "id": "vcore1002026",
+    "brand": "Yonex",
+    "model": "VCORE 100 2026",
+    "headSizeSqIn": 100,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 65,
+    "profile": {
+      "edition": "The 2026 model, the 8th generation.",
+      "summary": "Thick-beam 100 (24/26/23 mm) in high-modulus graphite with carbon nanotubes, 65 RA, with a squarer head, wide grommet holes at the top for string movement, and a film in the layup and a mesh in the handle to filter vibration. Head-light at 318 g strung, with a 325 swingweight. Power and spin come easily on a high trajectory, contact is solid and never harsh, and depth takes managing.",
+      "construction": [
+        {
+          "name": "Isometric head",
+          "text": "A squarer head, longer at the top, with the inside of the hoop cut back at the tip, for a larger sweet spot and deeper pocketing.",
+          "sources": [
+            "yonex-vcore-2026",
+            "tw-vc108g",
+            "tennisnerd-2026"
+          ]
+        },
+        {
+          "name": "Top grommets",
+          "text": "Wider, horizontal grommet holes at the top of the hoop, so the strings slide and snap back for spin.",
+          "sources": [
+            "yonex-vcore-2026",
+            "tw-vc108g",
+            "tennisnerd-2026"
+          ]
+        },
+        {
+          "name": "Aerodynamic beam",
+          "text": "The beam is reshaped to cut air drag, and thickened in places for stability and power.",
+          "sources": [
+            "yonex-vcore-2026",
+            "tw-vc108g",
+            "tennisnerd-2026"
+          ]
+        },
+        {
+          "name": "Servo Filter",
+          "text": "A thin, elastic film between the layers of 2G-Namd FlexForce graphite, so the frame flexes while harsh vibration is absorbed.",
+          "sources": [
+            "tw-vc108g",
+            "yonex-vcore-2026"
+          ]
+        },
+        {
+          "name": "Vibration Dampening Mesh",
+          "text": "A mesh in the handle, to filter vibration before it reaches the hand.",
+          "sources": [
+            "tw-vc108g",
+            "yonex-vcore-2026"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 318,
+        "balancePtsHL": 4,
+        "swingweight": 325,
+        "beamMm": [
+          24,
+          26,
+          23
+        ],
+        "sources": [
+          "tw-2026",
+          "tw-vc108g",
+          "tennisnerd-2026",
+          "yonex-vcore-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "neutral",
+          "basis": "Solid and pleasant at contact, more settled than lively.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "power": {
+          "word": "high",
+          "basis": "Plenty of pace and depth, on serve and from the baseline; at times more depth than wanted.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "launch": {
+          "word": "high",
+          "basis": "The ball leaves high, with plenty of net clearance and help on defence; full, flat swings can carry long.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "spin": {
+          "word": "high",
+          "basis": "Easy, heavy topspin from the open 16×19 and the top grommets.",
+          "sources": [
+            "tw-2026"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady for its weight, helped by the 325 swingweight; heavier hitters may want more mass.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "comfort": {
+          "word": "medium",
+          "basis": "Never harsh at impact, though not plush; vibration is filtered in the layup and the handle.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "control": {
+          "word": "medium",
+          "basis": "Predictable once tuned to the swing; the power and height make depth the hard part, and topspin or a control string keeps the ball in.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2026",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Yonex VCORE 100 8th Gen review",
+          "author": "Tiffani, Jason, Oak, Brittany",
+          "date": "2026-01",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/VC108Greview.html"
+        },
+        {
+          "id": "tennisnerd-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Yonex VCORE 2026 review",
+          "author": "Jonas Eriksson",
+          "date": "2026-01-01",
+          "url": "https://www.tennisnerd.net/gear/racquets/yonex-vcore-2026-review/62233"
+        },
+        {
+          "id": "tw-vc108g",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Yonex VCORE 100 8th Gen",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Yonex_VCORE_100_8th_Gen/descpageRCYONEX-VC108G.html"
+        },
+        {
+          "id": "yonex-vcore-2026",
+          "kind": "article",
+          "publisher": "Yonex",
+          "title": "VCORE: Spin operator",
+          "date": "2026",
+          "url": "https://www.yonex.com/vcore"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pureaero982026",
+    "brand": "Babolat",
+    "model": "Pure Aero 98 2026",
+    "headSizeSqIn": 98,
+    "pattern": {
+      "mains": 16,
+      "crosses": 20
+    },
+    "ra": 66,
+    "profile": {
+      "edition": "The 2026 model, the 9th generation.",
+      "summary": "A 98 with a moderate beam (21/23/22 mm) in graphite, firm at 66 RA, with spin grommets on a 16×20, a frame reshaped to cut drag and flax at 3 and 9 o'clock against vibration. Head-light at 323 g strung, with a 322 swingweight. Heavy topspin and biting slice come with precision on a moderate arc, contact is clean and firm without harshness, and flat drives need spin to land.",
+      "construction": [
+        {
+          "name": "Aeromodular 4",
+          "text": "A reworked core, built-in grommets and a squarer throat, to cut air drag and quicken the swing.",
+          "sources": [
+            "babolat-pa98-2026",
+            "tw-bpa98r",
+            "tennisnerd-2026",
+            "tennisnerd-aero-2026"
+          ]
+        },
+        {
+          "name": "FSI Spin",
+          "text": "A 16×20 with spin grommets at 6 and 12 o'clock and the Woofer system, for more string movement and a longer hold on the ball.",
+          "sources": [
+            "babolat-pa98-2026",
+            "tw-bpa98r"
+          ]
+        },
+        {
+          "name": "NF2 Tech 2.0",
+          "text": "Natural flax fibres laid in one direction at 3 and 9 o'clock on the hoop, to filter vibration before it reaches the hand.",
+          "sources": [
+            "babolat-pa98-2026",
+            "tennisnerd-aero-2026",
+            "tw-bpa98r"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 323,
+        "balancePtsHL": 6,
+        "swingweight": 322,
+        "beamMm": [
+          21,
+          23,
+          22
+        ],
+        "sources": [
+          "tw-2026",
+          "tw-bpa98r",
+          "babolat-pa98-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "neutral",
+          "basis": "Clean, with feedback on touch shots and volleys; a little muted at contact rather than crisp.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026",
+            "tennisnerd-aero-2026"
+          ]
+        },
+        "power": {
+          "word": "medium-high",
+          "basis": "Explosive with a fast swing, balanced by control; strung loose it turns lively.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026",
+            "tennisnerd-aero-2026"
+          ]
+        },
+        "launch": {
+          "word": "medium",
+          "basis": "A moderate arc: topspin dips the ball in, and flat drives without enough spin can sail.",
+          "sources": [
+            "tennisnerd-2026",
+            "tennisnerd-aero-2026",
+            "tw-2026"
+          ]
+        },
+        "spin": {
+          "word": "high",
+          "basis": "Heavy topspin, kick and biting slice from the fast swing and the spin grommets.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Calm in heavy baseline exchanges at 323 g, a little less so on off-centre hits.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "comfort": {
+          "word": "medium",
+          "basis": "Firm, but nothing harsh at contact; the flax filters vibration.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-aero-2026"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Precise with topspin: drives dip in and targets can be narrow; slow or flat swings give less margin.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026",
+            "tennisnerd-aero-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2026",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Babolat Pure Aero 98 2026 review",
+          "author": "Chris, Michelle, Zsofi, Jason",
+          "date": "2026-02",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/BPA98Rreview.html"
+        },
+        {
+          "id": "tennisnerd-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Babolat Pure Aero 98 (2026) review: one of the most fun rackets I've ever played",
+          "author": "Chris Nash",
+          "date": "2026-03-17",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/babolat-pure-aero-98-2026-review-one-of-the-most-fun-racquets-ive-ever-played/64450"
+        },
+        {
+          "id": "tennisnerd-aero-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Pure Aero 2026 review: Pure Aero 98 and Pure Aero 100",
+          "author": "Jonas Eriksson",
+          "date": "2026-11-01",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/babolat-pure-aero-2026-review-pure-aero-98-and-pure-aero-100/70316"
+        },
+        {
+          "id": "tw-bpa98r",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Babolat Pure Aero 98 2026",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Babolat_Pure_Aero_98_2026/descpageRCBAB-BPA98R.html"
+        },
+        {
+          "id": "babolat-pa98-2026",
+          "kind": "article",
+          "publisher": "Babolat",
+          "title": "Pure Aero 98 Gen9",
+          "date": "2026",
+          "url": "https://www.babolat.com/us/pure-aero-98-gen9-unstrung/101567.html"
+        }
+      ]
+    }
   }
 ]

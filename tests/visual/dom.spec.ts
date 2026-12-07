@@ -129,6 +129,24 @@ const SCENARIOS: Scenario[] = [
     name: 'Clash 100 v3, Natural gut',
     steps: [...racquet('clash100v3'), '#btn-gut'],
   },
+  // the VCORE 100 2026 and the Pure Aero 98 2026 (v1.24): the Regna's tensions and less 1 kg,
+  // their own gut ratings
+  {
+    name: 'VCORE 100 2026, Toroline',
+    steps: racquet('vcore1002026'),
+  },
+  {
+    name: 'VCORE 100 2026, Natural gut',
+    steps: [...racquet('vcore1002026'), '#btn-gut'],
+  },
+  {
+    name: 'Pure Aero 98 2026, Toroline',
+    steps: racquet('pureaero982026'),
+  },
+  {
+    name: 'Pure Aero 98 2026, Natural gut',
+    steps: [...racquet('pureaero982026'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

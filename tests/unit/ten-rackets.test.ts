@@ -4,7 +4,8 @@
 // when the UI was made ready for about ten, tested ten: the data's racquets plus placeholders
 // strung as in the Regna, named for the common frames proposed for the data. Each placeholder
 // gave way to its real frame as it came in (v1.13 to v1.18), so the test now runs on the data's
-// ten. The Clash 100 v3's gut setups are left out of its fixture, so one racquet still has none.
+// racquets: twelve since v1.24. The Clash 100 v3's gut setups are left out of its fixture, so one
+// racquet still has none.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { beforeAll, describe, expect, test } from 'vitest';
@@ -21,10 +22,10 @@ import { CHOICE_KEY } from '../../src/ui/prefs';
 import { initSearch, rebuildIndex } from '../../src/ui/search';
 import { renderShell } from '../../src/ui/shell';
 
-/** The data's ten racquets, the Clash 100 v3 without its gut pairings. */
+/** The data's twelve racquets, the Clash 100 v3 without its gut pairings. */
 function withTenRackets(): TennisDb {
   const base = assembleDb();
-  expect(base.racquets).toHaveLength(10);
+  expect(base.racquets).toHaveLength(12);
   return assembleDb({ gutHybrids: base.gutHybrids.filter((g) => g.racquetId !== 'clash100v3') });
 }
 const pairingIn = (db: TennisDb, itemId: string, rid: string) =>
@@ -64,10 +65,11 @@ const menuText = (menu: string): string[] =>
       : `${el.getAttribute('aria-selected') === 'true' ? '✓ ' : '  '}${el.querySelector('.rpick-model')!.textContent} · ${el.querySelector('.rpick-spec')!.textContent}`,
   );
 
-describe('ten racquets from data alone', () => {
-  test('the card menu lists all ten by brand, A–Z, the racquet on screen ticked', () => {
+describe('twelve racquets from data alone', () => {
+  test('the card menu lists all twelve by brand, A–Z, the racquet on screen ticked', () => {
     expect(menuText('card')).toEqual([
       'Babolat',
+      '  Pure Aero 98 2026 · 66 RA · 16×20 · 98 sq in',
       '  Pure Aero 2026 · 66 RA · 16×19 · 100 sq in',
       '  Pure Drive 2025 · 69 RA · 16×19 · 100 sq in',
       'Head',
@@ -81,6 +83,7 @@ describe('ten racquets from data alone', () => {
       '  EZONE 100 2025 · 68 RA · 16×19 · 100 sq in',
       '  Percept 100D · 66 RA · 18×19 · 100 sq in',
       '✓ Regna 100 · 65 RA · 16×19 · 100 sq in',
+      '  VCORE 100 2026 · 65 RA · 16×19 · 100 sq in',
     ]);
     expect($('#selector [data-rpick-current]').textContent).toBe('Regna 100');
   });
@@ -142,10 +145,10 @@ describe('ten racquets from data alone', () => {
     key('ArrowUp');
     expect(list.getAttribute('aria-activedescendant')).toBe('rpick-card-percept');
     key('Home');
-    expect(list.getAttribute('aria-activedescendant')).toBe('rpick-card-pureaero2026');
+    expect(list.getAttribute('aria-activedescendant')).toBe('rpick-card-pureaero982026');
     key('ArrowDown');
     key('Enter');
-    expect($('#selector .sel-racquet').textContent).toBe('Pure Drive 2025');
+    expect($('#selector .sel-racquet').textContent).toBe('Pure Aero 2026');
     expect(document.activeElement).toBe($('#selector [data-rpick-toggle]'));
     showRacquet('regna');
   });
@@ -253,7 +256,7 @@ describe('compare', () => {
 
   test('the modal menu offers every racquet, opens on the one on screen, shows its tensions', () => {
     click('#compare-open');
-    expect($$('[data-rpick="compare"] [role="option"]')).toHaveLength(10);
+    expect($$('[data-rpick="compare"] [role="option"]')).toHaveLength(12);
     expect($('[data-rpick="compare"] [data-rpick-current]').textContent).toBe(
       'Pro Staff 97 Classic',
     );
@@ -279,7 +282,7 @@ describe('search', () => {
   test('lists every racquet, and each string once, opening in the racquet on screen', () => {
     showRacquet('clash100v3');
     const index = rebuildIndex();
-    expect(index.filter((i) => i.type === 'racquet')).toHaveLength(10);
+    expect(index.filter((i) => i.type === 'racquet')).toHaveLength(12);
     const strings = index.filter((i) => i.type === 'string');
     expect(strings).toHaveLength(72);
     expect(strings.every((i) => i.racquet === 'clash100v3')).toBe(true);
