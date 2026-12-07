@@ -443,7 +443,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "24–26"
                   <td class="notes">
-                    "Budget hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the medium-flex 65 RA frame it gives a soft, muted bed with moderate dwell and a launch a little above the frame's medium arc. Hex bite plus snapback in the open 16×19; tension drops sooner. 24–26 kg; single gauge 1.23. Full bed."
+                    "Hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the medium-flex 65 RA frame it gives a soft, muted bed with moderate dwell and a launch a little above the frame's medium arc. Hex bite plus snapback in the open 16×19; tension drops sooner. 24–26 kg; single gauge 1.23. Full bed."
               " "
           <div class="card" style="margin-top: 1rem;">
             " "

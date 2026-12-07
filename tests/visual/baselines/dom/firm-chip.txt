@@ -1427,7 +1427,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Firm hexagonal co-poly at 1.05 kg/mm from recycled polyester, with excellent tension hold. In the medium-flex 65 RA frame it plays firm and direct, with clear feedback and a low ball under the frame's medium launch. Hex bite plus snapback in the open 16×19. 22–24 kg; 1.28 firms the bed. Full bed or mains."
+                    "Firm hexagonal co-poly at 1.05 kg/mm from recycled polyester, with high tension hold. In the medium-flex 65 RA frame it plays firm and direct, with clear feedback and a low ball under the frame's medium launch. Hex bite plus snapback in the open 16×19. 22–24 kg; 1.28 firms the bed. Full bed or mains."
                 <tr data-feel="firm" data-id="restring-zero" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="restring-zero" type="checkbox">
@@ -1941,7 +1941,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–23"
                   <td class="notes">
-                    "Very firm round co-poly at 1.18 kg/mm with exceptional tension hold. In the medium-flex 65 RA frame it makes a very controlled bed: minimal dwell, low power, pace from the swing and a low ball under the medium launch. Snapback spin in the open 16×19. 22–23 kg; 1.25 or 1.30. Full bed, or mains over gut. (Earlier notes gave 1.10 kg/mm.)"
+                    "Very firm round co-poly at 1.18 kg/mm with high tension hold. In the medium-flex 65 RA frame it makes a very controlled bed: minimal dwell, low power, pace from the swing and a low ball under the medium launch. Snapback spin in the open 16×19. 22–23 kg; 1.25 or 1.30. Full bed, or mains over gut. (Earlier notes gave 1.10 kg/mm.)"
                 <tr data-feel="crisp,firm" data-id="luxilon-4g-rough" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="luxilon-4g-rough" type="checkbox">
@@ -2243,7 +2243,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Textured round co-poly at 1.05 kg/mm. In the medium-flex 65 RA frame the bed is firm, with a low launch and clear feedback; the contact is less refined than that of the premium shaped strings. Texture-driven spin on top of snapback in the open 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
+                    "Textured round co-poly at 1.05 kg/mm. In the medium-flex 65 RA frame the bed is firm, with a low launch and clear feedback; the contact is harsher than that of most shaped strings. Texture-driven spin on top of snapback in the open 16×19. 22–24 kg; 1.25 or 1.30. Full bed or mains."
                 <tr data-feel="firm" data-id="tourna-pro-16" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="tourna-pro-16" type="checkbox">
@@ -2290,7 +2290,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "No-frills round co-poly at 0.98 kg/mm, durable and inexpensive. In the medium-flex 65 RA frame it plays firm and flat; the string adds little pace, so depth comes from the frame's pop and the swing. Clear feedback; spin is snapback in the open 16×19. 22–24 kg; single gauge 1.30. Full bed."
+                    "No-frills round co-poly at 0.98 kg/mm, durable. In the medium-flex 65 RA frame it plays firm and flat; the string adds little pace, so depth comes from the frame's pop and the swing. Clear feedback; spin is snapback in the open 16×19. 22–24 kg; single gauge 1.30. Full bed."
               " "
     <div class="legend">
       " "

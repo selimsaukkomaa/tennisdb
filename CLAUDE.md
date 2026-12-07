@@ -26,6 +26,7 @@ These are the owner's rules. Follow them exactly.
   4. tension band and gauge lever;
   5. typical deployment: full bed, mains or crosses.
 - About 50 words. No second person, no verdicts, no ranking, no stroke-specific ranking.
+- No praise and no prices, as in the grip and feel texts below (the owner's call, v1.22).
 - Never change note content without asking. For any content rewrite, show a sample batch of
   about five first.
 - "Racket", never "racquet", in anything the app shows: UI words, notes, copy (the owner's
@@ -145,8 +146,8 @@ scripts/           validate-data, export-schemas, make-icons, vendor-fonts; one-
                    migrate-racquets, migrate-stiffness, migrate-ratings, migrate-specs,
                    derive-stiffness-bands, stiffness-words, derive-stiffness-widths,
                    derive-tag-colours, recheck-stiffness, derive-rating-words,
-                   racket-spelling, regna-ra, revise-notes, revise-grips and revise-feel
-                   with their JSON files) are not meant to run again
+                   racket-spelling, regna-ra, revise-notes, revise-grips, revise-feel and
+                   revise-note-words with their JSON files) are not meant to run again
 tests/             data/, unit/, smoke/ (Vitest); visual/ (Playwright, with baselines/)
 ios/               Capacitor project (SPM)
 legacy/            v0.990 HTML, build_990.py, smoke_v990.js, v0.989/v0.990 changelogs (reference)
@@ -232,7 +233,8 @@ rackets' 267 notes, revised in v1.19, are applied last, each replaced whole by i
 and gut string texts are applied the same way from `scripts/revise-grips.json`, which also
 holds the About boxes and the gut intro it revised; those are undone on the copy before it is
 compared with v0.990's page. v1.21's string and hybrid feel texts (summary and feel line) come
-from `scripts/revise-feel.json` the same way.
+from `scripts/revise-feel.json` the same way, and v1.22's notes without praise or price words
+from `scripts/revise-note-words.json` (the three original rackets' 38, after v1.19's texts).
 
 ## Data validation
 

@@ -593,7 +593,7 @@
                     <span class="tension-side">
                       "Crosses 25"
                   <td class="gut-notes-cell">
-                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and exceptional tension hold, the gut feel and comfort. In the medium-flex 65 RA frame this is a low-powered gut setup: the frame's pop is tempered, the pace comes from the swing and the ball stays low. Spin comes from snapback in the open 16×19. 23/25 kg."
+                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and high tension hold, the gut feel and comfort. In the medium-flex 65 RA frame this is a low-powered gut setup: the frame's pop is tempered, the pace comes from the swing and the ball stays low. Spin comes from snapback in the open 16×19. 23/25 kg."
                 <tr data-config="gut-crosses" data-id="gh-regna-7">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">

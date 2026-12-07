@@ -1058,7 +1058,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "19–22"
                   <td class="notes">
-                    "Budget hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the very flexible, damped 58 RA frame it makes a damped bed with moderate-to-high dwell and a low ball. Hex bite carries the spin where the dense 18×20 pins snapback; the weaker tension hold shows early. 19–22 kg; single gauge 1.23. Full bed."
+                    "Hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the very flexible, damped 58 RA frame it makes a damped bed with moderate-to-high dwell and a low ball. Hex bite carries the spin where the dense 18×20 pins snapback; the weaker tension hold shows early. 19–22 kg; single gauge 1.23. Full bed."
                 <tr data-feel="soft,plush" data-id="toroline-truffle-x" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-truffle-x" type="checkbox">

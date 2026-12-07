@@ -585,7 +585,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="gut-notes-cell">
-                    "4G mains over thin Wilson 17 gut crosses: very firm, round mains with exceptional tension hold, plus the gut's elastic recovery. In the firm, crisp 66 RA frame, itself low-powered, the mains keep the power low and the ball flat; the gut adds comfort, not pace. Spin is snapback, restricted in the dense 18×19. A long-lasting setup. 21/23 kg."
+                    "4G mains over thin Wilson 17 gut crosses: very firm, round mains with high tension hold, plus the gut's elastic recovery. In the firm, crisp 66 RA frame, itself low-powered, the mains keep the power low and the ball flat; the gut adds comfort, not pace. Spin is snapback, restricted in the dense 18×19. A long-lasting setup. 21/23 kg."
         " "
     <div class="legend">
       " "

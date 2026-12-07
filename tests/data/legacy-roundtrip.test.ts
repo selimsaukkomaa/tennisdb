@@ -26,7 +26,9 @@
 // v1.20 revises 46 fields of 28 grips and the two gut string descriptions the same way
 // (scripts/revise-grips.ts), and the three grip About boxes and the gut intro, which are undone
 // on the copy before it meets v0.990's. v1.21 revises 24 feel texts of 19 strings and 3 hybrids
-// the same way (scripts/revise-feel.ts).
+// the same way (scripts/revise-feel.ts). v1.22 takes praise and price words out of 122 notes
+// (scripts/revise-note-words.ts); the 38 on the three original rackets are applied here, after
+// v1.19's texts, and the other 84 are set aside with their rackets.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
@@ -43,6 +45,7 @@ import { RACKET_ABOUT_EDITS, RACKET_GRIP_EDITS } from '../../scripts/racket-spel
 import { REGNA_RA } from '../../scripts/regna-ra';
 import { REVISED_FEEL } from '../../scripts/revise-feel';
 import { REVISED_GRIPS } from '../../scripts/revise-grips';
+import { REVISED_NOTE_WORDS } from '../../scripts/revise-note-words';
 import { REVISED_NOTES } from '../../scripts/revise-notes';
 import { STIFFNESS_WORD_EDITS } from '../../scripts/stiffness-words';
 import { NEW_BAR_SENTENCE, OLD_BAR_SENTENCE } from '../../scripts/derive-stiffness-widths';
@@ -296,6 +299,26 @@ const expected = (): unknown => {
     }
   }
   expect(feelFields).toBe(24);
+  // v1.22: praise and price words out of the notes (scripts/revise-note-words.ts), each note
+  // replaced whole after v1.19's text. The three original rackets' 33 pairing notes and 5 gut
+  // notes; the seven newer rackets' are set aside with them.
+  let wordNotes = 0;
+  for (const racquet of ['regna', 'percept', 'headpt630']) {
+    for (const [id, { from, to }] of Object.entries(REVISED_NOTE_WORDS.pairings[racquet]!)) {
+      const holder = items.find((x) => x.id === id)!.perRacquet[racquet]!;
+      expect(holder.note).toBe(from);
+      holder.note = to;
+      wordNotes++;
+    }
+  }
+  for (const g of gutNotes) {
+    const change = REVISED_NOTE_WORDS.gut[g.id];
+    if (!change) continue;
+    expect(g.notes).toBe(change.from);
+    g.notes = change.to;
+    wordNotes++;
+  }
+  expect(wordNotes).toBe(38);
   return db;
 };
 

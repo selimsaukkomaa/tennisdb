@@ -6,6 +6,116 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.22 — Praise and price words out of the notes
+
+**Date:** 2026-12-07
+**Base:** v1.21 (the string feel texts revised)
+**Status:** content release. The pairing and gut notes lose the praise and price words the feel
+texts lost in v1.21, held to the same rules: no praise, popularity or reputation, no players or
+pros, no rankings the app can't back, no dated words or prices. Only the flagged phrase changes;
+the rest of each note, and every tension, rating and other field, stays. The owner's calls:
+- a sweep of the notes, as its own release (2026-12-07);
+- a sample of six approved, for all 111 notes the first sweep found (2026-12-07);
+- 11 more notes a wider sweep found, added (2026-12-07): "Add them, 122";
+- the screens approved (2026-12-07).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## Notes
+
+- **122 notes, each changed in one phrase:** 110 pairing notes (11 strings on each of the ten
+  rackets) and 12 gut notes, from 7,132 words to 7,034.
+
+  | Phrase | Becomes | Notes | Where |
+  |---|---|---:|---|
+  | exceptional tension hold | high tension hold | 30 | Tour M8, 4G; 4G mains over gut (one gut setup per racket) |
+  | excellent tension hold | high tension hold | 20 | Hyper-G Round, Vivo |
+  | Premium multifilament, Soft premium multifilament | Multifilament, Soft multifilament | 20 | Vanquish Multi, Tour Super 850 Multi |
+  | less refined than that of (the) premium shaped strings | harsher than that of most shaped strings | 10 | Big Hitter Blue Rough |
+  | Budget hex co-poly, Budget pentagonal co-poly | Hex co-poly, Pentagonal co-poly | 20 | Super Toro, Poly Tour Drive |
+  | As a budget cross | As a cross | 10 | Pro Tour |
+  | durable and inexpensive | durable | 10 | Pro 16 |
+  | , a lower-cost gut than VS Touch | (cut) | 1 | Pro Tour 630, O-Toro Tour mains over Wilson 17 gut |
+  | : an economical gut setup | (cut) | 1 | Pro Tour 630, Caviar mains over gut |
+
+- **Big Hitter Blue Rough** is the one note where more than the word changes: dropping
+  "premium" alone would leave a claim about all shaped strings. Its comfort bar, 45, is lower
+  than 32 of the 36 shaped strings', so the note now says "harsher than that of most shaped
+  strings".
+- **"High tension hold"** matches the feel texts since v1.21 (4G "high tension maintenance",
+  Vivo "a high tension hold"). The app has no tension-hold rating to rank against.
+- **Left as they are:**
+  - **Trade-offs:** "at the cost of gut life", "costs little spin", "at some cost to control".
+  - **Who a string is aimed at,** as in the feel texts.
+  - **"Good pocketing", "good dwell", "good energy"** (5 notes): an amount, not praise.
+  - **"Less refined contact"** (Revolution, Wasabi Pro): a feel, not praise.
+  - **Comparisons the data backs:**
+    - Element "soft for a Luxilon": 0.85 kg/mm, the joint softest Luxilon figure.
+    - "The softest of these gut setups" (eight rackets): the only one of the seven that pairs
+      gut with a string under 1.00 kg/mm (ALU Power Soft, 0.85).
+    - "The least plush" (eight rackets): the lowest comfort bar of the seven.
+
+## How it is applied
+
+- **`scripts/revise-note-words.ts`**, a one-off kept for provenance, writes the notes in
+  `scripts/revise-note-words.json` into `pairings.json` and `gutHybrids.json`. Each entry holds
+  the whole new note and the one it replaces. The script asserts ten rackets with 11 notes each
+  (110), 12 gut notes, and that every note still reads its old text, so a second run stops at
+  its first note.
+- **The round trip** applies the three original rackets' 38 (33 pairing, 5 gut), asserted, after
+  v1.19's texts; the seven newer rackets' 84 are set aside with them.
+
+## Baselines updated
+
+Shown on 2026-12-07 (the Regna 100's changed rows brand by brand, and the Pro Tour 630 gut table
+before and after), then `--update-snapshots=all`:
+
+- **Pixel views, 1 (desktop and phone):** the Pro Tour 630's gut table, shorter by a line where
+  two notes lost their clauses. Seven images differed only below the per-pixel threshold and
+  were restored.
+- **DOM scenarios, 35:** 43 lines, each an old note replaced by its new one: the Toroline and
+  Natural gut pages of the seven newer rackets, the first load, the Percept's Yonex tab and the
+  scenarios that pass through them. No scenario gains or loses a line.
+
+---
+
+## Data corrections
+
+None. Blue Rough's comparison is reworded to what its comfort bar backs; it wasn't contradicted.
+
+## Flags left open
+
+Unchanged from v1.21.
+
+## Verification
+
+`npm run check` passes: 388 Vitest tests (the round trip extended; none added), and the browser
+suite, 93 passed and 41 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  revised notes and texts, and the seven added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the new notes at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.21 | v1.22 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 710,299 | 709,290 | −1,009 |
+| gzip | 104,723 | 104,629 | −94 bytes |
+
+Shorter notes: 98 words fewer across the 122.
+
+## Still open
+
+Unchanged from v1.21, except:
+
+- **Praise words in the notes:** done, with the price words a wider sweep found.
+
+---
+
 # v1.21 — The string feel texts revised
 
 **Date:** 2026-12-07

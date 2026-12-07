@@ -438,7 +438,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="gut-notes-cell">
-                    "Caviar hex mains over gut crosses. In the very flexible, damped 58 RA frame the gut crosses add the power the frame lacks, and the hex mains keep a low launch: a controlled, med-firm bed. Hex bite carries the spin in the dense 18×20; crosses move less than mains, so the gut lasts: an economical gut setup. 21/23 kg."
+                    "Caviar hex mains over gut crosses. In the very flexible, damped 58 RA frame the gut crosses add the power the frame lacks, and the hex mains keep a low launch: a controlled, med-firm bed. Hex bite carries the spin in the dense 18×20; crosses move less than mains, so the gut lasts. 21/23 kg."
                 <tr data-config="gut-crosses" data-id="gh-pt630-5">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -487,7 +487,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="gut-notes-cell">
-                    "4G mains over gut crosses: very firm, round mains with exceptional tension hold, plus the gut's elastic recovery. In the very flexible, damped 58 RA frame the flex softens the very firm mains, and the gut crosses add the dwell a dense bed otherwise lacks: a stable, low-powered setup. With round mains, spin in the dense 18×20 is limited. 20/22 kg."
+                    "4G mains over gut crosses: very firm, round mains with high tension hold, plus the gut's elastic recovery. In the very flexible, damped 58 RA frame the flex softens the very firm mains, and the gut crosses add the dwell a dense bed otherwise lacks: a stable, low-powered setup. With round mains, spin in the dense 18×20 is limited. 20/22 kg."
                 <tr data-config="gut-crosses" data-id="gh-pt630-6">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -585,7 +585,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="gut-notes-cell">
-                    "O-Toro Tour hex mains over thin Wilson 17 gut crosses, a lower-cost gut than VS Touch. In the very flexible, damped 58 RA frame the firm mains keep the launch low, and the thin gut adds elasticity. Hex bite carries the spin in the dense 18×20; both strings age slowly. 20/22 kg."
+                    "O-Toro Tour hex mains over thin Wilson 17 gut crosses. In the very flexible, damped 58 RA frame the firm mains keep the launch low, and the thin gut adds elasticity. Hex bite carries the spin in the dense 18×20; both strings age slowly. 20/22 kg."
         " "
     <div class="legend">
       " "

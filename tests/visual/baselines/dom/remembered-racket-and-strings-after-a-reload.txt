@@ -729,7 +729,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Round Hyper-G at 0.95 kg/mm: lower launch, less bite, more penetration and excellent tension hold. In the firm, crisp 66 RA frame the bed is firm and damped; the dense 18×19 limits snapback, so full-bed spin is modest and the flight very low and flat. 22–24 kg; gauges 1.15–1.30. Full bed, or crosses under square mains, letting them slide."
+                    "Round Hyper-G at 0.95 kg/mm: lower launch, less bite, more penetration and high tension hold. In the firm, crisp 66 RA frame the bed is firm and damped; the dense 18×19 limits snapback, so full-bed spin is modest and the flight very low and flat. 22–24 kg; gauges 1.15–1.30. Full bed, or crosses under square mains, letting them slide."
                 <tr data-feel="crisp,soft" data-id="solinco-barb-wire" data-shape="twisted" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="solinco-barb-wire" type="checkbox">
@@ -884,7 +884,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Premium multifilament at 0.55–0.65 kg/mm. As a full bed in the firm, crisp 66 RA frame it brings high power and launch, a little tamed by the dense 18×19, though control and tension hold drop. 23–25 kg; gauges 1.20–1.30. As crosses under square poly mains it adds comfort and a little power, and notches."
+                    "Multifilament at 0.55–0.65 kg/mm. As a full bed in the firm, crisp 66 RA frame it brings high power and launch, a little tamed by the dense 18×19, though control and tension hold drop. 23–25 kg; gauges 1.20–1.30. As crosses under square poly mains it adds comfort and a little power, and notches."
               " "
           <div class="footer">
             " "

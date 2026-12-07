@@ -536,7 +536,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="gut-notes-cell">
-                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and exceptional tension hold, the gut feel and comfort. In the flexible 60 RA frame this is a low-powered gut setup: the pace comes from the swing, the high launch comes down, and the bed stays solid and comfortable. Spin comes from snapback in the open 16×19. 22/24 kg."
+                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and high tension hold, the gut feel and comfort. In the flexible 60 RA frame this is a low-powered gut setup: the pace comes from the swing, the high launch comes down, and the bed stays solid and comfortable. Spin comes from snapback in the open 16×19. 22/24 kg."
                 <tr data-config="gut-crosses" data-id="gh-speedmp2026-7">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">

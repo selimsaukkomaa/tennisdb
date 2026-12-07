@@ -536,7 +536,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="gut-notes-cell">
-                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and exceptional tension hold, the gut feel and comfort. In the very flexible, damped 54 RA frame this is a low-powered gut setup: the pace comes from the swing and the high launch comes down, on a soft, quiet bed. Spin comes from snapback in the open 16×19. 21/23 kg."
+                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and high tension hold, the gut feel and comfort. In the very flexible, damped 54 RA frame this is a low-powered gut setup: the pace comes from the swing and the high launch comes down, on a soft, quiet bed. Spin comes from snapback in the open 16×19. 21/23 kg."
                 <tr data-config="gut-crosses" data-id="gh-clash100v3-7">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
