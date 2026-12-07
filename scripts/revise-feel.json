@@ -1,0 +1,146 @@
+{
+  "strings": {
+    "toroline-wasabi": {
+      "feelExpand": {
+        "from": "Unusually comfortable for a string with angular cross-section.",
+        "to": "Comfortable for a string with an angular cross-section."
+      }
+    },
+    "toroline-super-toro": {
+      "feelSummary": {
+        "from": "Softer hex, entry-level",
+        "to": "Softer, simpler hex"
+      },
+      "feelExpand": {
+        "from": "Budget hex co-poly with a softer formula and a simpler construction than the O-Toro family.",
+        "to": "Hex co-poly with a softer formula and a simpler construction than the O-Toro family."
+      }
+    },
+    "toroline-truffle-x": {
+      "feelExpand": {
+        "from": "Advanced polymer material with exceptionally low stiffness.",
+        "to": "PEEK polymer with very low stiffness."
+      }
+    },
+    "solinco-confidential": {
+      "feelExpand": {
+        "from": "Predictable response with excellent directional accuracy.",
+        "to": "Predictable response with accurate directional control."
+      }
+    },
+    "yonex-poly-tour-strike": {
+      "feelExpand": {
+        "from": "Round co-poly with a penetrating response and the best tension hold in the Yonex range.",
+        "to": "Round co-poly with a penetrating response and a strong tension hold."
+      }
+    },
+    "yonex-poly-tour-pro": {
+      "feelExpand": {
+        "from": "Reliable dwell time on the ball for consistent shotmaking.",
+        "to": "Steady dwell time on the ball and a predictable response."
+      }
+    },
+    "yonex-poly-tour-drive": {
+      "feelExpand": {
+        "from": "Medium-soft pentagonal co-poly with clear feedback, sold at an entry-level price.",
+        "to": "Medium-soft pentagonal co-poly with clear feedback."
+      }
+    },
+    "restring-vivo": {
+      "feelExpand": {
+        "from": "Firm hexagonal co-poly with clear feedback; 100/100 tension maintenance on Racketpedia.",
+        "to": "Firm hexagonal co-poly with clear feedback and a high tension hold."
+      }
+    },
+    "restring-sync": {
+      "feelExpand": {
+        "from": "Excellent feedback for shot placement with a controlled feel.",
+        "to": "Clear feedback for shot placement with a controlled feel."
+      }
+    },
+    "luxilon-alu-power": {
+      "feelExpand": {
+        "from": "Aluminum-coated polyester. The benchmark control-oriented co-poly — the ATP standard for two decades. Smooth response, exceptional consistency.",
+        "to": "Aluminum-coated polyester. A control-oriented co-poly with a smooth, consistent response."
+      }
+    },
+    "luxilon-4g": {
+      "feelExpand": {
+        "from": "Stiffer than ALU Power with exceptional tension maintenance — the longest-lasting playability of any Luxilon. For pros who want the firmest possible reference response.",
+        "to": "Stiffer than ALU Power, with high tension maintenance and a firm, direct response."
+      }
+    },
+    "luxilon-4g-rough": {
+      "feelExpand": {
+        "from": "4G with surface texture for spin. Same exceptional tension maintenance, with significantly more grip on the ball.",
+        "to": "4G with surface texture for spin. The same tension maintenance, with significantly more grip on the ball."
+      }
+    },
+    "luxilon-element": {
+      "feelExpand": {
+        "from": "IRIS-fiber co-poly. The most comfort-oriented Luxilon mainline string — designed for players who want poly control without the bite.",
+        "to": "IRIS-fiber co-poly oriented to comfort, designed for players who want poly control without the bite."
+      }
+    },
+    "luxilon-eco-power": {
+      "feelExpand": {
+        "from": "Bio-sourced polyester (~60% renewable feedstock). Similar playability to ALU Power Soft in a more sustainable construction. Marketed as a bridge between performance and environmental responsibility.",
+        "to": "Bio-sourced polyester (~60% renewable feedstock), with playability similar to ALU Power Soft."
+      }
+    },
+    "tourna-big-hitter-black-7": {
+      "feelExpand": {
+        "from": "Heptagonal (7-sided) co-poly. The most distinctive spin profile in the Tourna line — sharper edges than typical pentagonals. A favorite among NCAA and lower-tour pros.",
+        "to": "Heptagonal (7-sided) co-poly with sharper edges than typical pentagonals."
+      }
+    },
+    "tourna-big-hitter-blue-rough": {
+      "feelExpand": {
+        "from": "Textured polyester aimed at competitive juniors and college players. A blue alternative to ALU Power Rough at a friendlier price point.",
+        "to": "Textured polyester aimed at competitive juniors and college players. A blue alternative to ALU Power Rough."
+      }
+    },
+    "tourna-pro-16": {
+      "feelExpand": {
+        "from": "No-frills round co-poly. Tournament-grade durability at an entry-level price. Workhorse string for high-school and club players.",
+        "to": "No-frills round co-poly built for durability. Aimed at high-school and club players."
+      }
+    },
+    "tourna-quasi-gut-armor": {
+      "feelExpand": {
+        "from": "Multifilament with armored coating for durability. Aimed at recreational players who want gut-like comfort without the cost or maintenance.",
+        "to": "Multifilament with an armored coating for durability. Aimed at recreational players who want gut-like comfort without natural gut's upkeep."
+      }
+    },
+    "tourna-pro-tour": {
+      "feelExpand": {
+        "from": "Nylon synthetic gut with wrap construction — very soft, beginner-oriented; occasionally used as a budget cross.",
+        "to": "Nylon synthetic gut with wrap construction — very soft, beginner-oriented; occasionally used as a cross."
+      }
+    }
+  },
+  "hybrids": {
+    "toroline-k-pop-spin": {
+      "feelExpand": {
+        "from": "Pentagonal mains with the highest string-to-ball friction over hex crosses with the lowest string-to-string friction.",
+        "to": "Pentagonal mains with high string-to-ball friction over hex crosses with low string-to-string friction."
+      }
+    },
+    "toroline-101": {
+      "feelExpand": {
+        "from": "Good spin generation with a softer, more forgiving response.",
+        "to": "Spin generation with a softer, more forgiving response."
+      }
+    },
+    "toroline-wasabi-pro": {
+      "feelSummary": {
+        "from": "Pure spin machine",
+        "to": "Square bite, slick snapback"
+      },
+      "feelExpand": {
+        "from": "Square Wasabi mains for maximum edge bite over slick round Wasabi X crosses for maximum snapback.",
+        "to": "Square Wasabi mains for edge bite over slick round Wasabi X crosses for snapback."
+      }
+    }
+  }
+}

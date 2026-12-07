@@ -25,7 +25,8 @@
 // pairing notes and 21 gut notes, each replaced whole by its declared text, applied last.
 // v1.20 revises 46 fields of 28 grips and the two gut string descriptions the same way
 // (scripts/revise-grips.ts), and the three grip About boxes and the gut intro, which are undone
-// on the copy before it meets v0.990's.
+// on the copy before it meets v0.990's. v1.21 revises 24 feel texts of 19 strings and 3 hybrids
+// the same way (scripts/revise-feel.ts).
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
@@ -40,6 +41,7 @@ import { specHtml } from '../../src/ui/tables';
 import { GRIP_TAG_CHANGES } from '../../scripts/derive-tag-colours';
 import { RACKET_ABOUT_EDITS, RACKET_GRIP_EDITS } from '../../scripts/racket-spelling';
 import { REGNA_RA } from '../../scripts/regna-ra';
+import { REVISED_FEEL } from '../../scripts/revise-feel';
 import { REVISED_GRIPS } from '../../scripts/revise-grips';
 import { REVISED_NOTES } from '../../scripts/revise-notes';
 import { STIFFNESS_WORD_EDITS } from '../../scripts/stiffness-words';
@@ -277,6 +279,23 @@ const expected = (): unknown => {
     expect(g.description).toBe(from);
     g.description = to;
   }
+  // v1.21: 24 feel texts of 19 strings and 3 hybrids, each replaced whole (scripts/revise-feel.ts),
+  // after v1.2's stiffness words in two of them (Poly Tour Strike, Poly Tour Drive).
+  type V0990Feel = { id: string; feelSummary: string; feelExpand: string };
+  let feelFields = 0;
+  for (const kind of ['strings', 'hybrids'] as const) {
+    const rows = (db as unknown as Record<typeof kind, V0990Feel[]>)[kind];
+    for (const [id, fields] of Object.entries(REVISED_FEEL[kind])) {
+      const row = rows.find((x) => x.id === id)!;
+      for (const [field, { from, to }] of Object.entries(fields)) {
+        const f = field as 'feelSummary' | 'feelExpand';
+        expect(row[f]).toBe(from);
+        row[f] = to;
+        feelFields++;
+      }
+    }
+  }
+  expect(feelFields).toBe(24);
   return db;
 };
 

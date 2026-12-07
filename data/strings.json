@@ -454,7 +454,7 @@
       "Moderate"
     ],
     "feelSummary": "Soft for a shaped string",
-    "feelExpand": "Unusually comfortable for a string with angular cross-section.",
+    "feelExpand": "Comfortable for a string with an angular cross-section.",
     "id": "toroline-wasabi",
     "brand": "toroline"
   },
@@ -636,8 +636,8 @@
     "feelTags": [
       "Soft"
     ],
-    "feelSummary": "Softer hex, entry-level",
-    "feelExpand": "Budget hex co-poly with a softer formula and a simpler construction than the O-Toro family.",
+    "feelSummary": "Softer, simpler hex",
+    "feelExpand": "Hex co-poly with a softer formula and a simpler construction than the O-Toro family.",
     "id": "toroline-super-toro",
     "brand": "toroline"
   },
@@ -678,7 +678,7 @@
       "Plush"
     ],
     "feelSummary": "Ultra-soft PEEK polymer",
-    "feelExpand": "Advanced polymer material with exceptionally low stiffness.",
+    "feelExpand": "PEEK polymer with very low stiffness.",
     "id": "toroline-truffle-x",
     "brand": "toroline"
   },
@@ -798,7 +798,7 @@
       "Crisp"
     ],
     "feelSummary": "Controlled, precise",
-    "feelExpand": "Predictable response with excellent directional accuracy.",
+    "feelExpand": "Predictable response with accurate directional control.",
     "id": "solinco-confidential",
     "brand": "solinco"
   },
@@ -1379,7 +1379,7 @@
       "Crisp"
     ],
     "feelSummary": "Controlled, precise",
-    "feelExpand": "Round co-poly with a penetrating response and the best tension hold in the Yonex range.",
+    "feelExpand": "Round co-poly with a penetrating response and a strong tension hold.",
     "id": "yonex-poly-tour-strike",
     "brand": "yonex"
   },
@@ -1426,7 +1426,7 @@
       "Moderate"
     ],
     "feelSummary": "Pocketing, predictable",
-    "feelExpand": "Reliable dwell time on the ball for consistent shotmaking.",
+    "feelExpand": "Steady dwell time on the ball and a predictable response.",
     "id": "yonex-poly-tour-pro",
     "brand": "yonex"
   },
@@ -1528,7 +1528,7 @@
       "Crisp"
     ],
     "feelSummary": "Pentagonal, medium-soft",
-    "feelExpand": "Medium-soft pentagonal co-poly with clear feedback, sold at an entry-level price.",
+    "feelExpand": "Medium-soft pentagonal co-poly with clear feedback.",
     "id": "yonex-poly-tour-drive",
     "brand": "yonex"
   },
@@ -1766,7 +1766,7 @@
       "Firm"
     ],
     "feelSummary": "Firm hex, holds tension",
-    "feelExpand": "Firm hexagonal co-poly with clear feedback; 100/100 tension maintenance on Racketpedia.",
+    "feelExpand": "Firm hexagonal co-poly with clear feedback and a high tension hold.",
     "id": "restring-vivo",
     "brand": "restring"
   },
@@ -1812,7 +1812,7 @@
       "Smooth"
     ],
     "feelSummary": "Smooth, precise",
-    "feelExpand": "Excellent feedback for shot placement with a controlled feel.",
+    "feelExpand": "Clear feedback for shot placement with a controlled feel.",
     "id": "restring-sync",
     "brand": "restring"
   },
@@ -2375,7 +2375,7 @@
       "Firm"
     ],
     "feelSummary": "Predictable, firm, round",
-    "feelExpand": "Aluminum-coated polyester. The benchmark control-oriented co-poly — the ATP standard for two decades. Smooth response, exceptional consistency.",
+    "feelExpand": "Aluminum-coated polyester. A control-oriented co-poly with a smooth, consistent response.",
     "id": "luxilon-alu-power",
     "brand": "luxilon"
   },
@@ -2601,7 +2601,7 @@
       "Crisp"
     ],
     "feelSummary": "Direct, lockdown control",
-    "feelExpand": "Stiffer than ALU Power with exceptional tension maintenance — the longest-lasting playability of any Luxilon. For pros who want the firmest possible reference response.",
+    "feelExpand": "Stiffer than ALU Power, with high tension maintenance and a firm, direct response.",
     "id": "luxilon-4g",
     "brand": "luxilon"
   },
@@ -2647,7 +2647,7 @@
       "Crisp"
     ],
     "feelSummary": "Lockdown with bite",
-    "feelExpand": "4G with surface texture for spin. Same exceptional tension maintenance, with significantly more grip on the ball.",
+    "feelExpand": "4G with surface texture for spin. The same tension maintenance, with significantly more grip on the ball.",
     "id": "luxilon-4g-rough",
     "brand": "luxilon"
   },
@@ -2735,7 +2735,7 @@
       "Moderate"
     ],
     "feelSummary": "Plush, controlled",
-    "feelExpand": "IRIS-fiber co-poly. The most comfort-oriented Luxilon mainline string — designed for players who want poly control without the bite.",
+    "feelExpand": "IRIS-fiber co-poly oriented to comfort, designed for players who want poly control without the bite.",
     "id": "luxilon-element",
     "brand": "luxilon"
   },
@@ -2867,7 +2867,7 @@
       "Crisp"
     ],
     "feelSummary": "Bio-based, medium-firm",
-    "feelExpand": "Bio-sourced polyester (~60% renewable feedstock). Similar playability to ALU Power Soft in a more sustainable construction. Marketed as a bridge between performance and environmental responsibility.",
+    "feelExpand": "Bio-sourced polyester (~60% renewable feedstock), with playability similar to ALU Power Soft.",
     "id": "luxilon-eco-power",
     "brand": "luxilon"
   },
@@ -2915,7 +2915,7 @@
       "Firm"
     ],
     "feelSummary": "Sharp, shaped, spinny",
-    "feelExpand": "Heptagonal (7-sided) co-poly. The most distinctive spin profile in the Tourna line — sharper edges than typical pentagonals. A favorite among NCAA and lower-tour pros.",
+    "feelExpand": "Heptagonal (7-sided) co-poly with sharper edges than typical pentagonals.",
     "id": "tourna-big-hitter-black-7",
     "brand": "tourna"
   },
@@ -2953,7 +2953,7 @@
       "Firm"
     ],
     "feelSummary": "Textured, firm",
-    "feelExpand": "Textured polyester aimed at competitive juniors and college players. A blue alternative to ALU Power Rough at a friendlier price point.",
+    "feelExpand": "Textured polyester aimed at competitive juniors and college players. A blue alternative to ALU Power Rough.",
     "id": "tourna-big-hitter-blue-rough",
     "brand": "tourna"
   },
@@ -3027,7 +3027,7 @@
       "Firm"
     ],
     "feelSummary": "Basic, predictable",
-    "feelExpand": "No-frills round co-poly. Tournament-grade durability at an entry-level price. Workhorse string for high-school and club players.",
+    "feelExpand": "No-frills round co-poly built for durability. Aimed at high-school and club players.",
     "id": "tourna-pro-16",
     "brand": "tourna"
   },
@@ -3065,7 +3065,7 @@
       "Plush"
     ],
     "feelSummary": "Plush, gut-like",
-    "feelExpand": "Multifilament with armored coating for durability. Aimed at recreational players who want gut-like comfort without the cost or maintenance.",
+    "feelExpand": "Multifilament with an armored coating for durability. Aimed at recreational players who want gut-like comfort without natural gut's upkeep.",
     "id": "tourna-quasi-gut-armor",
     "brand": "tourna"
   },
@@ -3103,7 +3103,7 @@
       "Soft"
     ],
     "feelSummary": "Soft synthetic",
-    "feelExpand": "Nylon synthetic gut with wrap construction — very soft, beginner-oriented; occasionally used as a budget cross.",
+    "feelExpand": "Nylon synthetic gut with wrap construction — very soft, beginner-oriented; occasionally used as a cross.",
     "id": "tourna-pro-tour",
     "brand": "tourna"
   }

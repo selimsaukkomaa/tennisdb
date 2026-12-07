@@ -6,6 +6,124 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.21 — The string feel texts revised
+
+**Date:** 2026-12-07
+**Base:** v1.20 (grip texts and the gut intro revised)
+**Status:** content release. The summary and feel line under each string and hybrid are held to
+the rules v1.20 set for the grip texts: no praise, popularity or reputation, no players or pros,
+no rankings the app can't back, no dated words or prices. Who a string is aimed at, and
+comparisons the app's data backs, stay. No rating, tag or other field changes. The owner's
+calls:
+- the feel texts next, from the open to-dos (2026-12-07);
+- a sample of five approved (2026-12-07);
+- all 24 approved as drafted (2026-12-07), then the screens.
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## Feel texts
+
+- **24 fields of 19 strings and 3 hybrids, each replaced whole:** 22 feel lines and 2 summaries,
+  from 336 words to 261. The other 53 strings and 7 hybrids have nothing to change.
+- **Taken out:**
+  - **Praise:** unusually, exceptional (ALU Power, 4G, 4G Rough), exceptionally (Truffle X now
+    "very low stiffness", its band), excellent (Confidential, Sync), reliable (Poly Tour Pro),
+    "the benchmark control-oriented co-poly" (ALU Power), "Good spin generation" (101), "Pure
+    spin machine" (Wasabi Pro's summary, now "Square bite, slick snapback"), and its "maximum
+    edge bite" and "maximum snapback".
+  - **Popularity, reputation and marketing:** "the ATP standard for two decades" (ALU Power),
+    "Tournament-grade durability" and "Workhorse string" (Pro 16), "Marketed as a bridge between
+    performance and environmental responsibility" and "a more sustainable construction" (Eco
+    Power), "The most distinctive spin profile in the Tourna line" (Big Hitter Black 7).
+  - **Players and pros:** "For pros who want the firmest possible reference response" (4G), "A
+    favorite among NCAA and lower-tour pros" (Big Hitter Black 7).
+  - **Rankings the app can't back:** Poly Tour Strike's "the best tension hold in the Yonex
+    range" (now "a strong tension hold"), 4G's "the longest-lasting playability of any Luxilon",
+    K-Pop Spin's "the highest string-to-ball friction" and "the lowest string-to-string
+    friction" (now high and low), and Element's "The most comfort-oriented Luxilon mainline
+    string": its comfort bar, 78, ties M2 Pro's. It now reads "oriented to comfort".
+  - **A review site's score:** Vivo's "100/100 tension maintenance on Racketpedia", now "a high
+    tension hold" (the frame-profile rule: no shown text quotes a review site's score).
+  - **Prices:** "Budget" and "entry-level" (Super Toro's summary and feel line, now "Softer,
+    simpler hex"), "sold at an entry-level price" (Poly Tour Drive), "at an entry-level price"
+    (Pro 16), "at a friendlier price point" (Big Hitter Blue Rough), "without the cost" (Quasi-Gut
+    Armor, now "without natural gut's upkeep"), "a budget cross" (Pro Tour).
+- **Kept:** construction, shape and material; who a string is aimed at (Element, Big Hitter
+  Blue Rough, Pro 16, Quasi-Gut Armor, Pro Tour); and comparisons the app's data backs: Poly
+  Tour Air the softest Yonex poly (0.72 kg/mm), Poly Tour Force more powerful than average (68
+  against 52.9), Game Changer's above-average spin (92 against 74.5), Tour M8 between Alpha
+  (0.90) and Tour Sniper (1.05), 4G stiffer than ALU Power (1.18 against 1.05), Wasabi soft for
+  a shaped string (comfort 72 against the shaped strings' 62). ALU Power Rough keeps "Same 1.05
+  kg/mm" as ALU Power: the figure is disputed (`stiffness.disputed`) but the table shows it.
+
+## How it is applied
+
+- **`scripts/revise-feel.ts`**, a one-off kept for provenance, writes the texts in
+  `scripts/revise-feel.json` into `strings.json` and `hybrids.json`. Each entry holds the new
+  text and the one it replaces. The script asserts 19 strings, 3 hybrids and 24 fields, and
+  that every field still reads its old text, so a second run stops at its first field.
+- **The round trip** applies the 24 texts to v0.990's data (asserted), after v1.2's stiffness
+  words, which two of them carry (Poly Tour Strike, Poly Tour Drive).
+
+## Baselines updated
+
+Shown at phone width on 2026-12-07, brand by brand (the feel line shows on phone cards and in
+the compare window; the desktop table shows the summary), then `--update-snapshots=all`:
+
+- **Pixel views:** none; no view's screenshot shows a changed text. Six images differed only
+  below the per-pixel threshold and were restored.
+- **DOM scenarios, 22:** 42 lines, each an old text replaced by its new one, all of them the two
+  summaries (Super Toro, Wasabi Pro) in the Toroline table at desktop size: the first load, the
+  seven newer rackets' Toroline pages, the compare, filter, chip, racket-menu and search
+  scenarios that pass through it. No scenario gains or loses a line. The 22 feel lines are in no
+  baseline (the desktop table doesn't render them); the round trip and the screens checked
+  them.
+
+---
+
+## Data corrections
+
+None. The one ranking the bars didn't back (Element's comfort, tied with M2 Pro) is dropped and
+listed above, as v1.19 did, not given a correction line.
+
+## Flags left open
+
+Unchanged from v1.20.
+
+## Verification
+
+`npm run check` passes: 388 Vitest tests (the round trip extended; none added), and the browser
+suite, 93 passed and 41 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  revised notes and texts, and the seven added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the new texts at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.20 | v1.21 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 710,906 | 710,299 | −607 |
+| gzip | 105,026 | 104,723 | −303 bytes |
+
+Shorter texts: the changed fields from 336 words to 261.
+
+## Still open
+
+Unchanged from v1.20, except:
+
+- **The string feel texts:** done.
+- **New: praise words in the notes.** 70 of the 820 pairing notes and 10 of the 70 gut notes,
+  across all ten rackets, still carry "exceptional tension hold" (Tour M8, 4G, and the 4G mains
+  over gut), "excellent tension hold" (Hyper-G Round, Vivo) or "Premium multifilament" (Vanquish
+  Multi, Tour Super 850 Multi, Big Hitter Blue Rough). The feel texts above them no longer do.
+  The notes rule bans verdicts; whether "no praise" extends to the notes is the owner's call.
+
+---
+
 # v1.20 — Grip texts and the gut intro revised
 
 **Date:** 2026-12-04

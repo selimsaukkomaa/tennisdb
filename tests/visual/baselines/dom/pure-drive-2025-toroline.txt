@@ -943,7 +943,7 @@
                     <span class="tag tag-soft">
                       "Soft"
                     <br>
-                    "Softer hex, entry-level"
+                    "Softer, simpler hex"
                   <td class="bar-cell">
                     <span class="bar-label">
                       "High"
@@ -1400,7 +1400,7 @@
                     <span class="tag tag-round">
                       "Bite"
                     <br>
-                    "Pure spin machine"
+                    "Square bite, slick snapback"
                   <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     <span class="tension-side">
                       "Mains 23 /"

@@ -55,7 +55,7 @@
       "Lively"
     ],
     "feelSummary": "Ball dives into court",
-    "feelExpand": "Pentagonal mains with the highest string-to-ball friction over hex crosses with the lowest string-to-string friction.",
+    "feelExpand": "Pentagonal mains with high string-to-ball friction over hex crosses with low string-to-string friction.",
     "id": "toroline-k-pop-spin",
     "brand": "toroline"
   },
@@ -145,7 +145,7 @@
       "Lively"
     ],
     "feelSummary": "Spin + comfort",
-    "feelExpand": "Good spin generation with a softer, more forgiving response.",
+    "feelExpand": "Spin generation with a softer, more forgiving response.",
     "id": "toroline-101",
     "brand": "toroline"
   },
@@ -204,8 +204,8 @@
       "Aggressive",
       "Bite"
     ],
-    "feelSummary": "Pure spin machine",
-    "feelExpand": "Square Wasabi mains for maximum edge bite over slick round Wasabi X crosses for maximum snapback.",
+    "feelSummary": "Square bite, slick snapback",
+    "feelExpand": "Square Wasabi mains for edge bite over slick round Wasabi X crosses for snapback.",
     "id": "toroline-wasabi-pro",
     "brand": "toroline"
   },

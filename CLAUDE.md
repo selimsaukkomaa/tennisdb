@@ -39,6 +39,8 @@ The grip texts (summary, feel line, notes), the grip About boxes, the Natural gu
 gut string cards follow the same rules (the owner's call, v1.20): no praise, popularity or
 reputation, no players or pros, no rankings the app can't back, no dated words or prices; the
 gut cards' price field stays. Comparisons within the app stay where the rating bars back them.
+The string and hybrid feel texts (summary and feel line) follow them too (the owner's call,
+v1.21); who a string is aimed at stays, and so do comparisons its stiffness or ratings back.
 
 ### Content (frame profiles)
 
@@ -143,8 +145,8 @@ scripts/           validate-data, export-schemas, make-icons, vendor-fonts; one-
                    migrate-racquets, migrate-stiffness, migrate-ratings, migrate-specs,
                    derive-stiffness-bands, stiffness-words, derive-stiffness-widths,
                    derive-tag-colours, recheck-stiffness, derive-rating-words,
-                   racket-spelling, regna-ra, revise-notes and revise-grips with their
-                   JSON files) are not meant to run again
+                   racket-spelling, regna-ra, revise-notes, revise-grips and revise-feel
+                   with their JSON files) are not meant to run again
 tests/             data/, unit/, smoke/ (Vitest); visual/ (Playwright, with baselines/)
 ios/               Capacitor project (SPM)
 legacy/            v0.990 HTML, build_990.py, smoke_v990.js, v0.989/v0.990 changelogs (reference)
@@ -229,7 +231,8 @@ rackets' 267 notes, revised in v1.19, are applied last, each replaced whole by i
 `scripts/revise-notes.json`, so a later edit to one of them still fails the test. v1.20's grip
 and gut string texts are applied the same way from `scripts/revise-grips.json`, which also
 holds the About boxes and the gut intro it revised; those are undone on the copy before it is
-compared with v0.990's page.
+compared with v0.990's page. v1.21's string and hybrid feel texts (summary and feel line) come
+from `scripts/revise-feel.json` the same way.
 
 ## Data validation
 

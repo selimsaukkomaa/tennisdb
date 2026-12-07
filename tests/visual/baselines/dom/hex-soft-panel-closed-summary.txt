@@ -424,7 +424,7 @@
                     <span class="tag tag-soft">
                       "Soft"
                     <br>
-                    "Softer hex, entry-level"
+                    "Softer, simpler hex"
                   <td class="bar-cell">
                     <span class="bar-label">
                       "High"
