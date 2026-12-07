@@ -6,6 +6,108 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.23 — A rule against praise and price words
+
+**Date:** 2026-12-07
+**Base:** v1.22 (praise and price words out of the notes)
+**Status:** validator release. v1.20–v1.22 took praise, popularity, players, dated words and
+prices out of every text by hand; a new rule, `praise-price`, now fails the build if one comes
+back. One spec line changes to pass it. The owner's calls:
+- the rule next, from the open to-dos (2026-12-07);
+- Pro Tour Leather's spec line edited rather than exempted (2026-12-07): "Edit to 'Calf
+  leather'".
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The rule
+
+- **`praise-price`** (`PRAISE_PRICE_LANGUAGE` in `src/core/validate.ts`) checks every string in
+  `data/` and `content/`, whole words only, case aside:
+  - **praise:** exceptional, excellent, outstanding, superior, superb, impressive, remarkable,
+    premium, benchmark, elite, reliable, best, finest, greatest, standout, unmatched,
+    unrivalled, unbeatable, incredible, amazing, gold standard, top-tier, high-end, world-class;
+  - **popularity and reputation:** legendary, iconic, famous, renowned, reputation, popular,
+    best-selling, favourite, beloved, staple, go-to, "world's", "most copied";
+  - **players and pros:** pros, professional, ATP, WTA, NCAA, and eleven players' names;
+  - **dated words:** recently, newest, latest, anniversary;
+  - **prices:** budget, inexpensive, cheap, affordable, economical, low-cost, lower-cost,
+    pricey, expensive, bargain, priced, pricing, and a currency sign before a figure.
+- **Skipped:** the gut cards' price field (the owner's call, v1.20), and the frame sources'
+  titles and addresses, which are the sources' own words and never shown.
+- **Left out of the list on purpose:**
+  - "cost": a trade-off ("costs precision", "at the cost of gut life");
+  - "flagship" and "standard": the makers' names for their lines, kept in v1.20;
+  - "price": "control is the price of the power" (the Pure Drive 2025's profile);
+  - "widely": "widely stocked" and "Less widely stocked than Fairway" (two grip notes) speak of
+    availability.
+- **The rating words** "Excellent", "Outstanding" and "Elite" are in the list: the bars show
+  them, and no text repeats them.
+- The validator runs in Node only (`npm run validate`, the tests and the Vite plugin); its
+  lookbehind pattern is not in the app's bundle, so iOS 15's Safari never parses it.
+
+## Data change
+
+- **Pro Tour Leather's spec line,** "Replacement grip · Made in USA · Premium calf leather",
+  now ends "Calf leather". It was the one hit in the data. The round trip declares it.
+
+## Tests
+
+- **Seven mutation tests** fire the rule: a pairing note, a gut note, a feel line, a grip spec,
+  an About box, a gut card's description (a price in euros) and a frame profile's trait line (a
+  player's name).
+- **One more test** checks what the rule leaves alone: a trade-off "costs", the price field and
+  a source title.
+
+## Baselines updated
+
+- **Pixel views:** none. Six images differed only below the per-pixel threshold and were
+  restored.
+- **DOM scenarios, 3:** "Premium calf leather" becomes "Calf leather" in Tourna's grips sorted
+  by tackiness, grip search and search jumping to a grip.
+
+---
+
+## Data corrections
+
+None.
+
+## Flags left open
+
+Unchanged from v1.22.
+
+## Verification
+
+`npm run check` passes: 396 Vitest tests (8 added), and the browser suite, 93 passed and 41
+skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  revised notes and texts, and the seven added rackets set aside.
+- **iOS:** not rebuilt for this release; the app took v1.22 the same day. The spec line reaches
+  it at the next `npm run build:ios`.
+
+## File size
+
+| | v1.22 | v1.23 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 709,290 | 709,282 | −8 |
+| gzip | 104,629 | 104,619 | −10 bytes |
+
+The rule adds nothing to the page; "Premium " is the 8 bytes.
+
+## Still open
+
+Unchanged from v1.22, except:
+
+- **iOS rebuild:** done for v1.22 (2026-12-07), in the Simulator; the owner's phone takes it
+  from Xcode.
+- **New: 4G mains over gut, comfort.** On every racket this gut setup has the highest comfort
+  bar of the seven (95 on the Regna 100) under a "Very Firm" feel label. A rating to check, not
+  a wording.
+
+---
+
 # v1.22 — Praise and price words out of the notes
 
 **Date:** 2026-12-07

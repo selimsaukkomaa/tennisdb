@@ -42,6 +42,9 @@ reputation, no players or pros, no rankings the app can't back, no dated words o
 gut cards' price field stays. Comparisons within the app stay where the rating bars back them.
 The string and hybrid feel texts (summary and feel line) follow them too (the owner's call,
 v1.21); who a string is aimed at stays, and so do comparisons its stiffness or ratings back.
+Since v1.23 the `praise-price` rule holds these words out of every shown text in `data/` and
+`content/` (`PRAISE_PRICE_LANGUAGE` in `src/core/validate.ts`); a word it misses or catches
+wrongly is discussed, like any rule.
 
 ### Content (frame profiles)
 
@@ -247,7 +250,9 @@ neutral text, notes present for every racquet, Crisp chip ⇔ Crisp tag, every f
 grip type ⇔ chip, CSS for every tag colour, a filter-header colour for every grip brand,
 bar-backed claims (Mega Tac, Tourna Grip Original), hybrid side labels that name their
 string's band, id and reference integrity, no "Connected" vocabulary, no "racquet" in any
-text of `data/` or `content/` (web addresses aside), no tag or entity anywhere in `data/`, and
+text of `data/` or `content/` (web addresses aside), no praise, popularity, players, dated
+words or prices in it either (since v1.23; the gut cards' price field and the frame sources
+aside), no tag or entity anywhere in `data/`, and
 since v1.12 the frame profiles: one for every racket, every source cited and every citation
 listed, every trait backed by a review or players' reports, a summary of 35–70 words. Some of v0.990's rules hold by construction instead: the stiffness band
 comes from the figure, Firm/Soft from the band (`src/core/stiffness.ts`), a tag's colour from

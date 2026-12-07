@@ -31,6 +31,24 @@ export const GRIP_VERDICT_LANGUAGE =
 /** Grip About boxes (v0.990 smoke suite). */
 export const ABOUT_VERDICT_LANGUAGE = /\byour?\b|\bstrong\b|prefer/i;
 
+/**
+ * Praise, popularity and reputation, players and pros, dated words and prices: kept out of the
+ * notes, the feel and grip texts and the copy since v1.20–v1.22 (the owner's calls), held by the
+ * praise-price rule since v1.23. Whole words only; a price is a currency sign before a figure.
+ * Left out on purpose: "cost" (a trade-off, "costs precision"), "flagship" and "standard" (the
+ * makers' names for their lines), "price" ("control is the price of the power").
+ */
+export const PRAISE_PRICE_LANGUAGE =
+  /(?<![\w-])(?:exceptional(?:ly)?|excellent|outstanding|superior|superb|impressive|remarkable|premium|benchmark|legendary|iconic|famous|renowned|reputation|popular(?:ity)?|best-selling|favou?rites?|world-class|world's|unmatched|unrivall?ed|unbeatable|incredible|amazing|gold standard|top-tier|high-end|elite|reliable|best|finest|greatest|standout|beloved|staple|go-to|most copied|recently|newest|latest|anniversary|budget|inexpensive|cheap(?:er|est)?|affordable|economical|low-cost|lower-cost|pricey|expensive|bargain|priced|pricing|pros|professionals?|ATP|WTA|NCAA|Federer|Djokovic|Nadal|Alcaraz|Sinner|Wawrinka|Tiafoe|Shapovalov|Murray|Sampras|Agassi)(?![\w-])|[€$£]\s?\d/i;
+
+/** Every string in the data or copy, with its path. */
+function* textsOf(v: unknown, path: PropertyKey[] = []): Generator<[PropertyKey[], string]> {
+  if (typeof v === 'string') yield [path, v];
+  else if (v && typeof v === 'object')
+    for (const [k, x] of Object.entries(v))
+      yield* textsOf(x, [...path, Array.isArray(v) ? Number(k) : k]);
+}
+
 /** A tag or a character entity, which plain text never holds. A bare "&" is text. */
 export const MARKUP = /<[a-zA-Z/!]|&(#\d+|#x[0-9a-fA-F]+|[a-zA-Z][a-zA-Z0-9]*);/;
 
@@ -402,17 +420,31 @@ export function validateData(db: TennisDb, copy: Copy, css: string): Issue[] {
   // (racquetId, byRacquet) and keep the old spelling, and so do the frame sources' web
   // addresses (since v1.12, the owner's call): a source shows its title as the link text, never
   // the address.
-  const spelling = (v: unknown, path: PropertyKey[], where: (p: PropertyKey[]) => string): void => {
-    if (typeof v === 'string') {
-      if (/racquet/i.test(v) && path.at(-1) !== 'url')
-        fail('racket', where(path), '"racquet" in text; the app says "racket"');
-    } else if (v && typeof v === 'object') {
-      for (const [k, x] of Object.entries(v))
-        spelling(x, [...path, Array.isArray(v) ? Number(k) : k], where);
-    }
-  };
-  spelling(db, [], (p) => describePath(db, p));
-  spelling(copy, [], (p) => ['copy', ...p].join('.'));
+  const shown: [PropertyKey[], string, string][] = [
+    ...[...textsOf(db)].map(([p, t]): [PropertyKey[], string, string] => [
+      p,
+      t,
+      describePath(db, p),
+    ]),
+    ...[...textsOf(copy)].map(([p, t]): [PropertyKey[], string, string] => [
+      p,
+      t,
+      ['copy', ...p].join('.'),
+    ]),
+  ];
+  for (const [path, text, where] of shown) {
+    if (/racquet/i.test(text) && path.at(-1) !== 'url')
+      fail('racket', where, '"racquet" in text; the app says "racket"');
+  }
+
+  // ---- no praise, popularity, players, dated words or prices in anything a reader sees (since
+  // v1.23). The gut cards' price field stays (the owner's call, v1.20); the frame sources'
+  // titles and addresses are the sources' own words and are never shown.
+  for (const [path, text, where] of shown) {
+    if (path.at(-1) === 'url' || path.at(-1) === 'priceNote' || path.includes('sources')) continue;
+    const m = PRAISE_PRICE_LANGUAGE.exec(text);
+    if (m) fail('praise-price', where, `"${m[0]}": no praise, players, dates or prices in text`);
+  }
 
   // ---- retired in v0.989 (a topPick key or "square-textured" now fails the schemas)
   if (/[Cc]onnected/.test(JSON.stringify(db)))

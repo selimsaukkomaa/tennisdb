@@ -530,7 +530,7 @@
                   <br>
                   "Made in USA"
                   <br>
-                  "Premium calf leather"
+                  "Calf leather"
               <td>
                 <span class="tag tag-crisp">
                   "Firm"

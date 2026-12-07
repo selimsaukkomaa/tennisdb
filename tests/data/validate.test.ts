@@ -76,6 +76,13 @@ describe('each rule fires on broken data', () => {
     ['copy-refs', (_db, copy) => (copy.brandFooters.toroline!.byRacquet = { nope: '<p>x</p>' })],
     ['copy-refs', (_db, copy) => (copy.gripAbout.wilson = 'About Wilson')],
     ['retired', (db) => (str(db, 'toroline-caviar').feelSummary = 'Connected, direct')],
+    ['praise-price', (db) => (pairing(db, 'toroline-caviar', 'regna').note += ' Exceptional tension hold.')],
+    ['praise-price', (db) => (gutOf(db, 'percept').notes += ' An economical gut setup.')],
+    ['praise-price', (db) => (str(db, 'toroline-caviar').feelExpand += ' Popular with pros.')],
+    ['praise-price', (db) => (grip(db, 'Pro Tour Leather').specs[2]!.text = 'Premium calf leather')],
+    ['praise-price', (_db, copy) => (copy.gripAbout.yonex += ' Recently rebranded.')],
+    ['praise-price', (db) => (db.gutStrings[0]!.description += ' About €45 a set.')],
+    ['praise-price', (db) => (profile(db, 'regna').traits.feel!.basis += ' As Federer found.')],
     ['racket', (db) => (pairing(db, 'toroline-caviar', 'regna').note += ' Racquet-head speed matters.')],
     ['racket', (db) => (grip(db, 'Tac').notes += ' Fits any racquet.')],
     ['racket', (_db, copy) => (copy.gripAbout.kimony += ' Racquet sports.')],
@@ -93,6 +100,15 @@ describe('each rule fires on broken data', () => {
     ['profile-summary', (db) => (profile(db, 'regna').summary += ' ' + profile(db, 'regna').summary)],
   ])('%s', (rule, mutate) => {
     expect(rulesAfter(mutate)).toContain(rule);
+  });
+
+  test('praise-price leaves trade-offs, the price field and the sources alone', () => {
+    const rules = rulesAfter((db) => {
+      pairing(db, 'toroline-caviar', 'regna').note += ' Late contact costs precision.';
+      db.gutStrings[0]!.priceNote = '~€99/set';
+      profile(db, 'regna').sources[0]!.title = 'The best frame of the year: a review';
+    });
+    expect(rules).not.toContain('praise-price');
   });
 
   test('tag-css', () => {

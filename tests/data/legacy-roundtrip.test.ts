@@ -28,7 +28,8 @@
 // on the copy before it meets v0.990's. v1.21 revises 24 feel texts of 19 strings and 3 hybrids
 // the same way (scripts/revise-feel.ts). v1.22 takes praise and price words out of 122 notes
 // (scripts/revise-note-words.ts); the 38 on the three original rackets are applied here, after
-// v1.19's texts, and the other 84 are set aside with their rackets.
+// v1.19's texts, and the other 84 are set aside with their rackets. v1.23 drops "Premium" from
+// Pro Tour Leather's spec line, the one word the new praise-price rule found.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
@@ -319,6 +320,11 @@ const expected = (): unknown => {
     wordNotes++;
   }
   expect(wordNotes).toBe(38);
+  // v1.23: Pro Tour Leather's spec line, "Premium calf leather", without its praise word.
+  type V0990Specs = { id: string; specs: string[] };
+  const leather = (grips as unknown as V0990Specs[]).find((g) => g.id === 'tourna-pro-tour-leather')!;
+  expect(leather.specs.indexOf('Premium calf leather')).toBe(2);
+  leather.specs[2] = 'Calf leather';
   return db;
 };
 
