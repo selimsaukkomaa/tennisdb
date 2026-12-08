@@ -7,11 +7,17 @@ import { fileIssues, loadFromDisk } from '../../scripts/validate-data';
 
 const base = loadFromDisk();
 
+/**
+ * The year the mutations are checked in, so they don't change with the clock: frames turn vintage
+ * as the years pass (profile-reviews). The current data is checked in the current year.
+ */
+const YEAR = 2026;
+
 function rulesAfter(mutate: (db: TennisDb, copy: Copy) => void, css = base.css): string[] {
   const db = structuredClone(base.db);
   const copy = structuredClone(base.copy);
   mutate(db, copy);
-  return [...new Set(validateData(db, copy, css).map((i) => i.rule))];
+  return [...new Set(validateData(db, copy, css, YEAR).map((i) => i.rule))];
 }
 
 const str = (db: TennisDb, id: string) => db.strings.find((s) => s.id === id)!;
@@ -98,6 +104,11 @@ describe('each rule fires on broken data', () => {
     ['profile-evidence', (db) => (profile(db, 'regna').traits.power!.sources = ['tennisnerd-2021', 'tennisnavi-2020'])],
     ['profile-summary', (db) => (profile(db, 'regna').summary = 'Thin-beam 100, light and head-light.')],
     ['profile-summary', (db) => (profile(db, 'regna').summary += ' ' + profile(db, 'regna').summary)],
+    // since v1.26: five reviewers, one per publisher and author, or one for a vintage frame
+    ['profile-reviews', (db) => (profile(db, 'percept').sources.find((s) => s.id === 'tenncom-2024')!.kind = 'article')],
+    ['profile-reviews', (db) => (profile(db, 'pureaero982026').sources.find((s) => s.id === 'tennisnerd-aero-2026')!.author = 'Chris Nash')],
+    ['profile-reviews', (db) => (profile(db, 'headpt630').released = 2017)],
+    ['profile-reviews', (db) => profile(db, 'headpt630').sources.forEach((s) => s.kind === 'review' && (s.kind = 'players'))],
   ])('%s', (rule, mutate) => {
     expect(rulesAfter(mutate)).toContain(rule);
   });
@@ -109,6 +120,21 @@ describe('each rule fires on broken data', () => {
       profile(db, 'regna').sources[0]!.title = 'The best frame of the year: a review';
     });
     expect(rules).not.toContain('praise-price');
+  });
+
+  test('a frame turns vintage ten years after its year, and keeps the reviews it has', () => {
+    const db = structuredClone(base.db);
+    const p = profile(db, 'percept');
+    p.sources.find((s) => s.id === 'tenncom-2024')!.kind = 'article';
+    const rules = (year: number) =>
+      validateData(db, base.copy, base.css, year).map((i) => `${i.rule} ${i.where}`);
+    expect(p.released).toBe(2023);
+    expect(rules(2032)).toEqual(['profile-reviews percept']);
+    expect(rules(2033)).toEqual([]);
+    // the Pro Tour 630 (1994) was not vintage in 2003
+    expect(validateData(base.db, base.copy, base.css, 2003).map((i) => i.where)).toEqual([
+      'headpt630',
+    ]);
   });
 
   test('tag-css', () => {
@@ -185,6 +211,7 @@ describe('the schemas catch a bad shape, and nothing else runs until it is fixed
     ['a spec written as text', 'racquets.percept.profile.specs.strungWeightG', (db) => (loose(profile(db, 'percept').specs).strungWeightG = '320 g')],
     ['a beam with four widths', 'racquets.percept.profile.specs.beamMm', (db) => (profile(db, 'percept').specs.beamMm = [23, 23, 23, 23])],
     ['a profile without its edition', 'racquets.regna.profile.edition', (db) => delete loose(profile(db, 'regna')).edition],
+    ['a profile year that is not a whole year', 'racquets.regna.profile.released', (db) => (profile(db, 'regna').released = 2019.5)],
   ])('%s', (_name, where, mutate) => {
     const issues = schemaAfter(mutate);
     expect(issues.length).toBeGreaterThan(0);

@@ -147,6 +147,24 @@ const SCENARIOS: Scenario[] = [
     name: 'Pure Aero 98 2026, Natural gut',
     steps: [...racquet('pureaero982026'), '#btn-gut'],
   },
+  // the Radical MP 2025 and the Gravity Tour 2025 (v1.26): the Regna's tensions and less 1 kg,
+  // their own gut ratings
+  {
+    name: 'Radical MP 2025, Toroline',
+    steps: racquet('radicalmp2025'),
+  },
+  {
+    name: 'Radical MP 2025, Natural gut',
+    steps: [...racquet('radicalmp2025'), '#btn-gut'],
+  },
+  {
+    name: 'Gravity Tour 2025, Toroline',
+    steps: racquet('gravitytour2025'),
+  },
+  {
+    name: 'Gravity Tour 2025, Natural gut',
+    steps: [...racquet('gravitytour2025'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

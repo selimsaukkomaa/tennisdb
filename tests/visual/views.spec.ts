@@ -62,6 +62,9 @@ const VIEWS: View[] = [
   // less 1 kg.
   { name: 'VCORE 100 2026', clicks: racquet('vcore1002026') },
   { name: 'Pure Aero 98 2026', clicks: racquet('pureaero982026') },
+  // The tenth and eleventh (v1.26): a third Head at the Regna's tensions, and a fourth less 1 kg.
+  { name: 'Radical MP 2025', clicks: racquet('radicalmp2025') },
+  { name: 'Gravity Tour 2025', clicks: racquet('gravitytour2025') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

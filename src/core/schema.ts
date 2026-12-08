@@ -143,6 +143,11 @@ export const FrameProfileSchema = z
   .strictObject({
     /** Which generation or edition of the model the profile describes. */
     edition: Text,
+    /**
+     * The frame's year: its model year, or for a new design on an older frame, that frame's
+     * year. Ten years on, the frame counts as vintage (frame.ts, validate.ts: profile-reviews).
+     */
+    released: z.int().min(1950).max(2100),
     /** About 50 words, neutral (validate.ts: profile-summary, neutral-text). */
     summary: Text,
     construction: z.array(z.strictObject({ name: Text, text: Text, sources: Cites })).min(1),

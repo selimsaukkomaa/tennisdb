@@ -162,6 +162,11 @@
           "type": "string",
           "minLength": 1
         },
+        "released": {
+          "type": "integer",
+          "minimum": 1950,
+          "maximum": 2100
+        },
         "summary": {
           "type": "string",
           "minLength": 1
@@ -505,6 +510,7 @@
       },
       "required": [
         "edition",
+        "released",
         "summary",
         "construction",
         "specs",

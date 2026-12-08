@@ -122,6 +122,13 @@
             <div aria-labelledby="rpick-card-g1" class="rpick-group" role="group">
               <div class="rpick-brand" id="rpick-card-g1">
                 "Head"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="gravitytour2025" id="rpick-card-gravitytour2025" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "Gravity Tour 2025"
+                <span class="rpick-spec">
+                  "59 RA · 16×19 · 98 sq in"
               <div aria-selected="false" class="rpick-option" data-rpick-value="headpt630" id="rpick-card-headpt630" role="option">
                 <span aria-hidden="true" class="rpick-check">
                   "✓"
@@ -129,6 +136,13 @@
                   "Pro Tour 630"
                 <span class="rpick-spec">
                   "58 RA · 18×20 · 98 sq in"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="radicalmp2025" id="rpick-card-radicalmp2025" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "Radical MP 2025"
+                <span class="rpick-spec">
+                  "66 RA · 16×19 · 98 sq in"
               <div aria-selected="false" class="rpick-option" data-rpick-value="speedmp2026" id="rpick-card-speedmp2026" role="option">
                 <span aria-hidden="true" class="rpick-check">
                   "✓"

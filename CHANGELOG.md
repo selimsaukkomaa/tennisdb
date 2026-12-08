@@ -6,6 +6,259 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.26 — A rule for the reviews, the Radical MP 2025 and the Gravity Tour 2025
+
+**Date:** 2026-12-08
+**Base:** v1.25 (five reviews per frame, three traits re-read)
+**Status:** data release. The validators now hold the five reviews per profile, with an exception
+for vintage frames, and each profile carries the frame's year. Two more of the nine rackets join,
+both Head 98s: the Radical MP 2025 and the Gravity Tour 2025, each with its frame profile, a
+pairing for each of the 82 strings and hybrids, and seven gut setups. The app now has fourteen
+rackets. The owner's calls:
+- the five-review rule for every racket from here on, held by a validator (2026-12-08);
+- a blanket exception for vintage frames, ten or more years since the frame was released, in
+  place of the Pro Tour 630's own exception (2026-12-08);
+- both profiles approved on five reviews each, the Radical's stability "medium" (2026-12-07);
+- the notes approved after a sample of five for each racket, then all 178 with the screens
+  (2026-12-08);
+- the Head Radical Ti Midplus, a vintage frame, before the Prince Tour 98; Gosen strings after
+  this batch of rackets (2026-12-08).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The review rule
+
+- **`profile-reviews`** (`src/core/validate.ts`): a profile needs five hands-on reviewers among
+  its sources. A reviewer is counted once per publisher and author, so one reviewer's second
+  piece on the same frame doesn't add one, while the Pure Aero 98's two Tennisnerd reviews, by
+  two authors, count as two. Articles and players' reports don't count.
+- **Vintage frames** (`src/core/frame.ts`, `REVIEWS` and `isVintage`): a frame released ten or
+  more years ago needs one review. `validateData` takes the year it checks in, today's by
+  default, so a frame turns vintage without a data change: the Percept 100D, from 2023, would in
+  2033.
+- **`released`** (`src/core/schema.ts`): each profile's year, a whole year after `edition`. It
+  is the model year, or for a new design on an older frame, that frame's year.
+  `scripts/frame-years.ts` (a one-off, kept for provenance) dated the twelve frames already in
+  the data, and asserts each year is in the profile's edition or construction texts:
+  - the Regna 100, 2019;
+  - the Percept 100D and the Pro Staff 97 Classic, 2023;
+  - the Pro Tour 630, 1994;
+  - the rest, their model year (2025 or 2026).
+- **Today:** the Pro Tour 630 is the one vintage frame, at four reviews. The thirteen others have
+  five each, the Regna six. Every frame passes.
+- **`schemas/`** regenerated with the new field.
+- **CLAUDE.md** records the rule and the exception: vintage frames may rest on vintage-racket
+  channels and single players' reviews, and keep the reviews that exist (at least one); the
+  changelog says so. The Regna 100 alone of the newer frames may rest on personal blogs.
+
+## The rackets
+
+- **In `racquets.json`:** `radicalmp2025`, Head Radical MP 2025, 98 sq in, 16×19, 66 RA; and
+  `gravitytour2025`, Head Gravity Tour 2025, 98 sq in, 16×19, 59 RA (Tennis Warehouse's lab
+  figures). They come last in the file, so a first visit still opens on the Regna 100. The menu
+  lists four Head frames: the Gravity Tour 2025, the Pro Tour 630, the Radical MP 2025 and the
+  Speed MP 2026.
+- **Which frames:** the Radical MP 2025 is the second Radical with an auxetic layup; the Gravity
+  Tour 2025 is the first Gravity Tour with a 98 sq in head and a 16×19.
+- **The Radical's profile:** five hands-on reviews (Tennis Warehouse, seven testers; Tennis.com;
+  Tennisnerd; Tennis Express, a written playtest; Rackets & Runners, a video), and Tennis
+  Warehouse's product page for construction and specs only. Specs: 318 g strung, 4 pts HL,
+  swingweight 323, beam 20/23/21 mm. Construction: Auxetic 2 (in the yoke and at the end of the
+  handle), Graphene Inside and a variable beam.
+- **The Gravity Tour's profile:** five hands-on reviews (Tennis Warehouse, six testers;
+  Tennis.com; Tennisnerd; Tennis Express, a written playtest; Rackets & Runners, a video), and
+  two articles for construction and specs only: Tennis Warehouse's product page and Tennisnerd's
+  launch article. Specs: 323 g strung, 4 pts HL, swingweight 328, a constant 22 mm box beam.
+  Construction: the teardrop head, the box beam, Auxetic 2, a half-cap headguard and Graphene
+  Inside.
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Radical MP 2025 | neutral | low-medium | medium | medium | medium | medium | high | 6 |
+| Gravity Tour 2025 | damped | medium | high | high | medium | high | high | 7 |
+
+- **The closest calls**, each flagged below: the Radical's feel and stability; the Gravity's power
+  and control, which moved from medium-high and medium once all five reviews were read.
+
+## Tensions
+
+- **The rule:** both frames have a 98 sq in head and a 16×19, a density term of −0.24 against
+  the Regna's 100. The Radical's 66 RA adds +0.14: −0.09, so 0, and it takes the Regna's
+  tensions as they are; it would stay 0 for any RA from 64 to 70. The Gravity's 59 RA adds
+  −0.86: −1.09, so −1, the Regna's less 1 kg; it would stay −1 for any RA from 57 to 63.
+- **The cap:** both are rated 48–57 lb, read as 22–26 kg. The highest tensions after the shift
+  are 26 and 25, so nothing is capped: all 178 items (164 pairings, 14 gut setups) take the
+  Regna's tensions, or the Regna's less 1 kg. Ranges keep their width; splits and prestretch
+  move down whole.
+- **The minimum** floors nothing (the owner's call, 2026-12-01). The notes give the bands and
+  don't mention it.
+  - **Radical MP 2025:** 1 of 89 starts below 22 kg: Grapplesnake Soldier (21–23), by 1.
+  - **Gravity Tour 2025:** 42 of 89 start below 22 kg: 34 ranges and 8 splits, 41 by 1 kg and
+    Grapplesnake Soldier (20–22) by 2.
+  - None is wholly below.
+
+## Notes
+
+- **164 pairings and 14 gut notes**, written to the note order with each profile as step 2: the
+  Radical's 47–63 words, median 60; the Gravity's 51–63, median 61. A sample of five for each
+  was approved first, then all 178.
+- **The texts:** as for the rackets before them, the band is stated in kilograms, a disputed
+  stiffness gets no figure, and no reviewer or player is named.
+  - **The Radical** is "firm" and control-first at 66 RA: quick contact, the auxetic yoke
+    smoothing off-centre hits, a moderate, fairly flat arc, and pace the frame holds back that
+    soft strings supply. Its notes name the 98's 16×19.
+  - **The Gravity Tour** is "flexible" and plush at 59 RA: a deep pocket and muted feedback, a
+    high arc that firm strings bring down and soft ones lift further, pace from a full swing.
+    Its notes name the teardrop head's open 16×19.
+
+## Natural gut
+
+- **The Regna's seven setups** for each frame, at the Regna's tensions and at the Regna's less
+  1 kg, with new notes.
+- **Ratings set for each frame** from its profile against the Regna's, one step per rating for
+  all seven setups:
+  - **Radical MP 2025:** power minus 4 (low-medium against medium-high, the Pro Staff's and the
+    Blade's word and step); spin minus 1 (both medium, but the 98 head spaces the strings a
+    little closer, as on the Blade 98); comfort minus 2 (medium against high, firm but never
+    harsh with the auxetic yoke and handle, as the Pro Staff and the VCORE); gut protection 0
+    (a little firmer at 66 RA, and the 98's closer spacing moves the mains a little less: the
+    two offset each other). Six rating words differ from the Regna's: power on setup 1 (Very
+    High to High) and on setups 5 and 7 (Med-High to Medium), spin on setups 1 and 6 (Med-High
+    to Medium), and comfort on setup 6 (Outstanding to Excellent).
+  - **Gravity Tour 2025:** power minus 2 (medium against medium-high, one word down); spin plus
+    2 (high, the 98 head holding it below the Clash 100's plus 3, as the Pure Aero 98); comfort
+    plus 2 (both high, on a flexible, plush 59 RA frame: between the Blade's plus 1 at 61 RA and
+    the Clash's plus 3 at 54 RA); gut protection minus 1 (the long dwell and the open pattern
+    wear the gut more; the soft bed and the 98's closer spacing take most of it back). One
+    rating word differs: setup 7's power, Med-High to Medium.
+- **The feel labels** are the Regna's on both frames: they describe the setup.
+
+## Tests
+
+- **The review rule** (`tests/data/validate.test.ts`), pinned to 2026 so the tests don't move
+  with the clock:
+  - four mutations that break `profile-reviews`: a review turned into an article, the Pure Aero
+    98's two Tennisnerd reviews given one author, the Pro Tour 630 dated 2017, and the 630's
+    reviews turned into players' reports;
+  - a frame turns vintage ten years after its year: the Percept 100D with four reviews fails in
+    2032 and passes in 2033, and checked in 2003 the Pro Tour 630 alone fails;
+  - a schema mutation: a year that isn't a whole number.
+- **The round trip** sets both new rackets aside as well (`ADDED_RACQUETS`: each racket, 82
+  pairings and 7 gut setups).
+- **Ten rackets** (the file keeps its name): the test runs on the data's fourteen. The menu lists
+  the Gravity Tour 2025 first and the Radical MP 2025 third under Head, with their specs.
+- **Counts:** fourteen rackets in the menu, the compare menu and search, four Heads in
+  `racquetGroups`, 98 gut setups.
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-08, then `--update-snapshots=all`:
+
+- **New:** two pixel views, "Radical MP 2025" and "Gravity Tour 2025" (at both sizes), and four
+  DOM scenarios, each racket with Toroline and with Natural gut. That makes 29 views and 48
+  scenarios.
+- **Changed:**
+  - the racket menu, which gains the Gravity Tour and the Radical under Head: the "racket menu
+    open" view at both sizes and its DOM scenario (two options);
+  - three phone views, where the pointer rests after the menu pick: the menu is two options
+    longer, so it now rests over a different chip and shows that chip's hover. On the Pure Drive
+    2025 it moves from Natural gut to Solinco (439 pixels), on the Pure Aero 2026 from
+    Grapplesnake to Natural gut (647), and on the Pure Aero 98 2026 from none to Solinco (283,
+    under the 0.1% tolerance but kept, as a real change). The app is unchanged.
+- **Restored:** fourteen views differed only below the per-pixel threshold.
+
+---
+
+## Data corrections
+
+None: the rackets are new, and the profile years add a field without changing a value.
+
+## Flags left open
+
+Since v1.25, plus these. Where a review disagrees, the word rests on the others:
+
+- **Radical MP 2025 feel:** Tennis.com ("a little firm"), Rackets & Runners (a short dwell, a
+  little hollow on big swings) and Tennis Express (crisp, firm) against Tennis Warehouse and
+  Tennisnerd, who find the 2025 softer and more damped than before. Kept "neutral": firm,
+  smoothed by the auxetic layup.
+- **Radical MP 2025 power:** Tennis Express calls it medium, leaning to control; the other four
+  find little top-end pace. Kept "low-medium".
+- **Radical MP 2025 launch:** Tennis.com describes a flatter trajectory, which would read "low".
+  Kept "medium".
+- **Radical MP 2025 stability,** the closest call: Tennis Warehouse's best score (8.5), and
+  better than expected for Tennisnerd; Tennis.com, Rackets & Runners and Tennis Express want
+  more. Kept "medium" (the owner's call, 2026-12-07).
+- **Radical MP 2025 comfort:** Tennis Warehouse's 8.4 could read "high"; the others find it
+  firm, never harsh. Kept "medium", as the other 66 RA frames.
+- **Radical MP 2025 specs:** 66 RA (Tennis Warehouse, kept), 65 (Tennisnerd), 64 (Tennis
+  Express) and 63 strung (Rackets & Runners); at 63 the offset would be −1. Swingweight 323
+  (kept), 325 and 321. Unstrung, 305 g (Tennis Warehouse's review) and 300 g (Rackets & Runners,
+  Tennis Express).
+- **Radical MP 2025 construction:** Tennis Express alone names Sound Grommets; left out.
+- **Gravity Tour 2025 feel:** Tennis.com finds it firmer than its 59 RA suggests. Kept "damped".
+- **Gravity Tour 2025 power:** Tennis Express calls it low-powered and control-leaning, and Tennis
+  Warehouse's testers split (one scored it 6.5; its spec list says low-medium); Tennisnerd,
+  Tennis.com and Rackets & Runners find pace from a big swing. "Medium", as the Speed MP 2026.
+- **Gravity Tour 2025 control:** Tennis.com didn't find the precision it hoped for, and Tennisnerd
+  counts the high launch against it. Kept "high" on Tennis Warehouse's best score (9.1), Rackets
+  & Runners and Tennis Express.
+- **Gravity Tour 2025 stability:** Tennis Warehouse's testers split (7.5 to 9.2), two finding it
+  turns off centre against big hitters; Tennisnerd found it a little unstable with a light swing,
+  Tennis Express forgiving. Kept "medium".
+- **Gravity Tour 2025 launch:** one Tennis Warehouse tester found it low on a two-handed
+  backhand. Kept "high".
+- **Gravity Tour 2025 specs:** 59 RA (Tennis Warehouse, kept), 61 (Tennis Express), 58 and 59
+  strung (Rackets & Runners); at 61 the offset stays −1. Swingweight 328 (kept), 326, 320 and
+  321. Tennis Warehouse's review gives 305 g unstrung, its spec list 323 g strung.
+- **Gravity Tour 2025 review:** Tennisnerd tested a pre-release sample, then a retail frame, under
+  the name Gravity Tour 98; its specs match the 2025 frame.
+- **Not counted:** Tennisnerd's 2026 comparison of the Radical with the Blade 98 (the same
+  reviewer as its 2025 review) and a personal blog's Radical review.
+- **Tension ranges:** both from Tennis Warehouse's spec lists; Head's stringing chart was not
+  read, and Head's pages refused automated reads.
+
+## Verification
+
+`npm run check` passes: 402 Vitest tests (six added, for the review rule), and the browser
+suite, 109 passed and 49 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  Percept's 89 notes last, and the eleven added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the two new rackets at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.25 | v1.26 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 811,949 | 911,029 | +99,080 |
+| gzip | 112,914 | 120,378 | +7,464 bytes |
+
+All of it is data: the Radical's 49,128 bytes (39,585 of pairings, 5,064 of gut setups and
+4,476 of racket and profile), the Gravity Tour's 49,760 (39,635, 5,096 and 5,026), and the
+other twelve profiles' years, 192. The rule's code doesn't ship: the validators run at build
+time.
+
+## Still open
+
+Unchanged from v1.25, except:
+
+- **Nine more rackets:** four of nine are in. Next, two per release, each on five reviews, its
+  profile shown first, then a sample of five notes, then the rest: v1.27 the Boom MP 2026 and
+  the Ultra 100 v5; v1.28 the Blade 100 v10 and the EZONE 98 2025; v1.30 the Prince Tour 98
+  2026 (the owner's pick over the 2022 ATS Textreme Tour 98), the first Prince, a new brand in
+  the menu.
+- **A vintage frame:** v1.29 the Head Radical Ti Midplus, from the early 2000s and made in
+  Austria, before the Prince (the owner's call, 2026-12-08). Under the vintage rule its profile
+  may rest on vintage-racket channels and single players' reviews, at least one.
+- **Gosen:** a new string brand after this batch of rackets (the owner's call, 2026-12-08). Each
+  Gosen string needs a note for every racket; the strings are proposed first.
+- **Closed:** "a rule for the count", now `profile-reviews`.
+
+---
+
 # v1.25 — Five reviews per frame, three traits re-read
 
 **Date:** 2026-12-08

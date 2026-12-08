@@ -11,6 +11,7 @@
     "ra": 65,
     "profile": {
       "edition": "2022 model (V3), all black: the 2019 frame (V2) in a new design.",
+      "released": 2019,
       "summary": "Thin-beam 100 (21.5/23/21 mm) in high-modulus graphite with Namd through the whole frame, a thickened face and a leather grip, built in small batches in Japan. Light and head-light at 312 g strung. The frame flexes and snaps back: solid, lively contact without a muted feel, a carrying ball and precise placement.",
       "construction": [
         {
@@ -293,6 +294,7 @@
     "ra": 66,
     "profile": {
       "edition": "The 2023 original.",
+      "released": 2023,
       "summary": "Box-beam 100 (23 mm) with a dense 18×19 pattern. Servo Filter film and FlexCon in the shaft add flex and filter vibration; extra graphite in the hoop firms the face. Contact is firm and solid but damped, launch low and the ball flat; power stays modest and control high.",
       "construction": [
         {
@@ -474,6 +476,7 @@
     "ra": 58,
     "profile": {
       "edition": "The 1990s Twaron frame, made in Austria.",
+      "released": 1994,
       "summary": "Box-beam 18×20 frame from the 1990s (about 20 mm), high-modulus graphite with Twaron aramid fibre, made in Austria. At 58 RA it is very flexible: contact feels plush and damped, with no ping. The ball leaves low; stability and control are high, free power low and spin moderate.",
       "construction": [
         {
@@ -648,6 +651,7 @@
     "ra": 69,
     "profile": {
       "edition": "The 2025 model, the 11th generation.",
+      "released": 2025,
       "summary": "Thick-beam 100 (23/26/23 mm) in graphite, stiff at 69 RA, with natural flax in the throat to filter vibration and a hoop braced against twisting. Head-light at 318 g strung. Power comes easily, the ball leaves high with plenty of spin, contact is firm but muted and solid for its weight, and control is the price of the power.",
       "construction": [
         {
@@ -837,6 +841,7 @@
     "ra": 68,
     "profile": {
       "edition": "The 2025 model, the 8th generation.",
+      "released": 2025,
       "summary": "Thick-beam 100 (24.5/26.5/23 mm) in high-modulus graphite with carbon nanotubes, stiff at 68 RA, with a silk layer in the shaft and a mesh in the handle to filter vibration. Head-light at 318 g strung and quick to swing. Power comes easily on a flat, deep line with plenty of spin, contact is cushioned for a stiff frame, and heavy pace finds its light build.",
       "construction": [
         {
@@ -1065,6 +1070,7 @@
     "ra": 66,
     "profile": {
       "edition": "The 2026 model, the 9th generation.",
+      "released": 2026,
       "summary": "Thick-beam 100 (23/26/23 mm) in graphite, firm at 66 RA, with a throat and beam reshaped to cut drag, spin grommets on a tight 16×19 and flax in the handle to filter vibration. Head-light at 318 g strung and fast through the air. Heavy topspin and easy power come on a moderate trajectory, contact is crisp but not harsh, and it holds steady for its weight.",
       "construction": [
         {
@@ -1280,6 +1286,7 @@
     "ra": 66,
     "profile": {
       "edition": "The 2026 model, the 15th generation: the v14 frame (2023) in a black design that recalls the original Pro Staff.",
+      "released": 2023,
       "summary": "Thin-beam 97 (21.5 mm throughout) in braided graphite with aramid, 66 RA, with a layup that moves the flex into the shaft and a 16×19 spaced closer in the centre. Heavy and head-light at 332 g strung. Contact is solid and clean and the ball flies flat and penetrating; little power comes free, but a full, clean swing finds precision and stability.",
       "construction": [
         {
@@ -1489,6 +1496,7 @@
     "ra": 61,
     "profile": {
       "edition": "The 2026 model, the 10th generation, and the first Blade 98 with a tapered beam.",
+      "released": 2026,
       "summary": "Thin-beam 98 (21.5 mm in the hoop, 20.5 mm at the throat) in braided graphite, 61 RA, with an open 16×19. Medium weight and head-light at 323 g strung. Contact is soft and plush with long dwell; the tapered beam adds a little pace, but most of it still comes from the swing, and a full swing finds precision, stability and easy slice.",
       "construction": [
         {
@@ -1698,6 +1706,7 @@
     "ra": 60,
     "profile": {
       "edition": "The 2026 model, the first Speed with boron fibres in the shaft.",
+      "released": 2026,
       "summary": "A 100 with a constant 23 mm beam, in graphite with graphene, boron fibres in the shaft and an auxetic structure in the yoke and handle, 60 RA, with an open 16×19. Medium weight and head-light at 318 g strung, with a high swingweight for its weight. Contact is plush yet solid, the ball leaves high and deep, and comfort and stability stand out.",
       "construction": [
         {
@@ -1913,6 +1922,7 @@
     "ra": 54,
     "profile": {
       "edition": "The 2025 model, the third generation.",
+      "released": 2025,
       "summary": "Thick-beam 100 (24.5 mm throughout) in carbon, very flexible at 54 RA, with a hoop that bends to hold the ball, a stiffer throat and extra inertia at 3 and 9 o'clock against twisting. Light and head-light at 312 g strung, and quick to swing. Contact is soft and cushioned, the ball leaves high with easy spin and depth, comfort stands out, and heavy pace finds its light build.",
       "construction": [
         {
@@ -2119,6 +2129,7 @@
     "ra": 65,
     "profile": {
       "edition": "The 2026 model, the 8th generation.",
+      "released": 2026,
       "summary": "Thick-beam 100 (24/26/23 mm) in high-modulus graphite with carbon nanotubes, 65 RA, with a squarer head, wide grommet holes at the top for string movement, and a film in the layup and a mesh in the handle to filter vibration. Head-light at 318 g strung, with a 325 swingweight. Power and spin come easily on a high trajectory, contact is solid and never harsh, and depth takes managing.",
       "construction": [
         {
@@ -2328,6 +2339,7 @@
     "ra": 66,
     "profile": {
       "edition": "The 2026 model, the 9th generation.",
+      "released": 2026,
       "summary": "A 98 with a moderate beam (21/23/22 mm) in graphite, firm at 66 RA, with spin grommets on a 16×20, a frame reshaped to cut drag and flax at 3 and 9 o'clock against vibration. Head-light at 323 g strung, with a 322 swingweight. Heavy topspin and biting slice come with precision on a moderate arc, contact is clean and firm without harshness, and flat drives need spin to land.",
       "construction": [
         {
@@ -2505,6 +2517,420 @@
           "title": "Pure Aero 98 Gen9",
           "date": "2026",
           "url": "https://www.babolat.com/us/pure-aero-98-gen9-unstrung/101567.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "radicalmp2025",
+    "brand": "Head",
+    "model": "Radical MP 2025",
+    "headSizeSqIn": 98,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 66,
+    "profile": {
+      "edition": "The 2025 model, the second Radical with an auxetic layup.",
+      "released": 2025,
+      "summary": "A 98 with a 20/23/21 mm beam in graphite with graphene, 66 RA, on a 16×19, with an auxetic structure in the yoke and handle. Head-light at 318 g strung, with a 323 swingweight. Placement comes before pace on a moderate trajectory, contact is a little firm but never harsh, it gives a little against heavy pace, and spin comes from the swing more than the frame.",
+      "construction": [
+        {
+          "name": "Auxetic 2",
+          "text": "An auxetic structure, one that thickens rather than thins when stretched, in the yoke and at the end of the handle, for a softer, more forgiving response off centre.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "tennisexpress-2025",
+            "rr-2025",
+            "tw-hrmp"
+          ]
+        },
+        {
+          "name": "Graphene Inside",
+          "text": "Graphene reinforces the frame in key areas, for power and stability.",
+          "sources": [
+            "tw-hrmp",
+            "tennisexpress-2025"
+          ]
+        },
+        {
+          "name": "Variable beam",
+          "text": "Thinner at the tip and in the shaft, for feel, and thicker at the sides of the head, for stability.",
+          "sources": [
+            "tw-hrmp",
+            "tenniscom-2025",
+            "tennisexpress-2025",
+            "rr-2025"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 318,
+        "balancePtsHL": 4,
+        "swingweight": 323,
+        "beamMm": [
+          20,
+          23,
+          21
+        ],
+        "sources": [
+          "tw-2025",
+          "tw-hrmp",
+          "tenniscom-2025",
+          "tennisnerd-2025"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "neutral",
+          "basis": "Firm and quick at contact, with little dwell; the auxetic layup smooths it, most of all off centre.",
+          "sources": [
+            "tenniscom-2025",
+            "rr-2025",
+            "tennisexpress-2025",
+            "tennisnerd-2025",
+            "tw-2025"
+          ]
+        },
+        "power": {
+          "word": "low-medium",
+          "basis": "Leans to control: easy depth on rally balls but little top-end pace, so harder shots take a long, full swing.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "rr-2025"
+          ]
+        },
+        "launch": {
+          "word": "medium",
+          "basis": "A moderate, fairly flat trajectory with no surprises: easy to drive flat, or to add arc with topspin.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "rr-2025"
+          ]
+        },
+        "spin": {
+          "word": "medium",
+          "basis": "Topspin and slice come from a quick swing more than the frame; kick and heavy topspin take extra effort.",
+          "sources": [
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "rr-2025",
+            "tennisexpress-2025",
+            "tw-2025"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady for its weight on volleys and clean contact; against big pace it gives a little, and hard hitters may want more mass in the hoop.",
+          "sources": [
+            "tenniscom-2025",
+            "rr-2025",
+            "tennisexpress-2025",
+            "tw-2025",
+            "tennisnerd-2025"
+          ]
+        },
+        "comfort": {
+          "word": "medium",
+          "basis": "Firm but never harsh; the auxetic layup filters vibration in the yoke and handle.",
+          "sources": [
+            "tenniscom-2025",
+            "rr-2025",
+            "tennisnerd-2025",
+            "tennisexpress-2025",
+            "tw-2025"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Precise and predictable: full swings stay in and placement comes ahead of pace, with less touch from the short dwell.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025",
+            "tennisexpress-2025",
+            "rr-2025"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2025",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Radical MP 2025 review",
+          "author": "Brittany, Jason, Tiffani, Zsofi, Luca, Alex, Hayden",
+          "date": "2025-05",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HRMPreview.html"
+        },
+        {
+          "id": "tenniscom-2025",
+          "kind": "review",
+          "publisher": "Tennis.com",
+          "title": "Racket review: Head Radical MP 2025",
+          "author": "Jon Levey",
+          "date": "2025-05-24",
+          "url": "https://www.tennis.com/news/articles/racquet-review-head-radical-mp-2025-all-court-performance"
+        },
+        {
+          "id": "tennisnerd-2025",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "HEAD Radical racket review (Pro and MP, Auxetic 2.0)",
+          "author": "Jonas Eriksson",
+          "date": "2025-03-06",
+          "url": "https://www.tennisnerd.net/gear/racquets/head-radical-racquet-review-pro-and-mp-auxetic-2-0/45446"
+        },
+        {
+          "id": "tennisexpress-2025",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Head Radical MP 2025 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2025-01-30",
+          "url": "https://tennisexpress.com/blogs/news/head-radical-mp-tennis-racquet-review"
+        },
+        {
+          "id": "rr-2025",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "Head Radical Pro 2025 & Radical MP 2025 review",
+          "author": "Luca Berg",
+          "date": "2025-03-12",
+          "url": "https://www.youtube.com/watch?v=cphRprww-y0"
+        },
+        {
+          "id": "tw-hrmp",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Radical MP 2025",
+          "date": "2025",
+          "url": "https://www.tennis-warehouse.com/Head_Radical_MP_2025/descpageRCHEAD-HRMP.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gravitytour2025",
+    "brand": "Head",
+    "model": "Gravity Tour 2025",
+    "headSizeSqIn": 98,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 59,
+    "profile": {
+      "edition": "The 2025 model, the first Gravity Tour with a 98 sq in head and a 16×19.",
+      "released": 2025,
+      "summary": "A 98 with a teardrop head and a constant 22 mm box beam, in graphite with graphene and an auxetic structure in the yoke and handle, flexible at 59 RA, with an open 16×19. Head-light at 323 g strung, with a 328 swingweight. The ball leaves high with heavy topspin, pace and precision come from a full swing, contact is plush and solid, and off-centre hits can twist.",
+      "construction": [
+        {
+          "name": "Teardrop head",
+          "text": "A head wider toward the top, for a larger contact zone and a bigger spin window in the upper hoop.",
+          "sources": [
+            "tw-hgtrr",
+            "tw-2025",
+            "tenniscom-2025",
+            "rr-2025"
+          ]
+        },
+        {
+          "name": "Box beam",
+          "text": "A square box beam, a constant 22 mm, for control.",
+          "sources": [
+            "tw-2025",
+            "tw-hgtrr",
+            "tennisnerd-news-2024",
+            "rr-2025"
+          ]
+        },
+        {
+          "name": "Auxetic 2",
+          "text": "An auxetic structure, one that thickens rather than thins when stretched, in the yoke and at the end of the handle, for an even response wherever the ball meets the strings.",
+          "sources": [
+            "tenniscom-2025",
+            "tw-hgtrr",
+            "tennisnerd-news-2024",
+            "tennisexpress-2026",
+            "rr-2025"
+          ]
+        },
+        {
+          "name": "Half-cap headguard",
+          "text": "A bumper that covers more of the upper hoop: it guards the frame and adds a little mass there, for stability.",
+          "sources": [
+            "tennisexpress-2026",
+            "rr-2025"
+          ]
+        },
+        {
+          "name": "Graphene Inside",
+          "text": "Graphene reinforces the frame in key areas, for power and stability.",
+          "sources": [
+            "tw-hgtrr",
+            "tennisnerd-news-2024"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 323,
+        "balancePtsHL": 4,
+        "swingweight": 328,
+        "beamMm": [
+          22,
+          22,
+          22
+        ],
+        "sources": [
+          "tw-hgtrr",
+          "tenniscom-2025",
+          "tennisnerd-2024",
+          "tennisnerd-news-2024"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "damped",
+          "basis": "Soft and plush at contact yet solid, with a deep sound on clean hits; the flex sits in the throat and the mass in the hoop.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2024",
+            "tennisexpress-2026",
+            "rr-2025",
+            "tenniscom-2025"
+          ]
+        },
+        "power": {
+          "word": "medium",
+          "basis": "Top-end pace from a fast, full swing, more than its low stiffness suggests; little comes free from a slow or short swing.",
+          "sources": [
+            "rr-2025",
+            "tennisnerd-2024",
+            "tenniscom-2025",
+            "tennisexpress-2026",
+            "tw-2025"
+          ]
+        },
+        "launch": {
+          "word": "high",
+          "basis": "The ball leaves high off the teardrop head and open 16×19: depth comes easily, and flat swings can float.",
+          "sources": [
+            "tenniscom-2025",
+            "tennisnerd-2024",
+            "rr-2025",
+            "tw-2025"
+          ]
+        },
+        "spin": {
+          "word": "high",
+          "basis": "Heavy topspin and slice from a full swing, and kick serves that turn sharply off the court; a slow, brushing swing gets less.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2024",
+            "tennisexpress-2026",
+            "rr-2025"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady on clean contact and solid for its weight; off-centre hits against heavy pace, or with a light swing, can twist it.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2024",
+            "rr-2025",
+            "tenniscom-2025"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "No harshness on the arm, even against heavy hitters.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisexpress-2026",
+            "rr-2025"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Precise from a full topspin swing, with a long dwell for touch; the high launch makes flat, direct hitting harder to keep in.",
+          "sources": [
+            "tw-2025",
+            "rr-2025",
+            "tennisexpress-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2025",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Gravity Tour 2025 review",
+          "author": "Chris, Oak, Munish, Troy, Benji, Luca",
+          "date": "2025-02",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HGTRRreview.html"
+        },
+        {
+          "id": "tenniscom-2025",
+          "kind": "review",
+          "publisher": "Tennis.com",
+          "title": "Racket review: Head Gravity Tour 2025",
+          "author": "Jon Levey",
+          "date": "2025-02-01",
+          "url": "https://www.tennis.com/news/articles/racquet-review-head-gravity-tour-2025-power-spin-alexander-zverev-australian-open"
+        },
+        {
+          "id": "tennisnerd-2024",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "HEAD Gravity Tour 98 review",
+          "author": "Jonas Eriksson",
+          "date": "2024-10-13",
+          "url": "https://tennisnerd.net/gear/racquets/racquet-reviews/head-gravity-tour-98-review/41585"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Head Gravity Tour 2025 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-08-01",
+          "url": "https://tennisexpress.com/blogs/news/head-gravity-tour-tennis-racquet-review"
+        },
+        {
+          "id": "rr-2025",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "Head Gravity Tour 2025 racket review",
+          "author": "Luca Berg",
+          "date": "2025-01-17",
+          "url": "https://www.youtube.com/watch?v=sV4ScJs-SG4"
+        },
+        {
+          "id": "tennisnerd-news-2024",
+          "kind": "article",
+          "publisher": "Tennisnerd",
+          "title": "HEAD Gravity 2025",
+          "author": "Jonas Eriksson",
+          "date": "2024-12-12",
+          "url": "https://www.tennisnerd.net/gear/racquets/head-gravity-2025/42848"
+        },
+        {
+          "id": "tw-hgtrr",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Gravity Tour 2025",
+          "date": "2025",
+          "url": "https://www.tennis-warehouse.com/Head_Gravity_Tour_2025/descpageRCHEAD-HGTRR.html"
         }
       ]
     }

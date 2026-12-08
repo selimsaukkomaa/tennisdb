@@ -11,6 +11,12 @@
 // player's report or a personal blog may count. That part is the editor's judgement, and the
 // changelog records it.
 //
+// Reviews (the owner's calls, 2026-12-07 and 2026-12-08): a profile rests on five hands-on
+// reviews, counted once per reviewer, so one reviewer's second piece on the same frame adds
+// nothing. A vintage frame, released ten or more years ago, keeps the reviews that exist (at
+// least one), and may rest on vintage-racket channels and single players' reviews of the old
+// frame (validate.ts: profile-reviews).
+//
 // The texts never say who said what (the owner's call, 2026-11-23): a line describes the frame,
 // and where sources disagree it gives the reading its word rests on while the changelog flags
 // the disagreement, as for the notes.
@@ -61,10 +67,26 @@ export type SourceKind = (typeof SOURCE_KINDS)[number];
 /** The summary's length in words. */
 export const SUMMARY_WORDS = { min: 35, max: 70 } as const;
 
+/**
+ * Hands-on reviewers a profile needs: five, or one for a vintage frame, released `vintageYears`
+ * or more years before the year it is checked in.
+ */
+export const REVIEWS = { min: 5, vintageMin: 1, vintageYears: 10 } as const;
+
 export type Profile = NonNullable<Racquet['profile']>;
 export type ProfileSource = Profile['sources'][number];
 
 export const wordCount = (text: string): number => text.trim().split(/\s+/).filter(Boolean).length;
+
+/** The distinct reviewers (publisher and author) among a profile's hands-on reviews. */
+export const reviewerCount = (p: Profile): number =>
+  new Set(
+    p.sources.filter((s) => s.kind === 'review').map((s) => `${s.publisher}|${s.author ?? ''}`),
+  ).size;
+
+/** Whether the frame is vintage in `year`: released ten or more years before it. */
+export const isVintage = (p: Profile, year: number): boolean =>
+  year - p.released >= REVIEWS.vintageYears;
 
 /** "21.5/23/21 mm" */
 export const beamLabel = (beam: readonly number[]): string => `${beam.join('/')} mm`;

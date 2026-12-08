@@ -7,7 +7,15 @@
 // the topPick key and "square-textured"). If the shape is wrong only those issues are
 // reported; the rules below are content and cross-record checks on well-formed data.
 import { FEEL_CHIPS, tokens } from './chips';
-import { SUMMARY_WORDS, TRAITS, citedSources, wordCount } from './frame';
+import {
+  REVIEWS,
+  SUMMARY_WORDS,
+  TRAITS,
+  citedSources,
+  isVintage,
+  reviewerCount,
+  wordCount,
+} from './frame';
 import { CopySchema, TennisDbSchema } from './schema';
 import { feelTokens, stiffnessBand } from './stiffness';
 import { GRIP_TAG_COLOURS, STRING_TAG_COLOURS } from './tags';
@@ -134,7 +142,16 @@ export function schemaIssues(db: unknown, copy: unknown): Issue[] {
   );
 }
 
-export function validateData(db: TennisDb, copy: Copy, css: string): Issue[] {
+/**
+ * The content and cross-record rules. `year` is the year the data is checked in: it decides
+ * which frames are vintage (profile-reviews).
+ */
+export function validateData(
+  db: TennisDb,
+  copy: Copy,
+  css: string,
+  year = new Date().getUTCFullYear(),
+): Issue[] {
   const shape = schemaIssues(db, copy);
   if (shape.length) return shape;
   const issues: Issue[] = [];
@@ -197,7 +214,8 @@ export function validateData(db: TennisDb, copy: Copy, css: string): Issue[] {
   }
 
   // ---- frame profiles (since v1.12; frame.ts): one per racket, every claim tied to its
-  // sources, every trait backed by a review or players' reports, a summary of about 50 words
+  // sources, every trait backed by a review or players' reports, a summary of about 50 words,
+  // and since v1.26 five reviewers, or one for a vintage frame
   for (const r of db.racquets) {
     const p = r.profile;
     if (!p) {
@@ -231,6 +249,15 @@ export function validateData(db: TennisDb, copy: Copy, css: string): Issue[] {
           "a trait needs a review or players' reports, not articles alone",
         );
     }
+    const vintage = isVintage(p, year);
+    const need = vintage ? REVIEWS.vintageMin : REVIEWS.min;
+    const reviewers = reviewerCount(p);
+    if (reviewers < need)
+      fail(
+        'profile-reviews',
+        r.id,
+        `${reviewers} hands-on reviewers, not ${need}${vintage ? ' (vintage)' : ''}`,
+      );
     const words = wordCount(p.summary);
     if (words < SUMMARY_WORDS.min || words > SUMMARY_WORDS.max)
       fail(
