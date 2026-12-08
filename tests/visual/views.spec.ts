@@ -65,6 +65,10 @@ const VIEWS: View[] = [
   // The tenth and eleventh (v1.26): a third Head at the Regna's tensions, and a fourth less 1 kg.
   { name: 'Radical MP 2025', clicks: racquet('radicalmp2025') },
   { name: 'Gravity Tour 2025', clicks: racquet('gravitytour2025') },
+  // The twelfth and thirteenth (v1.27): a fifth Head less 1 kg, and a fourth Wilson at the
+  // Regna's tensions.
+  { name: 'Boom MP 2026', clicks: racquet('boommp2026') },
+  { name: 'Ultra 100 v5', clicks: racquet('ultra100v5') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

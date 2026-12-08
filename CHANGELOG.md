@@ -6,6 +6,281 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.27 — The Boom MP 2026 and the Ultra 100 v5
+
+**Date:** 2026-12-08
+**Base:** v1.26 (a rule for the reviews, the Radical MP 2025 and the Gravity Tour 2025)
+**Status:** data release. Two more of the nine rackets join, both 100s with a 16×19: the Head
+Boom MP 2026 and the Wilson Ultra 100 v5. Each has its frame profile, a pairing for each of the
+82 strings and hybrids, and seven gut setups. The app now has sixteen rackets. The owner's calls:
+- both profiles approved as drafted (2026-12-08);
+- the notes approved after a sample of five for each racket, with the gut ratings, then all 178
+  with the screens (2026-12-08).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The rackets
+
+- **In `racquets.json`:**
+  - `boommp2026`, Head Boom MP 2026, 100 sq in, 16×19, 61 RA;
+  - `ultra100v5`, Wilson Ultra 100 v5, 100 sq in, 16×19, 67 RA.
+
+  These are Tennis Warehouse's lab figures. Both rackets come last in the file, so a first visit
+  still opens on the Regna 100. In the menu, the Boom MP 2026 comes first of five Head frames and
+  the Ultra 100 v5 last of four Wilsons.
+- **Which frames:**
+  - the Boom MP 2026 is the third Boom and the first with Hy-Bor in the shaft;
+  - the Ultra 100 v5 is the fifth Ultra 100, less stiff than the v4.
+- **The Boom's profile:** six hands-on reviews and one article, Tennis Warehouse's product page,
+  used for construction and specs only.
+  - Reviews: Tennis Warehouse (four testers); Tennisnerd twice, by two authors (a review of the
+    2026 range and an on-court comparison with the Extreme MP); Tennis Express (a written
+    playtest); and two videos, read from their transcripts (PH Tennis and Lemuel Cassidy).
+  - Specs: 312 g strung, 6 pts HL, swingweight 316, beam 23/24/22 mm.
+  - Construction: Hy-Bor (boron in the shaft), Auxetic 2, the teardrop head, the AI-designed
+    pattern, the power grommets and Graphene Inside.
+- **The Ultra's profile:** five hands-on reviews and one article, Tennis Warehouse's product
+  page, used for construction and specs only.
+  - Reviews: Tennis Warehouse (four testers), Tennis.com, Tennisnerd, Tennis Express (a written
+    playtest) and Sportega's editorial team.
+  - Specs: 318 g strung, 4 pts HL, swingweight 322, beam 24/26.5/24.5 mm.
+  - Construction: SI3D, the Crush Zone grommets, the FORTYFIVE layup, a full carbon handle and
+    parallel drilling.
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Boom MP 2026 | damped | medium-high | high | high | medium | high | medium | 7 |
+| Ultra 100 v5 | neutral | high | medium | medium | medium | medium | medium | 6 |
+
+- **The closest calls**, each flagged below: the Boom's stability, and the Ultra's comfort and
+  power.
+
+## Tensions
+
+- **The rule:** both frames have the Regna's 100 sq in head and 16×19, so the density term is 0
+  and the offset comes from the RA alone.
+  - **Boom MP 2026:** 61 RA gives −0.57, so −1: the Regna's tensions less 1 kg. It would stay −1
+    for any RA from 55 to 61.
+  - **Ultra 100 v5:** 67 RA gives +0.29, so 0: the Regna's tensions as they are. It would stay 0
+    for any RA from 62 to 68.
+- **The cap** caps nothing. The Boom is rated 48–57 lb, read as 22–26 kg, and the Ultra 50–60 lb,
+  read as 23–27 kg; the highest tensions after the shift are 25 and 26. So all 178 items
+  (164 pairings, 14 gut setups) take the Regna's tensions less 1 kg, or as they are. Ranges keep
+  their width; splits and prestretch move down whole.
+- **The minimum** floors nothing (the owner's call, 2026-12-01). The notes give the bands and
+  don't mention it.
+  - **Boom MP 2026:** 42 of 89 start below 22 kg.
+  - **Ultra 100 v5:** 42 of 89 start below 23 kg.
+  - On each frame that is 34 ranges and 8 splits: 41 by 1 kg, and Grapplesnake Soldier by 2
+    (20–22 on the Boom, 21–23 on the Ultra). None is wholly below.
+
+## Notes
+
+- **164 pairing notes and 14 gut notes**, written to the note order with each profile as step 2:
+  the Boom's 50–63 words, median 60; the Ultra's 48–63, median 60. A sample of five for each was
+  approved first, then all 178.
+- **The texts:** as for the rackets before them, the band is stated in kilograms, a disputed
+  stiffness gets no figure, and no reviewer or player is named.
+  - **The Boom** is "light, plush" at 61 RA: muted feedback, and a high launch that firm strings
+    bring down and soft ones lift further. Its notes name the open 16×19.
+  - **The Ultra** is "powerful, thick-beamed" at 67 RA: firm, solid contact with clear feedback,
+    a moderate trajectory, and free pace that firm strings check and soft ones add to. Its notes
+    name the 100's 16×19.
+
+## Natural gut
+
+- **The Regna's seven setups** for each frame, at the Regna's tensions less 1 kg and as they are,
+  with new notes.
+- **Ratings set for each frame** from its profile against the Regna's, one step per rating for
+  all seven setups:
+  - **Boom MP 2026:**
+    - power 0: medium-high, the Regna's word, as the Speed MP and the Clash 100;
+    - spin plus 3: high against medium, on an open 16×19 in a 100 head, as the Clash 100 and the
+      VCORE 100;
+    - comfort plus 2: both high, on a damped 61 RA frame, between the Speed MP's plus 1 at 60 RA
+      and the Clash's plus 3 at 54 RA;
+    - gut protection minus 2: the long dwell and the open pattern move the mains more and wear
+      the gut, as on the Clash, while the soft bed takes the shock.
+
+    One rating word differs: setup 5's spin, Med-High to High.
+  - **Ultra 100 v5:**
+    - power plus 4: high against medium-high, the step the VCORE 100 and the EZONE 100 took;
+    - spin 0: both medium, on a 16×19 in a 100 head, with a moderate trajectory rather than a
+      high one;
+    - comfort minus 3: medium against high, on a stiffer 67 RA frame that stays firm off centre,
+      as the Pure Aero 98 (the softer 65 RA VCORE took minus 2);
+    - gut protection minus 2: a stiffer frame than the Regna, as the EZONE 100 and the Pure Aero
+      98.
+
+    Five rating words differ, all comfort: setups 1, 2 and 5 go from Excellent to Very Good,
+    setup 6 from Outstanding to Excellent, and setup 7 from Very Good to Good.
+- **The feel labels** are the Regna's on both frames: they describe the setup.
+
+## Tests
+
+- **The round trip** sets both new rackets aside as well (`ADDED_RACQUETS`: each racket, 82
+  pairings and 7 gut setups).
+- **Ten rackets** (the file keeps its name): the test runs on the data's sixteen. The menu lists
+  the Boom MP 2026 first under Head and the Ultra 100 v5 last under Wilson, with their specs.
+- **Counts:**
+  - sixteen rackets in the menu, the compare menu and search;
+  - five Heads and four Wilsons in `racquetGroups`;
+  - 112 gut setups.
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-08, then `--update-snapshots=all`:
+
+- **New:** two pixel views, "Boom MP 2026" and "Ultra 100 v5" (at both sizes), and four DOM
+  scenarios, each racket with Toroline and with Natural gut. That makes 31 views and 52
+  scenarios.
+- **Changed:**
+  - **The racket menu** gains the Boom under Head and the Ultra under Wilson. This changes the
+    "racket menu open" view at both sizes and its DOM scenario (two new options).
+  - **Two phone views** change where the pointer rests after the menu pick. The menu is two
+    options longer, so the pointer now rests over a different chip:
+    - on the Pro Tour 630 it rests on Natural gut and shows that chip's hover (157 pixels);
+    - on the Pure Drive 2025 it leaves Solinco, which loses its hover (282 pixels).
+
+    Both are under the 0.1% tolerance but kept as real changes. The app itself is unchanged.
+- **Restored:** fifteen views differed only below the per-pixel threshold.
+
+---
+
+## Data corrections
+
+None: the rackets are new.
+
+## Flags left open
+
+Since v1.26, plus these. Where a review disagrees, the word rests on the others.
+
+**Boom MP 2026:**
+
+- **The reviews:** Tennisnerd's two pieces count as two reviewers because they have different
+  authors. Jonas Eriksson's review of the 2026 range doesn't say outright that the MP was played,
+  and it says less of the MP than of the Pro. Without it or Lemuel Cassidy's video, five reviews
+  remain.
+- **Stability, the closest call.** Kept "medium", as the Clash 100 v3 at the same 312 g; "low"
+  would follow Tennis Warehouse.
+  - Tennis Warehouse's lowest score (7.8), with off-centre hits, net play and heavy pace pushing
+    it around.
+  - Tennis Express: steady for its weight, but pushed around by the biggest balls and at the net.
+  - Chris Nash: less stable against heavy balls. Jonas Eriksson: light and short of plow-through.
+  - PH Tennis: stable contact.
+- **Power.** "Medium-high", as the Clash 100 v3 and the Speed MP 2026.
+  - Tennis Warehouse lists excellent power, but one tester finds the top-end pace lacking, and
+    its spec listing says low-medium.
+  - PH Tennis finds less than the EZONE 100 and the Pure Drive, the pace coming from swing speed.
+  - Chris Nash and Tennis Express find free, easy power.
+- **Launch.** "High"; "medium" would follow Tennis Express and PH Tennis.
+  - For high: Jonas Eriksson (a bit launchy when overhit), Chris Nash (long on flat swings) and a
+    Tennis Warehouse tester (easy net clearance and depth).
+  - For medium: Tennis Express (the ball stays in on a full swing) and PH Tennis (a consistent
+    trajectory).
+- **Feel.** Kept "damped". The retired vocabulary keeps the reviews' word for its feel on fast
+  swings out of the line, which says "solid and clear".
+  - Jonas Eriksson and Tennis Express find the 2026 layup a touch firmer, still plush.
+  - Chris Nash finds it plush and a little muted.
+  - PH Tennis finds it solid at high swing speeds and less in touch on slow shots.
+- **Control.** "Medium".
+  - Tennis Warehouse scored it 8.1. One tester finds less control and touch than in player's
+    frames, and three struggled with depth on soft volleys.
+  - PH Tennis calls it the most controllable of the power frames.
+- **Specs:**
+  - RA: 61 (Tennis Warehouse, kept), 63 (Tennis Express), about 64–65 (Chris Nash). At 62 or
+    more the offset would be 0 (−0.43 at 62).
+  - Swingweight: 316 (kept) and 313.
+  - Beam: 23/24/22 mm (kept); Tennis Express, Chris Nash and Head give 24 mm.
+  - Balance: Lemuel Cassidy gives 1 pt HL, against Tennis Warehouse's 6 strung.
+- **Not cited:**
+  - Head's review page, a roundup used only to find the two videos;
+  - Tennis Gear Guide's preview, which has no hitting.
+
+**Ultra 100 v5:**
+
+- **The reviews:** Sportega's editorial team is unnamed and counts as one reviewer. Not counted:
+  - Passionnement Tennis, which didn't answer;
+  - Merkezkort and The Tennis Index, which gather specs and others' scores.
+- **Comfort, the closest call.** "Medium"; "high" would follow the four.
+  - Tennis Warehouse's lowest score (7.1): two testers had wrist or elbow discomfort, and one
+    found it less comfortable than the v4.
+  - Tennis.com: one of the more comfortable stiff power frames, but firm off centre.
+  - Tennisnerd, Tennis Express and Sportega: soft on the arm.
+- **Power.** "High", as the EZONE 100 and the Pure Drive; "medium-high" would follow Tennis.com
+  and Tennisnerd.
+  - Tennis Warehouse scored it 8.4, one tester finding less than expected without more head
+    speed; its spec listing says low-medium.
+  - Tennis.com: a boost that doesn't go overboard. Tennisnerd: easy and predictable.
+  - Tennis Express and Sportega: big, easy power.
+- **Stability.** Nobody finds it unsteady: Tennis Warehouse scored it 8.1, and Tennis.com finds it
+  good for its weight class. "Medium", as the other 318 g power frames; "high" would read it as
+  steady for its weight, as the Speed MP 2026.
+- **Feel.** "Neutral".
+  - Tennis Warehouse: a little on the firm side.
+  - Tennisnerd: plush and damped.
+  - Tennis.com: more flexible and damped than before, firm off centre.
+  - Tennis Express and Sportega: softer than the v4.
+- **Spin.** "Medium". One Tennis Warehouse tester found spin hard to generate; Tennis.com adds
+  that spun balls lack weight after the bounce.
+- **Control.** "Medium". Tennis Warehouse scored it 7.8, one tester calling control a weakness,
+  and Tennisnerd finds it short of the most precise frames. The others find the power easy to
+  place.
+- **Launch:** no review gives an angle, and Tennisnerd says nothing of it. "Medium" rests on what
+  the others say of depth and trajectory.
+- **Specs:**
+  - RA: 67 (Tennis Warehouse and Tennis.com, kept), 68 (Tennis Express). The offset is 0 either
+    way. Tennis Warehouse gives the v4 as 70.
+  - Swingweight: 322 (kept), 320 and 326.
+  - Beam: 24/26.5/24.5 mm (kept), 24/26/24.5 (Tennis.com).
+- **Construction:**
+  - Tennisnerd finds the mould unchanged from the v4; the others describe SI3D, a change in how
+    the frame flexes, not in its shape.
+  - The dual-taper beam isn't listed as construction: its figures are in the specs.
+
+**Both frames:**
+
+- **Tension ranges:** both come from Tennis Warehouse's spec lists.
+
+## Verification
+
+`npm run check` passes: 402 Vitest tests, and the browser suite, 117 passed and 53 skipped on the
+Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  Percept's 89 notes last, and the thirteen added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the two new rackets at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.26 | v1.27 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 911,029 | 1,009,880 | +98,851 |
+| gzip | 120,378 | 126,321 | +5,943 bytes |
+
+All of it is data, measured as JSON:
+
+| | Total | Pairings | Gut setups | Racket and profile |
+|---|---:|---:|---:|---:|
+| Boom MP 2026 | 48,659 | 38,454 | 5,023 | 5,182 |
+| Ultra 100 v5 | 50,194 | 40,248 | 5,102 | 4,844 |
+
+The page now passes 1 MB, 126 KB compressed.
+
+## Still open
+
+Unchanged from v1.26, except:
+
+- **Nine more rackets:** six of nine are in. Next, two per release, each on five reviews, its
+  profile shown first, then a sample of five notes, then the rest:
+  - v1.28: the Blade 100 v10 and the EZONE 98 2025;
+  - v1.30: the Prince Tour 98 2026, the first Prince, a new brand in the menu.
+
+---
+
 # v1.26 — A rule for the reviews, the Radical MP 2025 and the Gravity Tour 2025
 
 **Date:** 2026-12-08

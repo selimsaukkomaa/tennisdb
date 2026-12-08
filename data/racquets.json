@@ -2934,5 +2934,444 @@
         }
       ]
     }
+  },
+  {
+    "id": "boommp2026",
+    "brand": "Head",
+    "model": "Boom MP 2026",
+    "headSizeSqIn": 100,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 61,
+    "profile": {
+      "edition": "The 2026 model, the third Boom and the first with Hy-Bor in the shaft.",
+      "released": 2026,
+      "summary": "A 100 with a teardrop head and a 23/24/22 mm beam, in graphite with boron in the shaft and an auxetic structure in the yoke and handle, flexible at 61 RA, on an open 16×19. Head-light at 312 g strung, with a 316 swingweight. Depth and spin come easily from a quick swing, contact is plush and comfortable, flat swings can carry long, and heavy pace pushes it around.",
+      "construction": [
+        {
+          "name": "Hy-Bor",
+          "text": "Boron fibres in the shaft, which resist compression, for a more stable, solid feel at contact without a stiffer frame.",
+          "sources": [
+            "tw-hbomp6",
+            "tennisexpress-2026",
+            "ph-2026",
+            "tw-2026"
+          ]
+        },
+        {
+          "name": "Auxetic 2",
+          "text": "An auxetic structure, one that thickens rather than thins when stretched, in the yoke and handle, for a damped, closer feel of the ball at contact.",
+          "sources": [
+            "tw-hbomp6",
+            "tennisexpress-2026",
+            "ph-2026",
+            "lc-2026"
+          ]
+        },
+        {
+          "name": "Teardrop head",
+          "text": "A head wider toward the top, on a long box-beam shaft, for a larger contact zone in the upper hoop.",
+          "sources": [
+            "tennisexpress-2026",
+            "ph-2026",
+            "tw-hbomp6",
+            "tennisnerd-vs-2026"
+          ]
+        },
+        {
+          "name": "AI-designed pattern",
+          "text": "A 16×19 whose spacing was set with machine learning, for an even response and trajectory across the string bed.",
+          "sources": [
+            "tennisexpress-2026",
+            "ph-2026",
+            "lc-2026"
+          ]
+        },
+        {
+          "name": "Power grommets",
+          "text": "Wide grommets that let the strings move, with angled drilling, for more pop and a larger sweet spot.",
+          "sources": [
+            "ph-2026",
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "Graphene Inside",
+          "text": "Graphene reinforces the frame in key areas, for stability and power.",
+          "sources": [
+            "tw-hbomp6"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 312,
+        "balancePtsHL": 6,
+        "swingweight": 316,
+        "beamMm": [
+          23,
+          24,
+          22
+        ],
+        "sources": [
+          "tw-hbomp6",
+          "tw-2026",
+          "tennisnerd-2026",
+          "tennisexpress-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "damped",
+          "basis": "Plush and a little muted at contact, yet solid and clear on fast swings; slow touch shots give less feedback.",
+          "sources": [
+            "tennisnerd-vs-2026",
+            "tennisexpress-2026",
+            "ph-2026",
+            "lc-2026",
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "power": {
+          "word": "medium-high",
+          "basis": "Easy depth and pop from a quick swing; short, compact swings get little, and the stiffest power frames give more.",
+          "sources": [
+            "tennisexpress-2026",
+            "tennisnerd-vs-2026",
+            "ph-2026",
+            "lc-2026",
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "launch": {
+          "word": "high",
+          "basis": "Easy net clearance and depth; flat, hard swings can carry long.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-2026",
+            "tennisnerd-vs-2026"
+          ]
+        },
+        "spin": {
+          "word": "high",
+          "basis": "Topspin and slice come easily from the light, quick swing on the open 16×19, and kick serves turn readily.",
+          "sources": [
+            "tw-2026",
+            "tennisexpress-2026",
+            "ph-2026",
+            "tennisnerd-2026",
+            "lc-2026",
+            "tennisnerd-vs-2026"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady for its weight on clean contact; heavy pace and off-centre hits push it around, most of all at the net.",
+          "sources": [
+            "tw-2026",
+            "tennisexpress-2026",
+            "tennisnerd-vs-2026",
+            "tennisnerd-2026",
+            "ph-2026"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "Soft on the arm, with no harshness on clean or off-centre hits.",
+          "sources": [
+            "tw-2026",
+            "tennisnerd-vs-2026",
+            "tennisexpress-2026",
+            "lc-2026"
+          ]
+        },
+        "control": {
+          "word": "medium",
+          "basis": "Predictable for its power, with an even response across the string bed; touch and depth on soft volleys take more care.",
+          "sources": [
+            "ph-2026",
+            "tennisexpress-2026",
+            "tennisnerd-vs-2026",
+            "tw-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2026",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Boom MP 2026 review",
+          "author": "Jason, Tiffani, Oak, Kyla",
+          "date": "2026-04",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/HBOMP6review.html"
+        },
+        {
+          "id": "tennisnerd-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "HEAD Boom 2026 review",
+          "author": "Jonas Eriksson",
+          "date": "2026-03-20",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/head-boom-2026-review-controlled-power-gets-smarter-and-slightly-firmer/64495"
+        },
+        {
+          "id": "tennisnerd-vs-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Head Boom MP vs Head Extreme MP",
+          "author": "Chris Nash",
+          "date": "2026-09-01",
+          "url": "https://www.tennisnerd.net/gear/racquets/head-boom-mp-vs-head-extreme-mp-which-one-fits-your-game/68983"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "HEAD Boom MP 2026 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-02-19",
+          "url": "https://tennisexpress.com/blogs/news/head-boom-tennis-racquet-review"
+        },
+        {
+          "id": "ph-2026",
+          "kind": "review",
+          "publisher": "PH Tennis",
+          "title": "Head Boom 2026: full racket test and review",
+          "author": "Ben, Joshua",
+          "date": "2026-02-18",
+          "url": "https://www.youtube.com/watch?v=Q6616MV4IZA"
+        },
+        {
+          "id": "lc-2026",
+          "kind": "review",
+          "publisher": "Lemuel Cassidy",
+          "title": "HEAD Boom MP 2026 racket review",
+          "author": "Lemuel Cassidy",
+          "date": "2026-03-01",
+          "url": "https://www.youtube.com/watch?v=nqIxc4qK0h0"
+        },
+        {
+          "id": "tw-hbomp6",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Boom MP 2026",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Head_Boom_MP_2026/descpageRCHEAD-HBOMP6.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ultra100v5",
+    "brand": "Wilson",
+    "model": "Ultra 100 v5",
+    "headSizeSqIn": 100,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 67,
+    "profile": {
+      "edition": "The 2025 model, the fifth Ultra 100, less stiff than the v4.",
+      "released": 2025,
+      "summary": "A 100 with a 24/26.5/24.5 mm beam in carbon fibre, 67 RA, on a 16×19, with grommets that compress at impact and a full carbon handle. Head-light at 318 g strung, with a 322 swingweight. Depth and pace come easily from a normal swing, contact is solid and a little firm, firmest off centre, the face is steady for its weight, and placement is good rather than pinpoint.",
+      "construction": [
+        {
+          "name": "SI3D",
+          "text": "Flex tuned in three directions, up and down, side to side and in torsion, for pocketing, spin and power.",
+          "sources": [
+            "tenniscom-2025",
+            "tennisexpress-2026",
+            "sportega-2025"
+          ]
+        },
+        {
+          "name": "Crush Zone grommets",
+          "text": "Grommets that compress at impact, for a longer dwell and more comfort.",
+          "sources": [
+            "tw-2025",
+            "tw-wu1005",
+            "tenniscom-2025",
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "FORTYFIVE layup",
+          "text": "Wilson's layup, refined for this model, for flex at contact: pocketing, spin and comfort.",
+          "sources": [
+            "tw-wu1005",
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "Full carbon handle",
+          "text": "A handle in carbon throughout, for torsional stability and feel.",
+          "sources": [
+            "tw-2025",
+            "tw-wu1005",
+            "tennisexpress-2026"
+          ]
+        },
+        {
+          "name": "Parallel drilling",
+          "text": "String holes drilled parallel, for a more forgiving string bed.",
+          "sources": [
+            "tenniscom-2025",
+            "tennisexpress-2026"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 318,
+        "balancePtsHL": 4,
+        "swingweight": 322,
+        "beamMm": [
+          24,
+          26.5,
+          24.5
+        ],
+        "sources": [
+          "tw-wu1005",
+          "tw-2025",
+          "tennisexpress-2026",
+          "tennisnerd-2025"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "neutral",
+          "basis": "Solid and a little firm in the thick beam, softened by the grommets and layup; the firmness shows off centre.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "tennisexpress-2026",
+            "sportega-2025"
+          ]
+        },
+        "power": {
+          "word": "high",
+          "basis": "Easy depth and pace from a normal swing, rising with swing speed; flat first serves come off the strings fast.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "tennisexpress-2026",
+            "sportega-2025"
+          ]
+        },
+        "launch": {
+          "word": "medium",
+          "basis": "A moderate trajectory with easy depth: it drives flat or lifts the ball with topspin.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisexpress-2026",
+            "sportega-2025"
+          ]
+        },
+        "spin": {
+          "word": "medium",
+          "basis": "Topspin, slice and kick come readily from the 16×19, but the frame leads with power, and spun balls carry less weight after the bounce.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisexpress-2026",
+            "sportega-2025"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady for its weight on returns and blocked volleys, with the thick beam and carbon handle; strong hitters may want more mass.",
+          "sources": [
+            "tenniscom-2025",
+            "tw-2025",
+            "tennisexpress-2026",
+            "sportega-2025"
+          ]
+        },
+        "comfort": {
+          "word": "medium",
+          "basis": "Comfortable for a stiff power frame; firmness comes through off centre and can tell on a sensitive arm.",
+          "sources": [
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "tennisexpress-2026",
+            "sportega-2025",
+            "tw-2025"
+          ]
+        },
+        "control": {
+          "word": "medium",
+          "basis": "Manageable power keeps full swings in court and the face is steady, but placement is good rather than pinpoint, and touch shots are less natural.",
+          "sources": [
+            "tenniscom-2025",
+            "tw-2025",
+            "tennisexpress-2026",
+            "sportega-2025",
+            "tennisnerd-2025"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2025",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Wilson Ultra 100 v5 review",
+          "author": "Brittany, Jason, Tiffani, Oak",
+          "date": "2025-07",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/WU1005review.html"
+        },
+        {
+          "id": "tenniscom-2025",
+          "kind": "review",
+          "publisher": "Tennis.com",
+          "title": "Racket review: Wilson Ultra 100 v5",
+          "author": "Jon Levey",
+          "date": "2025-10-05",
+          "url": "https://www.tennis.com/news/articles/racquet-review-wilson-ultra-100-v5"
+        },
+        {
+          "id": "tennisnerd-2025",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Wilson Ultra v5 review: Ultra 100 and Ultra 99 Pro",
+          "author": "Jonas Eriksson",
+          "date": "2025-07-18",
+          "url": "https://www.tennisnerd.net/gear/racquets/wilson-ultra-v5-review-ultra-100-and-ultra-99-pro/48888"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Wilson Ultra 100 v5 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-08-05",
+          "url": "https://tennisexpress.com/blogs/news/wilson-ultra-100-tennis-racquet-review"
+        },
+        {
+          "id": "sportega-2025",
+          "kind": "review",
+          "publisher": "Sportega",
+          "title": "Review: Wilson Ultra v5 tennis rackets",
+          "author": "Sportega editorial team",
+          "date": "2025-08-20",
+          "url": "https://www.sportega.ie/s/review-wilson-ultra-v5-tennis-racquets-power-and-spin-in-perfect-balance/p10000293"
+        },
+        {
+          "id": "tw-wu1005",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Wilson Ultra 100 v5",
+          "date": "2025",
+          "url": "https://www.tennis-warehouse.com/Wilson_Ultra_100_v5/descpageRCWILSON-WU1005.html"
+        }
+      ]
+    }
   }
 ]

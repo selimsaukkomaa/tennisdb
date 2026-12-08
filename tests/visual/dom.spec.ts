@@ -165,6 +165,24 @@ const SCENARIOS: Scenario[] = [
     name: 'Gravity Tour 2025, Natural gut',
     steps: [...racquet('gravitytour2025'), '#btn-gut'],
   },
+  // the Boom MP 2026 and the Ultra 100 v5 (v1.27): the Regna's tensions less 1 kg and as they
+  // are, their own gut ratings
+  {
+    name: 'Boom MP 2026, Toroline',
+    steps: racquet('boommp2026'),
+  },
+  {
+    name: 'Boom MP 2026, Natural gut',
+    steps: [...racquet('boommp2026'), '#btn-gut'],
+  },
+  {
+    name: 'Ultra 100 v5, Toroline',
+    steps: racquet('ultra100v5'),
+  },
+  {
+    name: 'Ultra 100 v5, Natural gut',
+    steps: [...racquet('ultra100v5'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',
