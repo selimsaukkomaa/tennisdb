@@ -140,7 +140,7 @@
                 "Power"
               " "
               <span class="frame-trait-word">
-                "medium"
+                "medium-high"
             <li class="frame-trait">
               <span class="frame-trait-label">
                 "Launch"
@@ -259,7 +259,7 @@
                       <span class="gut-bar-label">
                         "Very High"
                       <div class="bar">
-                        <div class="bar-fill power" style="width: 86%;">
+                        <div class="bar-fill power" style="width: 88%;">
                   <td>
                     <div class="gut-bar-wrap">
                       <span class="gut-bar-label">
@@ -311,7 +311,7 @@
                       <span class="gut-bar-label">
                         "High"
                       <div class="bar">
-                        <div class="bar-fill power" style="width: 78%;">
+                        <div class="bar-fill power" style="width: 80%;">
                   <td>
                     <div class="gut-bar-wrap">
                       <span class="gut-bar-label">
@@ -363,7 +363,7 @@
                       <span class="gut-bar-label">
                         "Very High"
                       <div class="bar">
-                        <div class="bar-fill power" style="width: 88%;">
+                        <div class="bar-fill power" style="width: 90%;">
                   <td>
                     <div class="gut-bar-wrap">
                       <span class="gut-bar-label">
@@ -415,7 +415,7 @@
                       <span class="gut-bar-label">
                         "Med-High"
                       <div class="bar">
-                        <div class="bar-fill power" style="width: 68%;">
+                        <div class="bar-fill power" style="width: 70%;">
                   <td>
                     <div class="gut-bar-wrap">
                       <span class="gut-bar-label">
@@ -464,7 +464,7 @@
                       <span class="gut-bar-label">
                         "Med-High"
                       <div class="bar">
-                        <div class="bar-fill power" style="width: 60%;">
+                        <div class="bar-fill power" style="width: 62%;">
                   <td>
                     <div class="gut-bar-wrap">
                       <span class="gut-bar-label">
@@ -513,7 +513,7 @@
                       <span class="gut-bar-label">
                         "Medium"
                       <div class="bar">
-                        <div class="bar-fill power" style="width: 53%;">
+                        <div class="bar-fill power" style="width: 55%;">
                   <td>
                     <div class="gut-bar-wrap">
                       <span class="gut-bar-label">
@@ -560,9 +560,9 @@
                   <td>
                     <div class="gut-bar-wrap">
                       <span class="gut-bar-label">
-                        "Medium"
+                        "Med-High"
                       <div class="bar">
-                        <div class="bar-fill power" style="width: 58%;">
+                        <div class="bar-fill power" style="width: 60%;">
                   <td>
                     <div class="gut-bar-wrap">
                       <span class="gut-bar-label">

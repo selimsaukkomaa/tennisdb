@@ -140,7 +140,7 @@
                 "Power"
               " "
               <span class="frame-trait-word">
-                "medium"
+                "medium-high"
             <li class="frame-trait">
               <span class="frame-trait-label">
                 "Launch"

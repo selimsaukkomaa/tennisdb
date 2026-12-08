@@ -6,6 +6,244 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.25 — Five reviews per frame, three traits re-read
+
+**Date:** 2026-12-08
+**Base:** v1.24 (the VCORE 100 2026 and the Pure Aero 98 2026)
+**Status:** data release. Each frame profile now rests on five hands-on reviews where five exist:
+19 review sources join ten profiles, each cited in the traits it supports, and the card shows no
+sources. Read again with them, three traits change: the Percept 100D's feel becomes neutral and
+its 89 notes follow, its comfort keeps "medium" with a new line, and the Speed MP 2026's power
+becomes medium-high, its gut setups' power with it. No spec changes. The owner's calls:
+- five reviews per profile, the existing frames brought up to five before the next two rackets
+  ship (2026-12-07);
+- independent one-reviewer channels with a regular review format count as reviews
+  (2026-12-07);
+- the Pro Tour 630 alone may rest on vintage-racket channels, RacketMan TM among them; its empty
+  specs stay empty (2026-12-07);
+- the VCORE 100 2026 and the Pure Aero 2026 keep "medium" stability (2026-12-07);
+- the backfill ships alone, and the Radical MP 2025 and the Gravity Tour 2025 move to v1.26
+  (2026-12-07);
+- the Percept 100D's feel "neutral" and its comfort "medium" with a new line, and the Speed MP
+  2026's power "medium-high" (2026-12-07); the Percept's 89 notes after a sample of five
+  (2026-12-08).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The reviews
+
+- **`scripts/backfill-reviews.ts`** (a one-off, kept for provenance) adds each source after the
+  frame's last review and cites it in the traits it supports. It asserts 19 sources, 74
+  citations, that no source was listed before, and each frame's reviews afterwards: five, the
+  Pro Tour 630 four. Run on v1.24's file, it gives this release's sources and its citations
+  but six: the three re-read traits (below) cite two new reviews each, 80 citations in all.
+- **Where they come from:**
+  - retailers' hands-on reviews: Rackets & Runners (Luca Berg's videos and one written review)
+    and Tennis Express (Sam Jones's written playtests and one playtest video);
+  - independent one-reviewer channels with a regular review format, as Tennisnerd is:
+    Gladiators Tribe, TennCom and AC Tennis;
+  - for the Pro Tour 630 alone, vintage-racket channels: Tennis Spin (on the Pro Tour 280, the
+    same frame under its US name), LandauerTV and RacketMan TM.
+
+| Frame | Reviews | New reviews (traits cited) |
+|---|---|---|
+| Percept 100D | 3 → 5 | Tennis Express, video, 2023 (feel, power, spin, comfort, control); TennCom, 2024 (feel, power, comfort, control) |
+| Pro Tour 630 | 1 → 4 | Tennis Spin, 2020 (power, launch, stability, control); LandauerTV, 2026 (power, spin, control); RacketMan TM, 2024 (spin, control) |
+| Pure Drive 2025 | 4 → 5 | Rackets & Runners, 2025 (feel, power, spin, stability, comfort, control) |
+| EZONE 100 2025 | 4 → 5 | Rackets & Runners, 2025, against the Pure Drive (the same six) |
+| Pure Aero 2026 | 2 → 5 | Rackets & Runners, 2026 (power, spin, stability, comfort, control); Tennis Express, 2026 (the same five); Gladiators Tribe, 2026 (power, spin, stability, control) |
+| Pro Staff 97 Classic | 4 → 5 | Rackets & Runners, written, 2023, on the v14 (spin, stability, comfort, control) |
+| Blade 98 v10 | 4 → 5 | Rackets & Runners, 2026 (power, control) |
+| Speed MP 2026 | 3 → 5 | Gladiators Tribe, 2026 (feel, power, stability); AC Tennis, 2026 (power, launch, stability, comfort, control) |
+| VCORE 100 2026 | 2 → 5 | Tennis Express, 2026 (power, launch, spin, comfort, control); Rackets & Runners, first impressions, 2025 (power, launch, spin, control); Gladiators Tribe, 2026 (power, launch, spin, control) |
+| Pure Aero 98 2026 | 3 → 5 | Rackets & Runners, 2026 (feel, power, spin, comfort); Tennis Express, 2026 (power, spin, stability, comfort, control) |
+
+The Regna 100 (six) and the Clash 100 v3 (five) are unchanged.
+
+- **Left out:**
+  - Tennis Express's Pure Drive and Pro Staff pieces by another writer: retailer copy, not a
+    playtest. The Pro Staff piece was already in the data as an article.
+  - TennCom's Speed MP video, which reviews the 2025 Speed MP Legend 2, not the 2026.
+  - Single players' channels.
+  - For the Pro Tour 630: Tennis Spin's two 2021 videos, which hit the 280 side by side with the
+    Pro Tour 2.0 (the owner didn't take the 2.0 comparisons); Tennis Spin's 2024 video, whose
+    frame they suspect is a remake; and short clips with no review.
+
+## Three traits re-read
+
+Each frame's reviews were read again for the traits a new review disputed. Three changed:
+
+- **Percept 100D feel: crisp → neutral.** Tennis Warehouse and Tennis.com read it crisp and
+  solid; Tennis Express and TennCom find the vibration damped by the shaft's film, "not dead".
+  - **The new line:** "Firm and solid at contact, with the vibration damped in the shaft." It
+    rests on all four.
+  - **The summary:** "Contact is crisp and solid" becomes "Contact is firm and solid but damped"
+    (49 words).
+- **Percept 100D comfort: stays "medium", with a new line.** All four that speak to it find it
+  comfortable. Two find it harder off centre, and "harsh" was one tester's word.
+  - **The new line:** "Arm-friendly on clean hits; harder off-centre" replaces "Arm-friendly
+    on clean hits, harsh on mis-hits". It rests on the same four.
+- **Speed MP 2026 power: medium → medium-high.** Four of the five reviews find more than medium
+  power, and Tennis Express finds it balanced. AC Tennis puts it below the VCORE 100 and the
+  EZONE 100, both "high". Tennis Warehouse found blocked returns got easy depth, against the old
+  line.
+  - **The new line:** "Real pace and easy depth from the swingweight and the open 16×19, short
+    of the most powerful 100s; serves gain good, not big, pace." It rests on all five.
+  - **The summary:** "the ball leaves high with controllable pace" becomes "the ball leaves high
+    and deep" (64 words).
+  - **Its gut setups:** their power was set one word below the Regna's (medium against
+    medium-high, −2). Both are now medium-high, so the method gives 0, and the seven setups'
+    power goes up 2, to the Regna's: 88, 80, 90, 70, 62, 55 and 60.
+    - One rating word moves: setup 7, Medium to Med-High.
+    - The notes stay. Two say "the frame's controllable power", which still holds.
+- **The Percept's 89 notes** (`scripts/revise-percept-notes.ts`, a one-off kept for provenance):
+  - **Every note:** "the firm, crisp 66 RA frame" becomes "the firm but damped 66 RA frame". 71
+    notes change only there.
+  - **18 notes change one clause more:**
+    - 7 notes: "crisp feedback" becomes "clear feedback".
+    - 3 notes: the frame's "crisp" contact or feel loses its adjective.
+    - 7 notes: "quiet" replaces "damped" where the word would come twice in a sentence.
+    - The Hyper-G: its damping now adds to "the frame's own", no longer the flexing shaft's.
+  - **What the script asserts:** 82 pairing notes and 7 gut notes, each read before it is
+    replaced, and no Percept note left saying "crisp".
+  - **Length:** the notes run 52–64 words, one more than before.
+  - **No parenthetical:** the frame is read again with more reviews, not corrected for an
+    error.
+
+## Rules
+
+- **CLAUDE.md** (Content, frame profiles) records them:
+  - five hands-on reviews per profile;
+  - a one-reviewer channel with a regular review format counts, but one reviewer's second piece
+    on the same frame doesn't;
+  - a frame with fewer published reviews keeps what exists, and the changelog says so;
+  - the Regna's exception gains a second: the Pro Tour 630 alone may rest on vintage-racket
+    channels.
+- **The validators** are unchanged. They hold every source cited and every citation listed, not
+  the count of reviews (see Still open).
+
+## Tests and baselines
+
+- **`tests/unit/frame.test.ts`:** the switch to the Percept now reads "Feel neutral". The Regna
+  is neutral too, so the test also reads "Power low-medium", which tells the two apart.
+- **The round trip** applies the Percept's 89 notes last, each replaced whole after v1.22's text
+  (`REVISED_PERCEPT_NOTES`). The sources stay aside with the profiles.
+- **Baselines**, updated on purpose after the owner saw the screens:
+  - **5 pixel views:**
+    - the Percept 100D, desktop and phone: the feel pill and the notes;
+    - the Speed MP 2026, desktop and phone: the power pill;
+    - the Percept's compare panel, desktop: the notes.
+  - **7 DOM scenarios:**
+    - the Percept's notes in five: its Yonex tab, the racket menu by keyboard, the remembered
+      racket and strings after a reload, search jumping to a gut pairing, and comparing two
+      strings and a hybrid;
+    - its feel pill in four of those;
+    - the Speed MP's power pill in two, and its gut power bars and setup 7's word in Natural
+      gut.
+  - **11 views restored:** they re-rendered with differences only below the per-pixel
+    threshold.
+
+---
+
+## Data corrections
+
+None. The three traits and the Percept's notes are read again with more reviews, not corrected
+for an error, and no figure changes.
+
+## Flags left open
+
+Since v1.24, except two now closed: "VCORE sources" and "Pure Aero 98 sources" (Tennis Express's
+reviews are read and cited). Where a new review disagrees, the word stays and rests on the
+others:
+
+- **Pure Drive 2025 launch:** Rackets & Runners finds it consistent and "the opposite of
+  launchy"; Tennis Warehouse, TennisCompanion and Tennis.com read high. Kept "high".
+- **EZONE 100 2025 launch:** Rackets & Runners finds it higher than the last EZONE's, from the
+  more open upper hoop. Kept "medium" on the other three. It measures 65 RA strung; the data has
+  Tennis Warehouse's 68.
+- **Pro Staff 97 Classic feel and power:** Rackets & Runners finds the v14 plush, closer to a
+  Prestige, "not mushy", with "more punch than most frames around this spec". Kept "crisp" and
+  "low-medium". It gives 64 RA and swingweight 333; the data has 66 and 325.
+- **Blade 98 v10:** Rackets & Runners dissents on three traits: the hoop firm and poppy, "not
+  mushy or pillowy anymore" (feel); the frame fluttering until a leather grip went on
+  (stability); off-centre hits a bit jarring (comfort). Kept "damped", "high" and "high", on
+  three, four and two other sources. It measures 58 RA strung and swingweight 321; the data has
+  61 and 322.
+- **Speed MP 2026:** Tennis Express finds its power balanced; it "does not lean hard in any
+  direction". Kept "medium-high" on the other four. AC Tennis ranks its spin with the Aero's and
+  the VCORE's for a full swing, and finds it crisp without a dampener. Kept "medium" spin and
+  "neutral" feel.
+- **Percept 100D:** Tennis Warehouse and Tennis.com read crisp. The neutral line keeps their
+  firm, solid contact. TennCom finds deep pocketing, and the most spin-friendly 18×19 it has
+  played. Kept spin "medium". TennCom measures 66 RA strung, as the data.
+- **Pure Aero 98 2026:** Rackets & Runners calls it "definitely not a control racket", less
+  consistent than the 2023 98; the other four read high. Tennis Express calls its feel crisp,
+  refined by the flax. Kept "high" and "neutral". Stiffness: 63–65 RA strung (Rackets &
+  Runners) and 67 (Tennis Express), against 66.
+- **Pure Aero 2026:** Rackets & Runners finds it plush and muted, unlike the old Aero; Tennis
+  Warehouse and Tennisnerd read crisp. Kept "crisp". Stability, the closest call: Rackets &
+  Runners finds it "remarkably stable", Gladiators Tribe steadier than before, Tennis Express
+  light but stable. Kept "medium", steady for its weight (the owner's call, 2026-12-07).
+  Stiffness: 62 RA (Rackets & Runners) and 68 (Tennis Express), against 66.
+- **VCORE 100 2026:** stability, the closest call: Gladiators Tribe finds "an illogical amount
+  of stability", Rackets & Runners finds it "extremely impressive for a 100 sq in, 300 g
+  racket"; Tennis Warehouse and Tennisnerd read steady for its weight. Kept "medium" (the
+  owner's call, 2026-12-07). Tennis Express finds it "surprisingly arm-friendly"; kept comfort
+  "medium". Stiffness: 62 RA (Rackets & Runners) and 66 (Tennis Express), against 65.
+- **Pro Tour 630:**
+  - **four reviews, not five:** no more published hands-on reviews of the 1990s frame were
+    found.
+  - **feel:** three of Tennis Spin's four hitters find it stiff ("stiffer than a Prestige"), and
+    RacketMan TM a little firmer than the Prestige Classic 600, though very soft next to modern
+    frames; LandauerTV finds it very soft. Kept "damped".
+  - **power:** Tennis Spin's host found the ball "rocketed" when swung hard, and RacketMan TM
+    gives power four stars of five; the others find little free power. Kept "low".
+  - **launch:** RacketMan TM finds the trajectory rises naturally; Tennis Spin finds the ball
+    drops in, "more penetrating", the harder it is hit. Kept "low".
+  - **stiffness:** the shop owner in LandauerTV's video gives 60 for the retail frame (66 for
+    Muster's own). The data's 58 RA has a single source, flagged since v1.11.
+  - **specs:** LandauerTV measures 325 g unstrung, about 347 g strung with a dampener,
+    swingweight 340 strung, 8 pts HL and 68.5 cm; Tennis Spin weighs two frames about 10 g
+    apart, with balance points of 312 and 322 mm. The profile's weight, balance and swingweight
+    stay empty: one used frame, and frames that old vary (the owner's call, 2026-12-07).
+
+## Verification
+
+`npm run check` passes: 396 Vitest tests (one changed, the Frame section's switch), and the
+browser suite, 101 passed and 45 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  Percept's 89 notes last, and the nine added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed.
+
+## File size
+
+| | v1.24 | v1.25 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 806,241 | 811,949 | +5,708 |
+| gzip | 111,946 | 112,914 | +968 bytes |
+
+Most of it, 5,278 bytes, is the backfill's 19 sources and 74 citations in `racquets.json`: the
+card doesn't show them, but the profiles ship whole. The other 430 are the re-read traits, with
+their six citations, and the Percept's notes, whose frame phrase is four characters longer.
+
+## Still open
+
+Unchanged from v1.24, except:
+
+- **Nine more rackets:** two of nine are in. Next, two per release, each on five reviews, its
+  profile shown first, then a sample of five notes, then the rest: v1.26 the Radical MP 2025 and
+  the Gravity Tour 2025 (both profiles approved, a sample of five notes next); v1.27 the Boom MP
+  2026 and the Ultra 100 v5; v1.28 the Blade 100 v10 and the EZONE 98 2025; v1.29 the Prince
+  Tour 98 2026 (the owner's pick over the 2022 ATS Textreme Tour 98), the first Prince, a new
+  brand in the menu.
+- **A rule for the count:** the validators don't hold the five reviews. A rule could, with the
+  Pro Tour 630 as its one exception; the owner's call.
+
+---
+
 # v1.24 — The VCORE 100 2026 and the Pure Aero 98 2026
 
 **Date:** 2026-12-07

@@ -135,7 +135,8 @@ describe("the card's Frame section", () => {
 
   test("a switch shows the next racket's profile and keeps the details open", () => {
     showRacquet('percept');
-    expect(words()[0]).toBe('Feel crisp');
+    // Neutral, as the Regna's (v1.25): its power word tells the two apart.
+    expect(words().slice(0, 2)).toEqual(['Feel neutral', 'Power low-medium']);
     expect(isOpen()).toBe(true);
     expect(toggle().getAttribute('aria-expanded')).toBe('true');
     expect($('.frame-edition').textContent).toBe('The 2023 original.');

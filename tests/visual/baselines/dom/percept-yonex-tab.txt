@@ -134,7 +134,7 @@
                 "Feel"
               " "
               <span class="frame-trait-word">
-                "crisp"
+                "neutral"
             <li class="frame-trait">
               <span class="frame-trait-label">
                 "Power"
@@ -278,7 +278,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Pentagonal co-poly at 1.08 kg/mm, firm and direct. In the firm, crisp 66 RA frame it gives a low launch on a low-launch frame: a flat, penetrating ball, a firm bed and crisp, clear feedback. Pentagonal edges carry the spin where the dense 18×19 restricts snapback. 21–23 kg; 1.20 livelier, 1.25 tighter. Full bed or mains."
+                    "Pentagonal co-poly at 1.08 kg/mm, firm and direct. In the firm but damped 66 RA frame it gives a low launch on a low-launch frame: a flat, penetrating ball, a firm bed and clear feedback. Pentagonal edges carry the spin where the dense 18×19 restricts snapback. 21–23 kg; 1.20 livelier, 1.25 tighter. Full bed or mains."
                 <tr data-feel="crisp,soft" data-id="yonex-poly-tour-strike" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-strike" type="checkbox">
@@ -331,7 +331,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Round co-poly at 0.92 kg/mm with long tension hold. In the firm, crisp 66 RA frame it gives a control-first, penetrating bed and a very low launch, with firm feedback. The dense 18×19 restricts snapback, so spin is moderate; the tension hold suits a bed that shows loss early. 21–23 kg; gauges 1.20–1.30. Full bed, or mains over a softer cross."
+                    "Round co-poly at 0.92 kg/mm with long tension hold. In the firm but damped 66 RA frame it gives a control-first, penetrating bed and a very low launch, with firm feedback. The dense 18×19 restricts snapback, so spin is moderate; the tension hold suits a bed that shows loss early. 21–23 kg; gauges 1.20–1.30. Full bed, or mains over a softer cross."
                 <tr data-feel="firm" data-id="yonex-poly-tour-pro" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-pro" type="checkbox">
@@ -383,7 +383,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Round all-round co-poly, more pocketing and less bite than its siblings. In the firm, crisp 66 RA frame the pocketing softens the contact; the launch stays low and the feel muted. The dense 18×19 restricts snapback, so full-bed spin is on the low side; tension loss shows early. 22–24 kg; gauges 1.20–1.30. Full bed, or crosses under Strike or Rev."
+                    "Round all-round co-poly, more pocketing and less bite than its siblings. In the firm but damped 66 RA frame the pocketing softens the contact; the launch stays low and the feel muted. The dense 18×19 restricts snapback, so full-bed spin is on the low side; tension loss shows early. 22–24 kg; gauges 1.20–1.30. Full bed, or crosses under Strike or Rev."
                 <tr data-feel="soft" data-id="yonex-poly-tour-rev" data-shape="octagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-rev" type="checkbox">
@@ -436,7 +436,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Octagonal co-poly at 0.85–0.95 kg/mm, silicone-infused for slickness. In the firm, crisp 66 RA frame it gives a medium-firm bed, a low launch and muted feedback, with a little more energy than Strike. Eight edges carry the spin where the dense 18×19 restricts snapback; the slickness recovers some cross movement. 21–23 kg; gauges 1.20–1.30. Full bed or mains."
+                    "Octagonal co-poly at 0.85–0.95 kg/mm, silicone-infused for slickness. In the firm but damped 66 RA frame it gives a medium-firm bed, a low launch and muted feedback, with a little more energy than Strike. Eight edges carry the spin where the dense 18×19 restricts snapback; the slickness recovers some cross movement. 21–23 kg; gauges 1.20–1.30. Full bed or mains."
                 <tr data-feel="crisp,soft" data-id="yonex-poly-tour-drive" data-shape="pentagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-drive" type="checkbox">
@@ -487,7 +487,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Pentagonal co-poly, medium-soft, with sharp edges. In the firm, crisp 66 RA frame the extra crosses firm the bed: a low launch, slightly more pocketing than Poly Tour Spin and less lockdown, with clear feedback. Five-edge bite carries the spin where the 18×19 restricts snapback. 22–24 kg; gauges 1.20–1.30. Full bed or mains."
+                    "Pentagonal co-poly, medium-soft, with sharp edges. In the firm but damped 66 RA frame the extra crosses firm the bed: a low launch, slightly more pocketing than Poly Tour Spin and less lockdown, with clear feedback. Five-edge bite carries the spin where the 18×19 restricts snapback. 22–24 kg; gauges 1.20–1.30. Full bed or mains."
                 <tr data-feel="firm" data-id="yonex-poly-tour-force" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-force" type="checkbox">
@@ -539,7 +539,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Round co-poly, medium-firm, built for power. In the firm, crisp 66 RA frame its energy return offsets the frame's low output and the low launch of the dense 18×19, on solid contact with firm feedback. Spin is snapback, which the dense pattern restricts, so it stays moderate; tension holds well. 21–23 kg; gauges 1.20–1.30. Full bed or mains."
+                    "Round co-poly, medium-firm, built for power. In the firm but damped 66 RA frame its energy return offsets the frame's low output and the low launch of the dense 18×19, on solid contact with firm feedback. Spin is snapback, which the dense pattern restricts, so it stays moderate; tension holds well. 21–23 kg; gauges 1.20–1.30. Full bed or mains."
                 <tr data-feel="soft,lively" data-id="yonex-poly-tour-fire" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-fire" type="checkbox">
@@ -590,7 +590,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Round co-poly at 0.80 kg/mm, silicone-oil infused for snapback and power. In the firm, crisp 66 RA frame its energy return and higher launch offset what the frame and the dense 18×19 take away, and the extra crosses keep the lively bed in check. The slick surface helps the mains move where snapback is restricted. 22–24 kg; gauges 1.20–1.30. Full bed."
+                    "Round co-poly at 0.80 kg/mm, silicone-oil infused for snapback and power. In the firm but damped 66 RA frame its energy return and higher launch offset what the frame and the dense 18×19 take away, and the extra crosses keep the lively bed in check. The slick surface helps the mains move where snapback is restricted. 22–24 kg; gauges 1.20–1.30. Full bed."
                 <tr data-feel="soft,plush" data-id="yonex-poly-tour-air" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-air" type="checkbox">
@@ -637,7 +637,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Soft round poly at 0.72 kg/mm. In the firm, crisp 66 RA frame the dense 18×19 firms the bed and pulls the high arc down, so the string's character is contained: plush contact, long dwell, a moderate launch, low feedback. Round, with restricted snapback, so spin is modest. 23–25 kg; single gauge 1.25. Full bed."
+                    "Soft round poly at 0.72 kg/mm. In the firm but damped 66 RA frame the dense 18×19 firms the bed and pulls the high arc down, so the string's character is contained: plush contact, long dwell, a moderate launch, low feedback. Round, with restricted snapback, so spin is modest. 23–25 kg; single gauge 1.25. Full bed."
                 <tr data-feel="soft" data-id="yonex-poly-tour-tough" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-poly-tour-tough" type="checkbox">
@@ -684,7 +684,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Durability-oriented round co-poly at 0.77 kg/mm with low energy return: muted rather than soft. In the firm, crisp 66 RA frame, itself low-powered, it makes a very flat, controlled bed, pace left to the swing. Restricted snapback in the dense 18×19 gives modest spin; durability suits a slow-to-restring pattern. 21–23 kg; single gauge 1.25. Full bed, often for practice."
+                    "Durability-oriented round co-poly at 0.77 kg/mm with low energy return: muted rather than soft. In the firm but damped 66 RA frame, itself low-powered, it makes a very flat, controlled bed, pace left to the swing. Restricted snapback in the dense 18×19 gives modest spin; durability suits a slow-to-restring pattern. 21–23 kg; single gauge 1.25. Full bed, often for practice."
                 <tr data-feel="soft,plush" data-id="yonex-tour-super-850-multi" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="yonex-tour-super-850-multi" type="checkbox">
@@ -735,7 +735,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Soft multifilament. As a full bed in the firm, crisp 66 RA frame it brings high power and launch, the dense 18×19 pulling the ball down, though control is lower and tension goes quickly. 23–25 kg; gauges 1.25–1.32. As crosses under Poly Tour Spin or Strike mains it adds comfort and power without much snapback, the dense pattern limiting cross movement."
+                    "Soft multifilament. As a full bed in the firm but damped 66 RA frame it brings high power and launch, the dense 18×19 pulling the ball down, though control is lower and tension goes quickly. 23–25 kg; gauges 1.25–1.32. As crosses under Poly Tour Spin or Strike mains it adds comfort and power without much snapback, the dense pattern limiting cross movement."
               " "
           <div class="footer">
             " "

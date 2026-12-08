@@ -338,13 +338,13 @@
                 "Notes"
               <td class="cmp-cell cmp-cell-note">
                 <div class="cmp-note">
-                  "Firm hexagonal co-poly, 1.10 kg/mm. In the firm, crisp 66 RA frame the extra crosses of the dense 18×19 firm the bed further: short dwell, firm, clear feedback and a ball that flies lower still on a low-launch frame. Hex bite does the spin work where snapback is restricted. 21–23 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
+                  "Firm hexagonal co-poly, 1.10 kg/mm. In the firm but damped 66 RA frame the extra crosses of the dense 18×19 firm the bed further: short dwell, firm, clear feedback and a ball that flies lower still on a low-launch frame. Hex bite does the spin work where snapback is restricted. 21–23 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
               <td class="cmp-cell cmp-cell-note">
                 <div class="cmp-note">
-                  "Firm, low-powered hex co-poly, 1.00 kg/mm. In the firm, crisp 66 RA frame the dense 18×19 firms the bed and drops the launch further: a very controlled, flat ball, pace left to the swing. Hex bite carries the spin where snapback is restricted; long tension hold suits a dense bed. 21–23 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
+                  "Firm, low-powered hex co-poly, 1.00 kg/mm. In the firm but damped 66 RA frame the dense 18×19 firms the bed and drops the launch further: a very controlled, flat ball, pace left to the swing. Hex bite carries the spin where snapback is restricted; long tension hold suits a dense bed. 21–23 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
               <td class="cmp-cell cmp-cell-note">
                 <div class="cmp-note">
-                  "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the firm, crisp 66 RA frame it adds no pace and keeps the ball low: a tight, controlled line with crisp feedback. The dense 18×19 restricts snapback, so the mains carry the spin; Caviar holds tension in a bed that shows loss early. 22/23 kg, gauges set by the pack."
+                  "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the firm but damped 66 RA frame it adds no pace and keeps the ball low: a tight, controlled line with clear feedback. The dense 18×19 restricts snapback, so the mains carry the spin; Caviar holds tension in a bed that shows loss early. 22/23 kg, gauges set by the pack."
     " "
 <div class="container">
   " "

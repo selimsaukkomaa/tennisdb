@@ -205,7 +205,7 @@
       "mainsKg": 24,
       "crossesKg": 22
     },
-    "notes": "Gut mains over ALU Power Soft crosses. In the firm, crisp 66 RA frame the gut adds power and dwell, and the soft cross keeps the bed from firming up through the dense 18×19: plush and powerful. Two round strings, so spin rests on the snapback the pattern allows; the soft cross is gentle on the gut. 24/22 kg."
+    "notes": "Gut mains over ALU Power Soft crosses. In the firm but damped 66 RA frame the gut adds power and dwell, and the soft cross keeps the bed from firming up through the dense 18×19: plush and powerful. Two round strings, so spin rests on the snapback the pattern allows; the soft cross is gentle on the gut. 24/22 kg."
   },
   {
     "id": "gh-percept-2",
@@ -231,7 +231,7 @@
       "mainsKg": 24,
       "crossesKg": 21
     },
-    "notes": "Gut mains over Caviar hex crosses. In the firm, crisp 66 RA frame the gut adds power and dwell, and the firm cross makes the contact firmer and livelier than with ALU Power Soft. The hex edges give the dense 18×19 the bite two round strings can't, at the cost of gut life. A frequent-restring setup. 24/21 kg."
+    "notes": "Gut mains over Caviar hex crosses. In the firm but damped 66 RA frame the gut adds power and dwell, and the firm cross makes the contact firmer and livelier than with ALU Power Soft. The hex edges give the dense 18×19 the bite two round strings can't, at the cost of gut life. A frequent-restring setup. 24/21 kg."
   },
   {
     "id": "gh-percept-3",
@@ -257,7 +257,7 @@
       "mainsKg": 24,
       "crossesKg": 22
     },
-    "notes": "Thin Wilson 17 gut mains over ALU Power crosses: livelier gut and a firmer cross than in the ALU Power Soft pairing. In the firm, crisp 66 RA frame the bed is plush yet defined, with less dwell than that pairing and a low launch from the dense 18×19. Round on round, so spin rests on restricted snapback. 24/22 kg."
+    "notes": "Thin Wilson 17 gut mains over ALU Power crosses: livelier gut and a firmer cross than in the ALU Power Soft pairing. In the firm but damped 66 RA frame the bed is plush yet defined, with less dwell than that pairing and a low launch from the dense 18×19. Round on round, so spin rests on restricted snapback. 24/22 kg."
   },
   {
     "id": "gh-percept-4",
@@ -283,7 +283,7 @@
       "mainsKg": 23,
       "crossesKg": 25
     },
-    "notes": "Caviar hex mains over gut crosses: the mains set spin and launch, the gut adds power and feel. In the firm, crisp 66 RA frame the gut gives a low-powered frame some pace, on a firmer, lower-launch bed than the gut-mains setups. Hex bite carries the spin in the dense 18×19; crosses move less than mains, so the gut lasts. 23/25 kg."
+    "notes": "Caviar hex mains over gut crosses: the mains set spin and launch, the gut adds power and feel. In the firm but damped 66 RA frame the gut gives a low-powered frame some pace, on a firmer, lower-launch bed than the gut-mains setups. Hex bite carries the spin in the dense 18×19; crosses move less than mains, so the gut lasts. 23/25 kg."
   },
   {
     "id": "gh-percept-5",
@@ -309,7 +309,7 @@
       "mainsKg": 22,
       "crossesKg": 24
     },
-    "notes": "ALU Power Spin pentagonal mains over gut crosses: sharper edge bite than with Caviar mains. In the firm, crisp 66 RA frame the bed is firm, with a low launch and medium contact, the gut softening the crisp feel. Pentagonal edges carry the spin in the dense 18×19. Both strings hold tension well: a long-life setup. 22/24 kg."
+    "notes": "ALU Power Spin pentagonal mains over gut crosses: sharper edge bite than with Caviar mains. In the firm but damped 66 RA frame the bed is firm, with a low launch and medium contact, the gut softening the feel. Pentagonal edges carry the spin in the dense 18×19. Both strings hold tension well: a long-life setup. 22/24 kg."
   },
   {
     "id": "gh-percept-6",
@@ -335,7 +335,7 @@
       "mainsKg": 22,
       "crossesKg": 24
     },
-    "notes": "O-Toro Tour hex mains at 1.10 kg/mm over gut crosses. In the firm, crisp 66 RA frame the firm mains keep the launch low, and the gut crosses add dwell and take the edge off the crisp contact. Hex bite carries the spin in the dense 18×19. Both strings age slowly, so the setup changes little over its life. 22/24 kg."
+    "notes": "O-Toro Tour hex mains at 1.10 kg/mm over gut crosses. In the firm but damped 66 RA frame the firm mains keep the launch low, and the gut crosses add dwell and take the edge off the contact. Hex bite carries the spin in the dense 18×19. Both strings age slowly, so the setup changes little over its life. 22/24 kg."
   },
   {
     "id": "gh-percept-7",
@@ -361,7 +361,7 @@
       "mainsKg": 21,
       "crossesKg": 23
     },
-    "notes": "4G mains over thin Wilson 17 gut crosses: very firm, round mains with high tension hold, plus the gut's elastic recovery. In the firm, crisp 66 RA frame, itself low-powered, the mains keep the power low and the ball flat; the gut adds comfort, not pace. Spin is snapback, restricted in the dense 18×19. A long-lasting setup. 21/23 kg."
+    "notes": "4G mains over thin Wilson 17 gut crosses: very firm, round mains with high tension hold, plus the gut's elastic recovery. In the firm but damped 66 RA frame, itself low-powered, the mains keep the power low and the ball flat; the gut adds comfort, not pace. Spin is snapback, restricted in the dense 18×19. A long-lasting setup. 21/23 kg."
   },
   {
     "id": "gh-pt630-1",
@@ -1470,7 +1470,7 @@
       "stringId": "luxilon-alu-power"
     },
     "feelLabel": "Plush · Powerful",
-    "power": 86,
+    "power": 88,
     "spin": 61,
     "comfort": 91,
     "gutProtection": 82,
@@ -1496,7 +1496,7 @@
       "stringId": "toroline-caviar"
     },
     "feelLabel": "Med-Firm · Lively",
-    "power": 78,
+    "power": 80,
     "spin": 79,
     "comfort": 91,
     "gutProtection": 50,
@@ -1522,7 +1522,7 @@
       "stringId": "luxilon-alu-power-soft"
     },
     "feelLabel": "Plush · Soft",
-    "power": 88,
+    "power": 90,
     "spin": 51,
     "comfort": 86,
     "gutProtection": 88,
@@ -1548,7 +1548,7 @@
       "stringId": "gut-babolat-vs-touch"
     },
     "feelLabel": "Med-Firm · Crisp",
-    "power": 68,
+    "power": 70,
     "spin": 79,
     "comfort": 86,
     "gutProtection": null,
@@ -1574,7 +1574,7 @@
       "stringId": "gut-babolat-vs-touch"
     },
     "feelLabel": "Firm · Crisp",
-    "power": 60,
+    "power": 62,
     "spin": 73,
     "comfort": 91,
     "gutProtection": null,
@@ -1600,7 +1600,7 @@
       "stringId": "gut-babolat-vs-touch"
     },
     "feelLabel": "Very Firm · Stable",
-    "power": 53,
+    "power": 55,
     "spin": 61,
     "comfort": 96,
     "gutProtection": null,
@@ -1626,7 +1626,7 @@
       "stringId": "gut-wilson-natural"
     },
     "feelLabel": "Firm · Lively",
-    "power": 58,
+    "power": 60,
     "spin": 89,
     "comfort": 81,
     "gutProtection": null,

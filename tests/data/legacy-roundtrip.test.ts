@@ -30,7 +30,9 @@
 // the same way (scripts/revise-feel.ts). v1.22 takes praise and price words out of 122 notes
 // (scripts/revise-note-words.ts); the 38 on the three original rackets are applied here, after
 // v1.19's texts, and the other 84 are set aside with their rackets. v1.23 drops "Premium" from
-// Pro Tour Leather's spec line, the one word the new praise-price rule found.
+// Pro Tour Leather's spec line, the one word the new praise-price rule found. v1.25 revises the
+// Percept 100D's 82 pairing notes and 7 gut notes for its new feel word, neutral
+// (scripts/revise-percept-notes.ts), each replaced whole after v1.22's text, applied last.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
@@ -49,6 +51,7 @@ import { REVISED_FEEL } from '../../scripts/revise-feel';
 import { REVISED_GRIPS } from '../../scripts/revise-grips';
 import { REVISED_NOTE_WORDS } from '../../scripts/revise-note-words';
 import { REVISED_NOTES } from '../../scripts/revise-notes';
+import { REVISED_PERCEPT_NOTES } from '../../scripts/revise-percept-notes';
 import { STIFFNESS_WORD_EDITS } from '../../scripts/stiffness-words';
 import { NEW_BAR_SENTENCE, OLD_BAR_SENTENCE } from '../../scripts/derive-stiffness-widths';
 import {
@@ -328,6 +331,22 @@ const expected = (): unknown => {
   const leather = (grips as unknown as V0990Specs[]).find((g) => g.id === 'tourna-pro-tour-leather')!;
   expect(leather.specs.indexOf('Premium calf leather')).toBe(2);
   leather.specs[2] = 'Calf leather';
+  // v1.25: the Percept's 82 pairing notes and 7 gut notes for its neutral feel
+  // (scripts/revise-percept-notes.ts), each replaced whole after v1.22's text.
+  let perceptNotes = 0;
+  for (const [id, { from, to }] of Object.entries(REVISED_PERCEPT_NOTES.pairings)) {
+    const holder = items.find((x) => x.id === id)!.perRacquet['percept']!;
+    expect(holder.note).toBe(from);
+    holder.note = to;
+    perceptNotes++;
+  }
+  for (const [id, { from, to }] of Object.entries(REVISED_PERCEPT_NOTES.gut)) {
+    const g = gutNotes.find((x) => x.id === id)!;
+    expect(g.notes).toBe(from);
+    g.notes = to;
+    perceptNotes++;
+  }
+  expect(perceptNotes).toBe(89);
   return db;
 };
 

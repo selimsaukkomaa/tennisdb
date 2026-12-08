@@ -55,8 +55,14 @@ plus a line) and its sources. The owner's calls, 2026-11-23:
 - Published sources only: a trait rests on a hands-on review or on players' reports that agree;
   articles (maker or retailer copy, news, spec listings) give construction and specs only. A
   trait no source supports is left out. The owner's own play is not a source.
+- Five hands-on reviews per profile (the owner's call, 2026-12-07; since v1.25). A
+  one-reviewer channel with a regular review format counts, as Tennisnerd does; one reviewer's
+  second piece on the same frame doesn't. A frame with fewer published reviews keeps what
+  exists, and the changelog says so.
 - The Regna 100 alone may rest on personal blogs and single players' posts (no professional
-  review of it exists). No other racket gets that exception.
+  review of it exists), and the Pro Tour 630 alone on vintage-racket channels, one player's
+  review of the old frame each (2026-12-07; no five reviews of it exist). No other racket gets
+  either exception.
 - The card shows no sources, and no shown text says who said what or quotes a review site's
   score. Where sources disagree, the line gives the reading its word rests on and the changelog
   flags the disagreement.
@@ -149,8 +155,9 @@ scripts/           validate-data, export-schemas, make-icons, vendor-fonts; one-
                    migrate-racquets, migrate-stiffness, migrate-ratings, migrate-specs,
                    derive-stiffness-bands, stiffness-words, derive-stiffness-widths,
                    derive-tag-colours, recheck-stiffness, derive-rating-words,
-                   racket-spelling, regna-ra, revise-notes, revise-grips, revise-feel and
-                   revise-note-words with their JSON files) are not meant to run again
+                   racket-spelling, regna-ra, revise-notes, revise-grips, revise-feel,
+                   revise-note-words and revise-percept-notes with their JSON files,
+                   backfill-reviews) are not meant to run again
 tests/             data/, unit/, smoke/ (Vitest); visual/ (Playwright, with baselines/)
 ios/               Capacitor project (SPM)
 legacy/            v0.990 HTML, build_990.py, smoke_v990.js, v0.989/v0.990 changelogs (reference)
@@ -242,6 +249,8 @@ holds the About boxes and the gut intro it revised; those are undone on the copy
 compared with v0.990's page. v1.21's string and hybrid feel texts (summary and feel line) come
 from `scripts/revise-feel.json` the same way, and v1.22's notes without praise or price words
 from `scripts/revise-note-words.json` (the three original rackets' 38, after v1.19's texts).
+v1.25's Percept notes for its neutral feel come last, from `scripts/revise-percept-notes.json`
+(all 89, after v1.22's texts).
 
 ## Data validation
 

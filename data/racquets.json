@@ -293,7 +293,7 @@
     "ra": 66,
     "profile": {
       "edition": "The 2023 original.",
-      "summary": "Box-beam 100 (23 mm) with a dense 18×19 pattern. Servo Filter film and FlexCon in the shaft add flex and filter vibration; extra graphite in the hoop firms the face. Contact is crisp and solid, launch low and the ball flat; power stays modest and control high.",
+      "summary": "Box-beam 100 (23 mm) with a dense 18×19 pattern. Servo Filter film and FlexCon in the shaft add flex and filter vibration; extra graphite in the hoop firms the face. Contact is firm and solid but damped, launch low and the ball flat; power stays modest and control high.",
       "construction": [
         {
           "name": "2G-Namd",
@@ -346,11 +346,13 @@
       },
       "traits": {
         "feel": {
-          "word": "crisp",
-          "basis": "Crisp, solid contact; harsher off-centre.",
+          "word": "neutral",
+          "basis": "Firm and solid at contact, with the vibration damped in the shaft.",
           "sources": [
+            "tw-2023",
             "tenniscom-2024",
-            "tw-2023"
+            "tennisexpress-2023",
+            "tenncom-2024"
           ]
         },
         "power": {
@@ -358,7 +360,9 @@
           "basis": "Modest free power; the swing supplies the pace, though the frame gives more than other 18×19 frames.",
           "sources": [
             "tw-2023",
-            "tennisnerd-2023"
+            "tennisnerd-2023",
+            "tennisexpress-2023",
+            "tenncom-2024"
           ]
         },
         "launch": {
@@ -375,7 +379,8 @@
           "sources": [
             "tenniscom-2024",
             "tw-2023",
-            "tennisnerd-2023"
+            "tennisnerd-2023",
+            "tennisexpress-2023"
           ]
         },
         "stability": {
@@ -388,10 +393,12 @@
         },
         "comfort": {
           "word": "medium",
-          "basis": "Arm-friendly on clean hits, harsh on mis-hits.",
+          "basis": "Arm-friendly on clean hits; harder off-centre.",
           "sources": [
             "tw-2023",
-            "tenniscom-2024"
+            "tenniscom-2024",
+            "tennisexpress-2023",
+            "tenncom-2024"
           ]
         },
         "control": {
@@ -400,7 +407,9 @@
           "sources": [
             "tw-2023",
             "tenniscom-2024",
-            "tennisnerd-2023"
+            "tennisnerd-2023",
+            "tennisexpress-2023",
+            "tenncom-2024"
           ]
         }
       },
@@ -431,6 +440,24 @@
           "author": "Jon Levey",
           "date": "2024-02-29",
           "url": "https://tennis.com/baseline/articles/racquet-review-yonex-percept-100d"
+        },
+        {
+          "id": "tennisexpress-2023",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Yonex Percept 100 and 100D tennis racket review",
+          "author": "Alex, Rodrigo",
+          "date": "2023-09-22",
+          "url": "https://www.youtube.com/watch?v=sjwt625AzJM"
+        },
+        {
+          "id": "tenncom-2024",
+          "kind": "review",
+          "publisher": "TennCom",
+          "title": "Yonex Percept 100D: a very good racket",
+          "author": "Beckett",
+          "date": "2024-09-19",
+          "url": "https://www.youtube.com/watch?v=FkzgNCpLDDI"
         }
       ]
     }
@@ -496,14 +523,17 @@
           "word": "low",
           "basis": "Little free power once the strings settle.",
           "sources": [
-            "tt-2007"
+            "tt-2007",
+            "tennisspin-2020",
+            "landauertv-2026"
           ]
         },
         "launch": {
           "word": "low",
           "basis": "The ball does not fly high.",
           "sources": [
-            "samtalkstennis-2008"
+            "samtalkstennis-2008",
+            "tennisspin-2020"
           ]
         },
         "spin": {
@@ -511,7 +541,9 @@
           "basis": "Adequate topspin and a sharp slice.",
           "sources": [
             "samtalkstennis-2008",
-            "tt-2007"
+            "tt-2007",
+            "landauertv-2026",
+            "racketmantm-2024"
           ]
         },
         "stability": {
@@ -519,7 +551,8 @@
           "basis": "Very stable; it can feel heavy in the hand.",
           "sources": [
             "samtalkstennis-2008",
-            "tt-2014"
+            "tt-2014",
+            "tennisspin-2020"
           ]
         },
         "comfort": {
@@ -534,7 +567,10 @@
           "basis": "Hard swings still land in; the response is neutral and predictable.",
           "sources": [
             "samtalkstennis-2008",
-            "tt-2014"
+            "tt-2014",
+            "tennisspin-2020",
+            "landauertv-2026",
+            "racketmantm-2024"
           ]
         }
       },
@@ -546,6 +582,31 @@
           "title": "Head Pro Tour 630 (Thomas Muster)",
           "date": "2008-08-24",
           "url": "http://samtalkstennis.blogspot.com/2008/08/head-pro-tour-630-thomas-muster.html"
+        },
+        {
+          "id": "tennisspin-2020",
+          "kind": "review",
+          "publisher": "Tennis Spin",
+          "title": "One of the best rackets of all time: Head Pro Tour 280",
+          "date": "2020-09-05",
+          "url": "https://www.youtube.com/watch?v=I9heISgFCqg",
+          "covers": "The Pro Tour 280, the same frame under its US name"
+        },
+        {
+          "id": "landauertv-2026",
+          "kind": "review",
+          "publisher": "LandauerTV",
+          "title": "Head Pro Tour 630: vintage racket review #20 (in German)",
+          "date": "2026-08-10",
+          "url": "https://www.youtube.com/watch?v=ccQjfLGnCR8"
+        },
+        {
+          "id": "racketmantm-2024",
+          "kind": "review",
+          "publisher": "ラケットマンTM",
+          "title": "Racket review No.002: Head Pro Tour 630, the first model (in Japanese)",
+          "date": "2024-12-28",
+          "url": "https://www.youtube.com/watch?v=f4zkopcJVow"
         },
         {
           "id": "tennisnerd-history-2022",
@@ -646,7 +707,8 @@
             "tw-2025",
             "tennisnerd-2025",
             "tenniscom-2025",
-            "tenniscompanion-2025"
+            "tenniscompanion-2025",
+            "rr-2025"
           ]
         },
         "power": {
@@ -656,7 +718,8 @@
             "tw-2025",
             "tennisnerd-2025",
             "tenniscom-2025",
-            "tenniscompanion-2025"
+            "tenniscompanion-2025",
+            "rr-2025"
           ]
         },
         "launch": {
@@ -675,7 +738,8 @@
             "tw-2025",
             "tenniscompanion-2025",
             "tenniscom-2025",
-            "tennisnerd-2025"
+            "tennisnerd-2025",
+            "rr-2025"
           ]
         },
         "stability": {
@@ -685,7 +749,8 @@
             "tenniscompanion-2025",
             "tw-2025",
             "tennisnerd-2025",
-            "tenniscom-2025"
+            "tenniscom-2025",
+            "rr-2025"
           ]
         },
         "comfort": {
@@ -695,7 +760,8 @@
             "tenniscompanion-2025",
             "tenniscom-2025",
             "tw-2025",
-            "tennisnerd-2025"
+            "tennisnerd-2025",
+            "rr-2025"
           ]
         },
         "control": {
@@ -705,7 +771,8 @@
             "tw-2025",
             "tennisnerd-2025",
             "tenniscom-2025",
-            "tenniscompanion-2025"
+            "tenniscompanion-2025",
+            "rr-2025"
           ]
         }
       },
@@ -745,6 +812,15 @@
           "author": "Jon Crim",
           "date": "2025-09-10",
           "url": "https://tenniscompanion.org/babolat-pure-drive-2025/"
+        },
+        {
+          "id": "rr-2025",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "2025 Babolat Pure Drive review",
+          "author": "Luca Berg",
+          "date": "2025-01-01",
+          "url": "https://www.youtube.com/watch?v=BL1QhInlMK8"
         }
       ]
     }
@@ -843,7 +919,8 @@
           "sources": [
             "tw-2025",
             "tenniscom-2025",
-            "tennisnerd-2025"
+            "tennisnerd-2025",
+            "rr-2025"
           ]
         },
         "power": {
@@ -853,7 +930,8 @@
             "tw-2025",
             "tennisnerd-2025",
             "tenniscom-2025",
-            "tenniscompanion-2026"
+            "tenniscompanion-2026",
+            "rr-2025"
           ]
         },
         "launch": {
@@ -872,7 +950,8 @@
             "tw-2025",
             "tenniscom-2025",
             "tenniscompanion-2026",
-            "tennisnerd-2025"
+            "tennisnerd-2025",
+            "rr-2025"
           ]
         },
         "stability": {
@@ -882,7 +961,8 @@
             "tenniscompanion-2026",
             "tenniscom-2025",
             "tw-2025",
-            "tennisnerd-2025"
+            "tennisnerd-2025",
+            "rr-2025"
           ]
         },
         "comfort": {
@@ -892,7 +972,8 @@
             "tw-2025",
             "tennisnerd-2025",
             "tenniscom-2025",
-            "tenniscompanion-2026"
+            "tenniscompanion-2026",
+            "rr-2025"
           ]
         },
         "control": {
@@ -902,7 +983,8 @@
             "tw-2025",
             "tenniscom-2025",
             "tenniscompanion-2026",
-            "tennisnerd-2025"
+            "tennisnerd-2025",
+            "rr-2025"
           ]
         }
       },
@@ -942,6 +1024,15 @@
           "author": "Jon Crim",
           "date": "2026-07-27",
           "url": "https://tenniscompanion.org/2025-yonex-ezone-100/"
+        },
+        {
+          "id": "rr-2025",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "Yonex EZONE 100 V8 vs. 2025 Babolat Pure Drive",
+          "author": "Luca Berg",
+          "date": "2025-03-21",
+          "url": "https://www.youtube.com/watch?v=MIVgQdjWrXU"
         },
         {
           "id": "yonex-tech-2025",
@@ -1038,7 +1129,10 @@
           "basis": "Easy pace and depth from the fast swing, with heavy spin on the ball.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "rr-2026",
+            "tennisexpress-2026",
+            "gladiators-2026"
           ]
         },
         "launch": {
@@ -1054,14 +1148,20 @@
           "basis": "Heavy topspin comes easily from the fast swing, and slice bites; the 16×19 is spaced tighter than most spin frames'.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "rr-2026",
+            "tennisexpress-2026",
+            "gladiators-2026"
           ]
         },
         "stability": {
           "word": "medium",
           "basis": "Steady against hard-hit balls for its weight, without twisting; it leans to speed through the air over mass.",
           "sources": [
-            "tw-2026"
+            "tw-2026",
+            "rr-2026",
+            "tennisexpress-2026",
+            "gladiators-2026"
           ]
         },
         "comfort": {
@@ -1069,7 +1169,9 @@
           "basis": "Easier on the arm than its stiffness suggests: little vibration and nothing harsh at contact, though the frame stays firm.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "rr-2026",
+            "tennisexpress-2026"
           ]
         },
         "control": {
@@ -1077,7 +1179,10 @@
           "basis": "Directional on flat and spin shots, with a forgiving sweet spot; long, fast swings can drift, and the string chosen changes the result.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "rr-2026",
+            "tennisexpress-2026",
+            "gladiators-2026"
           ]
         }
       },
@@ -1099,6 +1204,33 @@
           "author": "Jonas Eriksson",
           "date": "2026-11-01",
           "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/babolat-pure-aero-2026-review-pure-aero-98-and-pure-aero-100/70316"
+        },
+        {
+          "id": "rr-2026",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "Babolat Pure Aero 100 2026 review",
+          "author": "Luca Berg",
+          "date": "2026-05-02",
+          "url": "https://www.youtube.com/watch?v=0zi7wWkOhNg"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Babolat Pure Aero 2026 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-04-06",
+          "url": "https://tennisexpress.com/blogs/news/babolat-pure-aero-2026-tennis-racquet-review"
+        },
+        {
+          "id": "gladiators-2026",
+          "kind": "review",
+          "publisher": "Gladiators Tribe",
+          "title": "Babolat Pure Aero 2026 review",
+          "author": "Greca",
+          "date": "2026-03-22",
+          "url": "https://www.youtube.com/watch?v=S1EYPM3nmp0"
         },
         {
           "id": "tennisnerd-news-2026",
@@ -1236,7 +1368,8 @@
           "basis": "Spin follows the swing rather than the frame: good bite on slice and kick serves, measured topspin next to spin frames.",
           "sources": [
             "tw-2023",
-            "tenniscompanion-2025"
+            "tenniscompanion-2025",
+            "rr-2023"
           ]
         },
         "stability": {
@@ -1245,7 +1378,8 @@
           "sources": [
             "tw-2023",
             "tenniscompanion-2025",
-            "tennishead-2023"
+            "tennishead-2023",
+            "rr-2023"
           ]
         },
         "comfort": {
@@ -1254,7 +1388,8 @@
           "sources": [
             "tenniscompanion-2025",
             "tw-2023",
-            "tennisnerd-2023"
+            "tennisnerd-2023",
+            "rr-2023"
           ]
         },
         "control": {
@@ -1263,7 +1398,8 @@
           "sources": [
             "tw-2023",
             "tenniscompanion-2025",
-            "tennisnerd-2023"
+            "tennisnerd-2023",
+            "rr-2023"
           ]
         }
       },
@@ -1303,6 +1439,15 @@
           "author": "Tim Farthing",
           "date": "2023-03-31",
           "url": "https://tennishead.net/wilson-pro-staff-v14-review/"
+        },
+        {
+          "id": "rr-2023",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "Wilson Pro Staff 97 V14 review",
+          "author": "Luca Berg",
+          "date": "2023-02-27",
+          "url": "https://racketsandrunners.ca/blogs/product-reviews/wilson-pro-staff-97-v14-review"
         },
         {
           "id": "tw-ps97c-2026",
@@ -1423,7 +1568,8 @@
             "tw-2026",
             "tennisnerd-2026",
             "tennisexpress-2026",
-            "puntodebreak-2026"
+            "puntodebreak-2026",
+            "rr-2026"
           ]
         },
         "launch": {
@@ -1470,7 +1616,8 @@
             "tw-2026",
             "tennisnerd-2026",
             "puntodebreak-2026",
-            "tennisexpress-2026"
+            "tennisexpress-2026",
+            "rr-2026"
           ]
         }
       },
@@ -1512,6 +1659,15 @@
           "url": "https://www.puntodebreak.com/en/2026/07/01/we-tested-the-wilson-blade-98-v10-16x19-more-aggressive-just-as-blade"
         },
         {
+          "id": "rr-2026",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "Wilson Blade 98 16x19 v10 review",
+          "author": "Luca Berg",
+          "date": "2026-04-15",
+          "url": "https://www.youtube.com/watch?v=yq4T76KZN2o"
+        },
+        {
           "id": "tw-b98-2026",
           "kind": "article",
           "publisher": "Tennis Warehouse",
@@ -1542,7 +1698,7 @@
     "ra": 60,
     "profile": {
       "edition": "The 2026 model, the first Speed with boron fibres in the shaft.",
-      "summary": "A 100 with a constant 23 mm beam, in graphite with graphene, boron fibres in the shaft and an auxetic structure in the yoke and handle, 60 RA, with an open 16×19. Medium weight and head-light at 318 g strung, with a high swingweight for its weight. Contact is plush yet solid, the ball leaves high with controllable pace, and comfort and stability stand out.",
+      "summary": "A 100 with a constant 23 mm beam, in graphite with graphene, boron fibres in the shaft and an auxetic structure in the yoke and handle, 60 RA, with an open 16×19. Medium weight and head-light at 318 g strung, with a high swingweight for its weight. Contact is plush yet solid, the ball leaves high and deep, and comfort and stability stand out.",
       "construction": [
         {
           "name": "Hy-Bor",
@@ -1607,16 +1763,19 @@
           "sources": [
             "tw-2025",
             "tennisnerd-2026",
-            "tennisexpress-2026"
+            "tennisexpress-2026",
+            "gladiators-2026"
           ]
         },
         "power": {
-          "word": "medium",
-          "basis": "Controllable pace: the swingweight and the open 16×19 add depth from the baseline, while serves and blocked balls need the swing to supply the pace.",
+          "word": "medium-high",
+          "basis": "Real pace and easy depth from the swingweight and the open 16×19, short of the most powerful 100s; serves gain good, not big, pace.",
           "sources": [
             "tw-2025",
             "tennisexpress-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "gladiators-2026",
+            "actennis-2026"
           ]
         },
         "launch": {
@@ -1624,7 +1783,8 @@
           "basis": "The ball leaves on a high arc with plenty of net clearance; full, flat swings can carry it long.",
           "sources": [
             "tw-2025",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "actennis-2026"
           ]
         },
         "spin": {
@@ -1642,7 +1802,9 @@
           "sources": [
             "tw-2025",
             "tennisexpress-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "gladiators-2026",
+            "actennis-2026"
           ]
         },
         "comfort": {
@@ -1651,7 +1813,8 @@
           "sources": [
             "tw-2025",
             "tennisexpress-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "actennis-2026"
           ]
         },
         "control": {
@@ -1660,7 +1823,8 @@
           "sources": [
             "tw-2025",
             "tennisexpress-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "actennis-2026"
           ]
         }
       },
@@ -1691,6 +1855,23 @@
           "author": "Jonas Eriksson",
           "date": "2026-11-07",
           "url": "https://www.tennisnerd.net/gear/racquets/babolat-pp01-vs-head-speed-a-racquet-comparison/70446"
+        },
+        {
+          "id": "gladiators-2026",
+          "kind": "review",
+          "publisher": "Gladiators Tribe",
+          "title": "Head Speed MP 2026 review",
+          "author": "Greca",
+          "date": "2026-01-26",
+          "url": "https://www.youtube.com/watch?v=KxD2oUqpehg"
+        },
+        {
+          "id": "actennis-2026",
+          "kind": "review",
+          "publisher": "AC Tennis",
+          "title": "HEAD Speed MP 2026 full in-depth review",
+          "date": "2026-05-06",
+          "url": "https://www.youtube.com/watch?v=x08nqKCt11w"
         },
         {
           "id": "tw-hspmp6",
@@ -2014,7 +2195,10 @@
           "basis": "Plenty of pace and depth, on serve and from the baseline; at times more depth than wanted.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "tennisexpress-2026",
+            "rr-2025",
+            "gladiators-2026"
           ]
         },
         "launch": {
@@ -2022,14 +2206,20 @@
           "basis": "The ball leaves high, with plenty of net clearance and help on defence; full, flat swings can carry long.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "tennisexpress-2026",
+            "rr-2025",
+            "gladiators-2026"
           ]
         },
         "spin": {
           "word": "high",
           "basis": "Easy, heavy topspin from the open 16×19 and the top grommets.",
           "sources": [
-            "tw-2026"
+            "tw-2026",
+            "tennisexpress-2026",
+            "rr-2025",
+            "gladiators-2026"
           ]
         },
         "stability": {
@@ -2045,7 +2235,8 @@
           "basis": "Never harsh at impact, though not plush; vibration is filtered in the layup and the handle.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "tennisexpress-2026"
           ]
         },
         "control": {
@@ -2053,7 +2244,10 @@
           "basis": "Predictable once tuned to the swing; the power and height make depth the hard part, and topspin or a control string keeps the ball in.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "tennisexpress-2026",
+            "rr-2025",
+            "gladiators-2026"
           ]
         }
       },
@@ -2075,6 +2269,33 @@
           "author": "Jonas Eriksson",
           "date": "2026-01-01",
           "url": "https://www.tennisnerd.net/gear/racquets/yonex-vcore-2026-review/62233"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Yonex VCORE 100 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-06-10",
+          "url": "https://tennisexpress.com/blogs/news/yonex-vcore-100-tennis-racquet-review"
+        },
+        {
+          "id": "rr-2025",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "Yonex VCORE V8 first impressions: VCORE 98, 100 and 100D",
+          "author": "Luca Berg",
+          "date": "2025-12-14",
+          "url": "https://www.youtube.com/watch?v=Zpw5miUyMZo"
+        },
+        {
+          "id": "gladiators-2026",
+          "kind": "review",
+          "publisher": "Gladiators Tribe",
+          "title": "Yonex VCORE 100 2026 review",
+          "author": "Greca",
+          "date": "2026-04-14",
+          "url": "https://www.youtube.com/watch?v=j_o-joaz8is"
         },
         {
           "id": "tw-vc108g",
@@ -2159,7 +2380,8 @@
           "sources": [
             "tw-2026",
             "tennisnerd-2026",
-            "tennisnerd-aero-2026"
+            "tennisnerd-aero-2026",
+            "rr-2026"
           ]
         },
         "power": {
@@ -2168,7 +2390,9 @@
           "sources": [
             "tw-2026",
             "tennisnerd-2026",
-            "tennisnerd-aero-2026"
+            "tennisnerd-aero-2026",
+            "rr-2026",
+            "tennisexpress-2026"
           ]
         },
         "launch": {
@@ -2185,7 +2409,9 @@
           "basis": "Heavy topspin, kick and biting slice from the fast swing and the spin grommets.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "rr-2026",
+            "tennisexpress-2026"
           ]
         },
         "stability": {
@@ -2193,7 +2419,8 @@
           "basis": "Calm in heavy baseline exchanges at 323 g, a little less so on off-centre hits.",
           "sources": [
             "tw-2026",
-            "tennisnerd-2026"
+            "tennisnerd-2026",
+            "tennisexpress-2026"
           ]
         },
         "comfort": {
@@ -2201,7 +2428,9 @@
           "basis": "Firm, but nothing harsh at contact; the flax filters vibration.",
           "sources": [
             "tw-2026",
-            "tennisnerd-aero-2026"
+            "tennisnerd-aero-2026",
+            "rr-2026",
+            "tennisexpress-2026"
           ]
         },
         "control": {
@@ -2210,7 +2439,8 @@
           "sources": [
             "tw-2026",
             "tennisnerd-2026",
-            "tennisnerd-aero-2026"
+            "tennisnerd-aero-2026",
+            "tennisexpress-2026"
           ]
         }
       },
@@ -2241,6 +2471,24 @@
           "author": "Jonas Eriksson",
           "date": "2026-11-01",
           "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/babolat-pure-aero-2026-review-pure-aero-98-and-pure-aero-100/70316"
+        },
+        {
+          "id": "rr-2026",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "Babolat Pure Aero 98 2026 review",
+          "author": "Luca Berg",
+          "date": "2026-01-23",
+          "url": "https://www.youtube.com/watch?v=vR8qYpTIVys"
+        },
+        {
+          "id": "tennisexpress-2026",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Babolat Pure Aero 98 2026 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2026-03-01",
+          "url": "https://tennisexpress.com/blogs/news/babolat-pure-aero-98-tennis-racquet-review"
         },
         {
           "id": "tw-bpa98r",
