@@ -167,6 +167,13 @@
                   "Blade 98 v10"
                 <span class="rpick-spec">
                   "61 RA · 16×19 · 98 sq in"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="blade100v10" id="rpick-card-blade100v10" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "Blade 100 v10"
+                <span class="rpick-spec">
+                  "61 RA · 16×19 · 100 sq in"
               <div aria-selected="false" class="rpick-option" data-rpick-value="clash100v3" id="rpick-card-clash100v3" role="option">
                 <span aria-hidden="true" class="rpick-check">
                   "✓"
@@ -191,6 +198,13 @@
             <div aria-labelledby="rpick-card-g3" class="rpick-group" role="group">
               <div class="rpick-brand" id="rpick-card-g3">
                 "Yonex"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="ezone982025" id="rpick-card-ezone982025" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "EZONE 98 2025"
+                <span class="rpick-spec">
+                  "63 RA · 16×19 · 98 sq in"
               <div aria-selected="false" class="rpick-option" data-rpick-value="ezone1002025" id="rpick-card-ezone1002025" role="option">
                 <span aria-hidden="true" class="rpick-check">
                   "✓"

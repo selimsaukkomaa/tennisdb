@@ -6,6 +6,282 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.28 — The Blade 100 v10 and the EZONE 98 2025
+
+**Date:** 2026-12-08
+**Base:** v1.27 (the Boom MP 2026 and the Ultra 100 v5)
+**Status:** data release. Two more of the nine rackets join: the Wilson Blade 100 v10, a 100, and
+the Yonex EZONE 98 2025, a 98, both with a 16×19. Each has its frame profile, a pairing for each
+of the 82 strings and hybrids, and seven gut setups. The app now has eighteen rackets. The
+owner's calls:
+- both profiles approved as drafted (2026-12-08);
+- the notes approved after a sample of five for each racket, with the gut ratings, then all 178
+  with the screens (2026-12-08).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The rackets
+
+- **In `racquets.json`:**
+  - `blade100v10`, Wilson Blade 100 v10, 100 sq in, 16×19, 61 RA;
+  - `ezone982025`, Yonex EZONE 98 2025, 98 sq in, 16×19, 63 RA.
+
+  These are Tennis Warehouse's lab figures. Both rackets come last in the file, so a first visit
+  still opens on the Regna 100. In the menu, the Blade 100 v10 comes second of five Wilsons,
+  after the Blade 98 v10, and the EZONE 98 2025 first of five Yonex frames.
+- **Which frames:**
+  - the Blade 100 v10 is the 2026 model, the 10th generation, on a constant 22 mm beam;
+  - the EZONE 98 2025 is the 8th generation, on a new mould.
+- **The Blade's profile:** five hands-on reviews and two articles, Tennis Warehouse's and
+  Wilson's product pages, used for construction and specs only.
+  - Reviews: TennisCompanion (a full playtest with scores), Tennisnerd (the whole V10 range, with
+    a section on the 100), Sportega (two testers, one playing the 100 against the 100 Pro), and
+    two videos, read from their transcripts (Solow Sports, and TennCom with two players).
+  - Specs: 318 g strung, 4 pts HL, swingweight 319, beam 22/22/22 mm.
+  - Construction: SI3D, the FortyFive° layup, the X-Loop shoulders and Direct Connect.
+- **The EZONE's profile:** five hands-on reviews and three articles, Tennis Warehouse's product
+  page and two of Yonex's, used for construction and specs only.
+  - Reviews: Tennis Warehouse (four testers), Tennisnerd, Tennis.com, Tennis Express (a written
+    playtest) and Rackets & Runners (a video, read from its transcript).
+  - Specs: 323 g strung, 6 pts HL, swingweight 320, beam 23.8/24.5/19.5 mm.
+  - Construction: the isometric head, the tapered inner frame, Minolon (silk in the sides of the
+    shaft), the Vibration Dampening Mesh in the handle, 2G-Namd Speed, and made in Japan.
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Blade 100 v10 | damped | medium | high | medium | medium | high | high | 7 |
+| EZONE 98 2025 | damped | medium | low | medium | high | high | high | 8 |
+
+- **The closest calls**, each flagged below: the Blade's feel and launch, and the EZONE's spin
+  and stability.
+
+## Tensions
+
+- **The rule** gives −1 to both: the Regna's tensions less 1 kg, as the Boom MP 2026.
+  - **Blade 100 v10:** the Regna's 100 sq in head and 16×19, so the density term is 0 and the
+    offset comes from the RA alone. 61 RA gives −0.57, so −1. It would stay −1 for any RA from
+    55 to 61.
+  - **EZONE 98 2025:** a 98 head on the Regna's 16×19, so the bed is a little denser: the density
+    term is −0.24 and the RA term −0.29, together −0.52, so −1. It would stay −1 for any RA from
+    57 to 63; at 64 it would be 0.
+- **The cap** caps nothing. The Blade is rated 47–57 lb, read as 21–26 kg, and the EZONE 45–60
+  lb, read as 20–27 kg; the highest tension after the shift is 25 kg on both. So all 178 items
+  (164 pairings, 14 gut setups) take the Regna's tensions less 1 kg. Ranges keep their width;
+  splits and prestretch move down whole.
+- **The minimum** floors nothing (the owner's call, 2026-12-01). The notes give the bands and
+  don't mention it.
+  - **Blade 100 v10:** one of 89 starts below 21 kg: Grapplesnake Soldier at 20–22, by 1 kg.
+    None is wholly below.
+  - **EZONE 98 2025:** none starts below 20 kg.
+
+## Notes
+
+- **164 pairing notes and 14 gut notes**, written to the note order with each profile as step 2:
+  the Blade's 50–63 words, median 61; the EZONE's 50–63, median 59. A sample of five for each
+  was approved first, then all 178.
+- **The texts:** as for the rackets before them, the band is stated in kilograms, a disputed
+  stiffness gets no figure, and no reviewer or player is named.
+  - **The Blade** is "flexible, muted" at 61 RA: soft, quiet contact, free depth that soft
+    strings add to, and a high launch that firm strings bring down and soft ones lift further.
+    Its notes name the open 16×19.
+  - **The EZONE** is "plush, damped" at 63 RA: muted feedback, easy depth, and a low line that
+    firm strings keep and soft ones lift. Its notes name the 98's 16×19.
+
+## Natural gut
+
+- **The Regna's seven setups** for each frame, at the Regna's tensions less 1 kg, with new notes.
+- **Ratings set for each frame** from its profile against the Regna's, one step per rating for
+  all seven setups:
+  - **Blade 100 v10:**
+    - power minus 2: medium against medium-high, as the Gravity Tour;
+    - spin 0: both medium, on the Regna's head and pattern;
+    - comfort plus 1: both high, on a softer 61 RA frame, as the Blade 98 and the Speed MP; one
+      review found it only reasonably comfortable, so not the Boom's plus 2;
+    - gut protection plus 1: a flexible frame without wide grommets, as the Blade 98.
+
+    One rating word differs: setup 7's power, Med-High to Medium.
+  - **EZONE 98 2025:**
+    - power minus 2: medium against medium-high;
+    - spin minus 1: medium, a 98 with a 16×19 and a low launch, as the Blade 98 and the Radical
+      MP;
+    - comfort plus 1: both high, a little softer and more damped than the Regna;
+    - gut protection plus 1: a little softer than the Regna, with a tighter bed that lets the
+      strings move less.
+
+    Three rating words differ: setups 1 and 6 go from Med-High to Medium in spin, and setup 7
+    from Med-High to Medium in power.
+- **The feel labels** are the Regna's on both frames: they describe the setup.
+
+## Tests
+
+- **The round trip** sets both new rackets aside as well (`ADDED_RACQUETS`: each racket, 82
+  pairings and 7 gut setups).
+- **Ten rackets** (the file keeps its name): the test runs on the data's eighteen. The menu lists
+  the Blade 100 v10 second under Wilson and the EZONE 98 2025 first under Yonex, with their
+  specs.
+- **Counts:**
+  - eighteen rackets in the menu, the compare menu and search;
+  - five Wilsons and five Yonex frames in `racquetGroups`;
+  - 126 gut setups.
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-08, then `--update-snapshots=all`:
+
+- **New:** two pixel views, "Blade 100 v10" and "EZONE 98 2025" (at both sizes), and four DOM
+  scenarios, each racket with Toroline and with Natural gut. That makes 33 views and 56
+  scenarios.
+- **Changed:**
+  - **The racket menu** gains the Blade 100 under Wilson and the EZONE 98 under Yonex. This
+    changes the "racket menu open" view at both sizes and its DOM scenario (two new options).
+  - **Three phone views** change where the pointer rests after the menu pick. The menu is two
+    options longer, so the pointer now rests over a different chip, or none:
+    - on the Boom MP 2026 it leaves Solinco, which loses its hover (282 pixels);
+    - on the Radical MP 2025 it rests on Solinco and shows that chip's hover (282 pixels);
+    - on the Pro Tour 630 it leaves Natural gut, which loses its hover (157 pixels).
+
+    All three are under the 0.1% tolerance but kept as real changes. The app itself is
+    unchanged.
+- **Restored:** twelve views differed only below the per-pixel threshold.
+
+---
+
+## Data corrections
+
+None: the rackets are new.
+
+## Flags left open
+
+Since v1.27, plus these. Where a review disagrees, the word rests on the others.
+
+**Blade 100 v10:**
+
+- **The reviews:** Sportega's two testers and its editorial team count as one reviewer, and
+  TennCom's two players as one. Not counted:
+  - Tennis Warehouse, which has reviewed only the Blade 100 Pro;
+  - Tennis Express and Tennis Gear Guide, which played only the 98s;
+  - Sturdy Racquets, whose page is shop copy without a playtest.
+- **Feel, the closest call.** "Damped"; "neutral" would split the difference.
+  - TennCom: very soft and flexing, plush and a little muted.
+  - Tennisnerd: the range muted, though cleaner than the v9.
+  - Sportega's second tester: less lively than the 100 Pro, with less feedback.
+  - Solow Sports: smooth.
+  - TennisCompanion alone: crisp and responsive, with less pocketing than it likes, despite the
+    61 RA.
+- **Launch** rests on TennisCompanion alone: higher than control frames with smaller heads, with
+  targets lowered over the net and flat drives harder to keep in. The others say nothing of
+  trajectory. "High"; "medium", as the Blade 98, if one review isn't enough.
+- **Power.** "Medium", one step above the Blade 98.
+  - TennisCompanion: moderately high (8.6). Tennisnerd: noticeably more than the 98, more free
+    power on serves. Sportega: easier energy.
+  - Solow Sports: tame and short of power. TennCom: little free power, but a punch on full
+    swings.
+  - Tennis Warehouse's spec listing says low-medium.
+- **Stability.** "Medium". TennisCompanion scores it 8.5 for its weight, with limited
+  plow-through and more mass wanted against heavy serves; TennCom finds it folds against pace;
+  Sportega finds the Blade's stability kept.
+- **Comfort.** "High"; "medium" would follow TennisCompanion, which finds it reasonably
+  comfortable but not a standout, and firmer off centre. TennCom finds it soft on the arm.
+- **Spin.** "Medium", as the Blade 98. TennisCompanion scores topspin 8.7 but says spin isn't its
+  defining trait; TennCom finds more than the Blade 98.
+- **Construction:**
+  - StableFeel+ is left out. Tennis Warehouse's product page lists it for the 100; Wilson's own
+    page doesn't, and Tennis Express and Sportega put StableFeel+ and Turbo Taper on the 98s
+    only.
+  - Wilson's page also lists Elite Spec Tolerance. Its name holds a word the `praise-price` rule
+    keeps out of shown text, so it is left out too; the rule isn't loosened.
+- **Specs:**
+  - RA: 61 (Tennis Warehouse and TennisCompanion, kept), 60 (Tennis Express), 62 (Sturdy
+    Racquets and Tennis Gear Guide). At 62 the offset would be 0 (−0.43).
+  - Solow Sports quotes 55 RA and a 314 swingweight.
+  - Balance: Sturdy Racquets says even, against Wilson's own 316 g with a 33 cm strung balance,
+    about 4 points head-light. The specs are Tennis Warehouse's, as TennisCompanion's.
+
+**EZONE 98 2025:**
+
+- **The reviews:** Rackets & Runners' is an early review, played with an injured ankle, against
+  the previous EZONE 98 and the DR 98. Tennis World Store's review didn't load: the site was
+  down.
+- **Spin, the closest call.** "Medium"; "high" would follow Tennis Warehouse.
+  - Tennis Warehouse: great access to spin (topspin 8.7).
+  - Rackets & Runners: more than average for a 98, short of the spin frames.
+  - Tennis.com: a conservatively spaced pattern, not a big spin producer.
+  - Tennisnerd: not the spinniest. Tennis Express: a touch flatter than the EZONE 100.
+- **Stability.** "High", as the Blade 98; "medium" would follow Tennis.com, which says
+  high-level players may want more against big shots.
+  - Tennis Warehouse lists plow-through as a positive, though two testers want more mass.
+  - Tennisnerd: above average for a 98, solid at a 320 swingweight.
+  - Tennis Express: stable and planted. Rackets & Runners: steady for its swingweight.
+- **Power.** "Medium".
+  - Tennis Express: control-leaning and lower-powered.
+  - Rackets & Runners: far more than average for a 98, with more easy depth and less top-end
+    pace than the previous model.
+  - Tennis Warehouse scores it 8.6, Tennis.com finds enough to respect, and Tennisnerd more than
+    before. Tennis Warehouse's spec listing says low-medium.
+- **Launch.** "Low", one step under the EZONE 100's "medium", as Tennis Express says it hits a
+  touch flatter. Tennisnerd and Tennis Express find a lower launch, Rackets & Runners a more
+  consistent, less launchy ball than before, Tennis.com an easy flat drive.
+- **Feel.** "Damped": all five find it plush and dampened. Tennis Warehouse and Tennis Express
+  find it close to the ball; Tennis.com finds minimal feedback and Rackets & Runners a mushy,
+  less close feel than the DR 98. The line says muted, not numb, and makes no claim either way
+  on closeness.
+- **Specs:**
+  - RA: 63 (Tennis Warehouse, kept), 62 (Tennis.com), 64 (Tennis Express); Rackets & Runners
+    measured 58 strung, and the previous model 63 on the same machine. At 64 the offset would be
+    0 (−0.38); at 62 it stays −1.
+  - Swingweight: 320 (Tennis Warehouse and Tennisnerd, kept), 318 (Tennis.com), 314 strung
+    (Rackets & Runners), 330 (Tennis Express).
+  - Balance: 6 pts HL (Tennis Warehouse and Tennis Express, kept), 4 (Tennis.com).
+- **Construction:**
+  - Rackets & Runners also names shockless grommets. No other source does, so they aren't
+    listed.
+  - The silk layer sits in the sides of the shaft (Tennis.com, Rackets & Runners); the EZONE
+    100's line says only the shaft.
+
+**Both frames:**
+
+- **Tension ranges:** both come from Tennis Warehouse's spec lists; Yonex gives the same 45–60
+  lb.
+
+## Verification
+
+`npm run check` passes: 402 Vitest tests, and the browser suite, 125 passed and 57 skipped on the
+Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  Percept's 89 notes last, and the fifteen added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the two new rackets at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.27 | v1.28 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 1,009,880 | 1,106,933 | +97,053 |
+| gzip | 126,321 | 133,630 | +7,309 bytes |
+
+All of it is data, measured as JSON:
+
+| | Total | Pairings | Gut setups | Racket and profile |
+|---|---:|---:|---:|---:|
+| Blade 100 v10 | 48,643 | 39,163 | 5,094 | 4,386 |
+| EZONE 98 2025 | 48,412 | 38,168 | 5,072 | 5,172 |
+
+The page now passes 1.1 MB, 134 KB compressed.
+
+## Still open
+
+Unchanged from v1.27, except:
+
+- **Nine more rackets:** eight of nine are in. The last is the Prince Tour 98 2026 in v1.30, the
+  first Prince, a new brand in the menu, on five reviews, its profile shown first, then a sample
+  of five notes, then the rest. The Head Radical Ti Midplus, a vintage frame, comes before it in
+  v1.29.
+
+---
+
 # v1.27 — The Boom MP 2026 and the Ultra 100 v5
 
 **Date:** 2026-12-08

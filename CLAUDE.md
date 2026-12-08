@@ -1,7 +1,7 @@
 # Strung
 
 Strung (this repo is `tennisdb`) is a tennis equipment database: how strings, hybrids, gut
-pairings and grips play in sixteen rackets, so a racket + string combination can be judged
+pairings and grips play in eighteen rackets, so a racket + string combination can be judged
 without searching around. The racket + string choice is the centre of the app. It ships as a
 PWA on GitHub Pages (`https://selimsaukkomaa.github.io/tennisdb/`) and as an iOS app
 (Capacitor). It was called EquipDB until v0.993, and was a personal tool with a stringing log
@@ -198,12 +198,12 @@ npm run build:ios    # build + cap sync ios; then npm run ios:open or run from X
 - Racquets are data-driven. A new frame needs a `racquets.json` entry with its frame profile,
   a pairing (tension and note) in `pairings.json` for every string and hybrid, and optionally
   gut pairings; `tests/unit/ten-rackets.test.ts` proves the UI follows for the data's rackets
-  (ten since v1.18, twelve since v1.24, fourteen since v1.26, sixteen since v1.27; its fixture
-  leaves out the Clash 100 v3's gut setups, so one racket still has none). The menu orders
-  brands A–Z, then models A–Z with numbers by value, so the Pure Aero 98 2026 comes before the
-  Pure Aero 2026 (`racquetGroups`); the first in `racquets.json` is where a first visit opens.
-  Brand colours are per brand in CSS and need nothing. Views read pairings through
-  `src/core/pairings.ts`, never directly.
+  (ten since v1.18, twelve since v1.24, fourteen since v1.26, sixteen since v1.27, eighteen since
+  v1.28; its fixture leaves out the Clash 100 v3's gut setups, so one racket still has none).
+  The menu orders brands A–Z, then models A–Z with numbers by value, so the Pure Aero 98 2026
+  comes before the Pure Aero 2026 (`racquetGroups`); the first in `racquets.json` is where a
+  first visit opens. Brand colours are per brand in CSS and need nothing. Views read pairings
+  through `src/core/pairings.ts`, never directly.
 
 ## Visual baselines
 
@@ -211,11 +211,11 @@ Until v1.6 every view was compared with the v0.990 page; that comparison was ret
 redesign in v1.7. The app is now checked against its own approved baselines
 (`tests/visual/baselines`):
 
-- pixel baselines (`tests/visual/views.spec.ts`): 31 views at 1440×900 and 390×844, the first
+- pixel baselines (`tests/visual/views.spec.ts`): 33 views at 1440×900 and 390×844, the first
   screen or a close-up, threshold 0.1, at most 0.1% of pixels differing. Made on macOS and run
   only there: CI runs Linux, which renders text differently. Run `npm run check` on the Mac
   before every release.
-- DOM baselines (`tests/visual/dom.spec.ts`): 52 scenarios, the rendered DOM normalised to
+- DOM baselines (`tests/visual/dom.spec.ts`): 56 scenarios, the rendered DOM normalised to
   text (`tests/visual/dom.ts`; elements that don't render are left out). Run everywhere, CI
   included. Steps click, type, pick an option, press a key or reload (which keeps what the page
   stored); each test starts with empty storage.
@@ -234,7 +234,8 @@ click the view tests pause 150 ms: panels focus their fields 10 ms after opening
 click must not race that timer. After a pick from the racket menu the pointer rests where the
 option was, so a view can show a hover there; a racket added to the menu moves the options and
 can change it (v1.24: the Pure Aero 2026 phone view, the Grapplesnake chip; v1.26: three
-Babolat phone views; v1.27: the Pro Tour 630 and Pure Drive 2025 phone views).
+Babolat phone views; v1.27: the Pro Tour 630 and Pure Drive 2025 phone views; v1.28: the Boom MP
+2026, Pro Tour 630 and Radical MP 2025 phone views).
 
 Fonts are vendored in `src/assets/fonts`, and the tests block every request that isn't local.
 They also pin `navigator.platform` to a Mac (`tests/visual/support.ts`): the palette's shortcut
@@ -244,18 +245,18 @@ The data is still compared with v0.990's (`tests/data/legacy-roundtrip.test.ts`)
 to the v0.990 shape, with every declared data change applied to the v0.990 blob
 (`tests/data/v0990-changes.ts`), it must equal v0.990's value for value. Rackets added since
 (`ADDED_RACQUETS` in that test: the Pure Drive 2025, the EZONE 100 2025, the Pure Aero 2026, the
-Pro Staff 97 Classic, the Blade 98 v10, the Speed MP 2026, the Clash 100 v3, the VCORE 100
-2026, the Pure Aero 98 2026, the Radical MP 2025, the Gravity Tour 2025, the Boom MP 2026 and
-the Ultra 100 v5) are set aside first, their pairing and gut counts asserted, since v0.990 had
-none of them. The three original rackets' 267 notes, revised in v1.19, are applied last, each
-replaced whole by its text in `scripts/revise-notes.json`, so a later edit to one of them still
-fails the test. v1.20's grip and gut string texts are applied the same way from
-`scripts/revise-grips.json`, which also holds the About boxes and the gut intro it revised; those are undone on the copy before it is
-compared with v0.990's page. v1.21's string and hybrid feel texts (summary and feel line) come
-from `scripts/revise-feel.json` the same way, and v1.22's notes without praise or price words
-from `scripts/revise-note-words.json` (the three original rackets' 38, after v1.19's texts).
-v1.25's Percept notes for its neutral feel come last, from `scripts/revise-percept-notes.json`
-(all 89, after v1.22's texts).
+Pro Staff 97 Classic, the Blade 98 v10, the Speed MP 2026, the Clash 100 v3, the VCORE 100 2026,
+the Pure Aero 98 2026, the Radical MP 2025, the Gravity Tour 2025, the Boom MP 2026, the Ultra 100
+v5, the Blade 100 v10 and the EZONE 98 2025) are set aside first, their pairing and gut counts
+asserted, since v0.990 had none of them. The three original rackets' 267 notes, revised in v1.19,
+are applied last, each replaced whole by its text in `scripts/revise-notes.json`, so a later edit
+to one of them still fails the test. v1.20's grip and gut string texts are applied the same way
+from `scripts/revise-grips.json`, which also holds the About boxes and the gut intro it revised;
+those are undone on the copy before it is compared with v0.990's page. v1.21's string and hybrid
+feel texts (summary and feel line) come from `scripts/revise-feel.json` the same way, and v1.22's
+notes without praise or price words from `scripts/revise-note-words.json` (the three original
+rackets' 38, after v1.19's texts). v1.25's Percept notes for its neutral feel come last, from
+`scripts/revise-percept-notes.json` (all 89, after v1.22's texts).
 
 ## Data validation
 

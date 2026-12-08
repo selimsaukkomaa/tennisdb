@@ -183,6 +183,24 @@ const SCENARIOS: Scenario[] = [
     name: 'Ultra 100 v5, Natural gut',
     steps: [...racquet('ultra100v5'), '#btn-gut'],
   },
+  // the Blade 100 v10 and the EZONE 98 2025 (v1.28): the Regna's tensions less 1 kg, their own
+  // gut ratings
+  {
+    name: 'Blade 100 v10, Toroline',
+    steps: racquet('blade100v10'),
+  },
+  {
+    name: 'Blade 100 v10, Natural gut',
+    steps: [...racquet('blade100v10'), '#btn-gut'],
+  },
+  {
+    name: 'EZONE 98 2025, Toroline',
+    steps: racquet('ezone982025'),
+  },
+  {
+    name: 'EZONE 98 2025, Natural gut',
+    steps: [...racquet('ezone982025'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

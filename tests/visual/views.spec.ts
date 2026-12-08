@@ -69,6 +69,10 @@ const VIEWS: View[] = [
   // Regna's tensions.
   { name: 'Boom MP 2026', clicks: racquet('boommp2026') },
   { name: 'Ultra 100 v5', clicks: racquet('ultra100v5') },
+  // The fourteenth and fifteenth (v1.28): a fifth Wilson and a fifth Yonex, both at the Regna's
+  // tensions less 1 kg.
+  { name: 'Blade 100 v10', clicks: racquet('blade100v10') },
+  { name: 'EZONE 98 2025', clicks: racquet('ezone982025') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

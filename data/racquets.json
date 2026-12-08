@@ -3373,5 +3373,433 @@
         }
       ]
     }
+  },
+  {
+    "id": "blade100v10",
+    "brand": "Wilson",
+    "model": "Blade 100 v10",
+    "headSizeSqIn": 100,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 61,
+    "profile": {
+      "edition": "The 2026 model, the 10th generation, on a constant 22 mm beam.",
+      "released": 2026,
+      "summary": "A 100 with a constant 22 mm beam in braided graphite and basalt, flexible at 61 RA, on an open 16×19, with a softer hoop and a stiffer throat. Head-light at 318 g strung, with a 319 swingweight. Depth comes more easily than from a smaller control frame and the ball flies higher; contact is soft and muted, and heavy pace can push it around.",
+      "construction": [
+        {
+          "name": "SI3D",
+          "text": "A flexible hoop and a stiffer throat: the hoop holds the ball on the strings, the throat adds pace and spin.",
+          "sources": [
+            "wilson-b100-2026",
+            "tenniscompanion-2026"
+          ]
+        },
+        {
+          "name": "FortyFive°",
+          "text": "Carbon fibres laid at 45° to tune how the frame bends, for flex and feel.",
+          "sources": [
+            "tw-wb1001"
+          ]
+        },
+        {
+          "name": "X-Loop",
+          "text": "The Blade's shoulder geometry, for stability and feel.",
+          "sources": [
+            "wilson-b100-2026"
+          ]
+        },
+        {
+          "name": "Direct Connect",
+          "text": "The end cap fused to the handle, for a more direct feel through the grip.",
+          "sources": [
+            "tw-wb1001"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 318,
+        "balancePtsHL": 4,
+        "swingweight": 319,
+        "beamMm": [
+          22,
+          22,
+          22
+        ],
+        "sources": [
+          "tw-wb1001",
+          "tenniscompanion-2026",
+          "wilson-b100-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "damped",
+          "basis": "Soft and flexing at contact, on the muted side, with little sting; feedback on touch shots is modest.",
+          "sources": [
+            "tenncom-2026",
+            "tennisnerd-2026",
+            "sportega-2026",
+            "solow-2026"
+          ]
+        },
+        "power": {
+          "word": "medium",
+          "basis": "More free depth than a smaller control frame: serves and blocked returns get help, while full swings still supply most of the pace.",
+          "sources": [
+            "tenniscompanion-2026",
+            "tennisnerd-2026",
+            "sportega-2026",
+            "tenncom-2026"
+          ]
+        },
+        "launch": {
+          "word": "high",
+          "basis": "A higher arc than a smaller control frame's: the ball carries deep, topspin brings it down, and flat drives are harder to keep in.",
+          "sources": [
+            "tenniscompanion-2026"
+          ]
+        },
+        "spin": {
+          "word": "medium",
+          "basis": "Plenty of topspin and kick from the open 16×19, with the swing doing more of the work than the frame.",
+          "sources": [
+            "tenniscompanion-2026",
+            "tenncom-2026"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady for its weight on most balls, with limited plow-through; heavy pace and big serves can push it around.",
+          "sources": [
+            "tenniscompanion-2026",
+            "tenncom-2026"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "Easy on the arm: the flexible frame passes little shock, though off-centre hits feel firmer.",
+          "sources": [
+            "tenncom-2026",
+            "tenniscompanion-2026"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Predictable for a 100, with a forgiving sweet spot; less pinpoint than a smaller head, and hard, flat swings can carry long.",
+          "sources": [
+            "tenniscompanion-2026",
+            "tennisnerd-2026",
+            "solow-2026",
+            "sportega-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tenniscompanion-2026",
+          "kind": "review",
+          "publisher": "TennisCompanion",
+          "title": "Wilson Blade 100 v10 review: a more accessible Blade?",
+          "author": "Jon Crim",
+          "date": "2026-11-05",
+          "url": "https://tenniscompanion.org/wilson-blade-100-v10/"
+        },
+        {
+          "id": "tennisnerd-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Wilson Blade V10 review",
+          "author": "Jonas Eriksson",
+          "date": "2026-04-16",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/wilson-blade-v10-review/65231"
+        },
+        {
+          "id": "solow-2026",
+          "kind": "review",
+          "publisher": "Solow Sports",
+          "title": "Wilson Blade 100 v10 tennis racket review",
+          "date": "2026-04-23",
+          "url": "https://www.youtube.com/watch?v=q5RGj69z4DM"
+        },
+        {
+          "id": "tenncom-2026",
+          "kind": "review",
+          "publisher": "TennCom",
+          "title": "2026 Blade 100 vs. Speed MP",
+          "author": "Beckett, Simon",
+          "date": "2026-06-10",
+          "url": "https://www.youtube.com/watch?v=iJ_HTBdRnE8"
+        },
+        {
+          "id": "sportega-2026",
+          "kind": "review",
+          "publisher": "Sportega",
+          "title": "Review: the Wilson Blade V10",
+          "author": "Zdeněk Hrabálek and the Sportega editorial team",
+          "date": "2026-04-15",
+          "url": "https://www.sportega.ie/s/review-the-wilson-blade-v10-a-great-new-product-line-with-more-control-and-stability/p10000339"
+        },
+        {
+          "id": "tw-wb1001",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Wilson Blade 100 v10",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Wilson_Blade_100_v10/descpageRCWILSON-WB1001.html"
+        },
+        {
+          "id": "wilson-b100-2026",
+          "kind": "article",
+          "publisher": "Wilson",
+          "title": "Blade 100 V10 Tennis Racket",
+          "date": "2026",
+          "url": "https://www.wilson.com/en-us/products/blade-100-v10-tennis-racket-wr20820"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ezone982025",
+    "brand": "Yonex",
+    "model": "EZONE 98 2025",
+    "headSizeSqIn": 98,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 63,
+    "profile": {
+      "edition": "The 2025 model, the 8th generation, on a new mould.",
+      "released": 2025,
+      "summary": "A 98 with an isometric head and a 23.8/24.5/19.5 mm beam, thicker at the top of the hoop, in high-modulus graphite with carbon nanotubes, 63 RA, on a 16×19, with silk in the shaft and a mesh in the handle. Head-light at 323 g strung, with a 320 swingweight. The ball flies low and deep, contact is plush and muted, and placement is precise.",
+      "construction": [
+        {
+          "name": "Isometric head",
+          "text": "A squarer head, for a larger sweet spot; the top of the hoop is longer, wider and thicker, for power and forgiveness.",
+          "sources": [
+            "yonex-ez98-2025",
+            "yonex-tech-2025",
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "rr-2024"
+          ]
+        },
+        {
+          "name": "Tapered inner frame",
+          "text": "The inside of the hoop is cut back so the frame bends more at impact and holds the ball longer on the strings.",
+          "sources": [
+            "yonex-tech-2025",
+            "tw-ez98bb",
+            "tenniscom-2025",
+            "rr-2024"
+          ]
+        },
+        {
+          "name": "Minolon",
+          "text": "A fine, net-like layer of silk threads in the sides of the shaft, to soften the response.",
+          "sources": [
+            "yonex-ez98-2025",
+            "yonex-tech-2025",
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "rr-2024"
+          ]
+        },
+        {
+          "name": "Vibration Dampening Mesh",
+          "text": "A mesh wrapped round the graphite in the handle, to filter vibration before it reaches the hand.",
+          "sources": [
+            "yonex-ez98-2025",
+            "tenniscom-2025",
+            "tennisexpress-2025",
+            "rr-2024"
+          ]
+        },
+        {
+          "name": "2G-Namd Speed",
+          "text": "High-modulus graphite fibres bound with carbon nanotubes, for flex with a quick snapback.",
+          "sources": [
+            "yonex-ez98-2025",
+            "tw-ez98bb",
+            "tennisexpress-2025"
+          ]
+        },
+        {
+          "name": "Made in Japan",
+          "text": "The frame is made in Japan.",
+          "sources": [
+            "yonex-ez98-2025"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 323,
+        "balancePtsHL": 6,
+        "swingweight": 320,
+        "beamMm": [
+          23.8,
+          24.5,
+          19.5
+        ],
+        "sources": [
+          "tw-ez98bb",
+          "tw-2025",
+          "tennisexpress-2025",
+          "yonex-ez98-2025"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "damped",
+          "basis": "Plush and quiet at contact, with long dwell and pocketing; the damping keeps feedback muted, short of numb.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "rr-2024",
+            "tennisexpress-2025"
+          ]
+        },
+        "power": {
+          "word": "medium",
+          "basis": "Easy depth for a 98 from the thicker upper hoop; a full swing still supplies the pace, and short swings land shallow.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tenniscom-2025",
+            "rr-2024",
+            "tennisexpress-2025"
+          ]
+        },
+        "launch": {
+          "word": "low",
+          "basis": "A low, penetrating line that flattens out easily; depth comes without a high arc.",
+          "sources": [
+            "tennisnerd-2025",
+            "tennisexpress-2025",
+            "rr-2024",
+            "tenniscom-2025"
+          ]
+        },
+        "spin": {
+          "word": "medium",
+          "basis": "Good topspin and kick for a 98 from a quick swing; the tighter 16×19 favours flat drives over heavy spin.",
+          "sources": [
+            "tw-2025",
+            "rr-2024",
+            "tenniscom-2025",
+            "tennisnerd-2025",
+            "tennisexpress-2025"
+          ]
+        },
+        "stability": {
+          "word": "high",
+          "basis": "Solid and steady on off-centre hits and against pace; the heaviest hitters may want more mass behind the ball.",
+          "sources": [
+            "tw-2025",
+            "tennisnerd-2025",
+            "tennisexpress-2025",
+            "rr-2024"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "Easy on the arm: the soft flex and the damping filter shock, on mis-hits too.",
+          "sources": [
+            "tw-2025",
+            "tenniscom-2025",
+            "tennisexpress-2025",
+            "rr-2024",
+            "tennisnerd-2025"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Precise and predictable, with a forgiving sweet spot and a steady trajectory, on groundstrokes, returns and volleys.",
+          "sources": [
+            "tw-2025",
+            "tennisexpress-2025",
+            "rr-2024",
+            "tenniscom-2025"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2025",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Yonex EZONE 98 (2025) review",
+          "author": "Michelle, Troy, Chris, Oak",
+          "date": "2025-02",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/EZ98BBreview.html"
+        },
+        {
+          "id": "tennisnerd-2025",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Yonex EZONE 98 review",
+          "author": "Jonas Eriksson",
+          "date": "2025-01-02",
+          "url": "https://www.tennisnerd.net/gear/racquets/yonex-ezone-98-review-2/43551"
+        },
+        {
+          "id": "tenniscom-2025",
+          "kind": "review",
+          "publisher": "Tennis.com",
+          "title": "Yonex EZONE 98 review",
+          "author": "Jon Levey",
+          "date": "2025-03-15",
+          "url": "https://www.tennis.com/news/articles/racquet-review-yonex-ezone-98-powerful-control-performance"
+        },
+        {
+          "id": "tennisexpress-2025",
+          "kind": "review",
+          "publisher": "Tennis Express",
+          "title": "Yonex EZONE 98 tennis racket review",
+          "author": "Sam Jones",
+          "date": "2025-01-10",
+          "url": "https://tennisexpress.com/blogs/news/yonex-ezone-98-tennis-racquet-review"
+        },
+        {
+          "id": "rr-2024",
+          "kind": "review",
+          "publisher": "Rackets & Runners",
+          "title": "2025 Yonex EZONE 98 initial review",
+          "author": "Luca Berg",
+          "date": "2024-12-11",
+          "url": "https://www.youtube.com/watch?v=WjZmlDdA6XE"
+        },
+        {
+          "id": "tw-ez98bb",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Yonex EZONE 98 (2025)",
+          "date": "2025",
+          "url": "https://www.tennis-warehouse.com/Yonex_EZONE_98_2025/descpageRCYONEX-EZ98BB.html"
+        },
+        {
+          "id": "yonex-tech-2025",
+          "kind": "article",
+          "publisher": "Yonex",
+          "title": "EZONE: Play full power",
+          "date": "2025",
+          "url": "https://www.yonex.com/ezone2025"
+        },
+        {
+          "id": "yonex-ez98-2025",
+          "kind": "article",
+          "publisher": "Yonex",
+          "title": "EZONE 98",
+          "date": "2025",
+          "url": "https://www.yonex.com/tennis/racquets/ezone/ez98"
+        }
+      ]
+    }
   }
 ]
