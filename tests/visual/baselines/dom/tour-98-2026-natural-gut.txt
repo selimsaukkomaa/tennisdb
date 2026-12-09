@@ -1,0 +1,614 @@
+" "
+<div id="topbar">
+  " "
+  <div class="topbar-inner">
+    " "
+    <h1 class="topbar-mark">
+      "strung"
+    " "
+    <span class="topbar-div">
+    " "
+    <div class="category-switcher" id="topbar-cats">
+      " "
+      <button class="cat-active" data-nav-category="strings" id="btn-cat-strings">
+        "Strings"
+      " "
+      <button class="cat-inactive" data-nav-category="grips" id="btn-cat-grips">
+        "Grips"
+      " "
+    <span class="topbar-spacer">
+    " "
+    <button aria-label="Search everything" class="topbar-btn" id="btn-palette" type="button">
+      " "
+      <span class="topbar-btn-icon">
+        "🔍"
+      <span class="topbar-btn-label">
+        "Search"
+      <kbd id="palette-kbd">
+        "⌘K"
+      " "
+    <button aria-expanded="false" class="topbar-btn" id="btn-filters" type="button">
+      " "
+      <span class="topbar-btn-icon">
+        "⚙"
+      <span class="topbar-btn-label">
+        "Filters"
+      " "
+<div aria-live="polite" class="compare-bar hidden" id="compare-bar">
+  " "
+  <div class="compare-bar-inner">
+    " "
+    <span class="compare-count" id="compare-count">
+      "0 / 4"
+    " "
+    <div class="compare-chips" id="compare-chips">
+    " "
+    <button class="compare-btn-primary" disabled="" id="compare-open">
+      "Select 2 more"
+    " "
+    <button class="compare-btn-secondary" id="compare-clear">
+      "Clear"
+    " "
+<div aria-label="Compare strings" aria-modal="true" class="compare-modal hidden" id="compare-modal" role="dialog">
+  " "
+  <div class="compare-modal-backdrop">
+  " "
+  <div class="compare-modal-panel">
+    " "
+    <div class="compare-modal-header">
+      " "
+      <h2>
+        "Compare"
+      " "
+      <div class="compare-racquet" id="compare-racquet">
+      " "
+      <button aria-label="Close" class="compare-modal-close" id="compare-modal-close">
+        "✕"
+      " "
+    <div class="compare-modal-body" id="compare-modal-body">
+    " "
+<div class="container">
+  " "
+  <div class="cat-visible category-content" id="strings-content" style="display: block;">
+    " "
+    <div class="selector" id="selector">
+      " "
+      <div class="sel-title">
+        <span class="sel-racquet" data-sel-racquet="">
+          "Tour 98 2026"
+        <span class="sel-x">
+          "×"
+        <span class="sel-strings" data-sel-strings="">
+          "Natural gut"
+      " "
+      <div class="sel-spec">
+        <span class="sel-spec-text" data-sel-spec="">
+          "Prince · 64 RA · 16×19 · 98 sq in"
+      " "
+      <div class="sel-row">
+        <span class="sel-label">
+          "Racket"
+        <div class="rpick" data-rpick="card">
+          <button aria-controls="rpick-card-list" aria-expanded="false" aria-haspopup="listbox" class="rpick-button" data-rpick-toggle="" type="button">
+            <span class="rpick-current" data-rpick-current="">
+              "Tour 98 2026"
+            <span aria-hidden="true" class="rpick-caret">
+              "▾"
+      " "
+      <div class="sel-row">
+        <span class="sel-label">
+          "Strings"
+        <div class="switcher" id="strings-switcher">
+          " "
+          <button class="inactive" data-nav-brand="toroline" id="btn-toroline">
+            "Toroline"
+          " "
+          <button class="inactive" data-nav-brand="solinco" id="btn-solinco">
+            "Solinco"
+          " "
+          <button class="inactive" data-nav-brand="yonex" id="btn-yonex">
+            "Yonex"
+          " "
+          <button class="inactive" data-nav-brand="restring" id="btn-restring">
+            "ReString"
+          " "
+          <button class="inactive" data-nav-brand="grapplesnake" id="btn-grapplesnake">
+            "Grapplesnake"
+          " "
+          <button class="inactive" data-nav-brand="luxilon" id="btn-luxilon">
+            "Luxilon"
+          " "
+          <button class="inactive" data-nav-brand="tourna" id="btn-tourna">
+            "Tourna"
+          " "
+          <button class="active-gut gut-choice" data-nav-brand="gut" id="btn-gut">
+            "Natural gut"
+          " "
+      <div class="sel-frame" data-frame="">
+        <div class="frame-row sel-row">
+          <span class="sel-label">
+            "Frame"
+          <ul aria-label="Frame character" class="frame-traits">
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Feel"
+              " "
+              <span class="frame-trait-word">
+                "crisp"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Power"
+              " "
+              <span class="frame-trait-word">
+                "medium"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Launch"
+              " "
+              <span class="frame-trait-word">
+                "high"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Spin"
+              " "
+              <span class="frame-trait-word">
+                "high"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Stability"
+              " "
+              <span class="frame-trait-word">
+                "medium"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Comfort"
+              " "
+              <span class="frame-trait-word">
+                "high"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Control"
+              " "
+              <span class="frame-trait-word">
+                "high"
+          <button aria-controls="frame-details" aria-expanded="false" class="frame-toggle" data-frame-toggle="" type="button">
+            "Details"
+            <span aria-hidden="true" class="frame-caret">
+              "▾"
+        " "
+    <div id="racquet-pages">
+      " "
+      <div data-racquet-page="tour982026" id="tour982026-content" style="display: block;">
+        " "
+        <div class="active gut-view" data-racquet="tour982026" id="tour982026-gut-section">
+          <div class="gut-intro">
+            <div class="gut-intro-blurb">
+              "Natural gut is made from cow serosa fibers; its elasticity gives it its comfort and power. Two configurations are practical:"
+              <strong>
+                "⬆ gut mains"
+              "(max power & feel) or"
+              <strong>
+                "⬇ gut crosses"
+              "(max spin & control, with longer gut life since crosses move less)."
+            <div class="gut-intro-cards">
+              <div class="gut-intro-card" data-brand="gut">
+                <div class="gut-intro-title">
+                  "Babolat VS Touch"
+                <div class="gut-intro-gauges">
+                  "1.30 / 16 · 1.35 / 15L"
+                <div class="gut-intro-desc">
+                  "Babolat's natural gut, made since 1925. BT7 Thermogut coating for moisture resistance. Holds tension well."
+                <div class="gut-intro-price">
+                  "~€42-50/set"
+              <div class="gut-intro-card" data-brand="gut">
+                <div class="gut-intro-title">
+                  "Wilson Natural Gut"
+                <div class="gut-intro-gauges">
+                  "1.25 / 17 · 1.30 / 16"
+                <div class="gut-intro-desc">
+                  "Historically manufactured by Babolat for Wilson. Often plays similarly to VS Touch with a different coating. The 17 gauge (1.25) is thinner than any VS Touch gauge (1.30)."
+                <div class="gut-intro-price">
+                  "~€35-42/set"
+          <div class="gut-table-wrap">
+            <table class="gut-table">
+              <thead>
+                <tr>
+                  <th>
+                    "Config"
+                  <th>
+                    "Mains"
+                  <th>
+                    "Crosses"
+                  <th>
+                    "Feel"
+                  <th>
+                    "Power"
+                  <th>
+                    "Spin"
+                  <th>
+                    "Comfort"
+                  <th title="How well the cross protects gut mains; only applies to gut-mains config">
+                    "Gut Protection"
+                  <th>
+                    "Tension (kg)"
+                  <th>
+                    "Notes"
+              <tbody>
+                <tr data-config="gut-mains" data-id="gh-tour982026-1">
+                  <td class="gut-config-cell gut-config-mains">
+                    <span class="gut-config-icon">
+                      "⬆"
+                    <span class="gut-config-label">
+                      "Gut Mains"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="gut">
+                      <span class="gut-string-name">
+                        "Babolat VS Touch"
+                      <span class="gut-string-gauge">
+                        "1.30 / 16"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="luxilon">
+                      <span class="gut-string-name">
+                        "ALU Power"
+                      <span class="gut-string-gauge">
+                        "1.25 / 16L"
+                  <td class="gut-feel-cell">
+                    "Plush · Powerful"
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Very High"
+                      <div class="bar">
+                        <div class="bar-fill power" style="width: 86%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Med-High"
+                      <div class="bar">
+                        <div class="bar-fill spin" style="width: 62%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Excellent"
+                      <div class="bar">
+                        <div class="bar-fill comfort" style="width: 90%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "High"
+                      <div class="bar">
+                        <div class="bar-fill gut-protection" style="width: 81%;">
+                  <td class="gut-tension-cell">
+                    <span class="tension-side">
+                      "Mains 26 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
+                  <td class="gut-notes-cell">
+                    "Gut mains over ALU Power crosses. On the crisp 64 RA 98 the gut softens the solid impact and lifts the moderate free power, so slower swings find depth, while the feedback stays clear; the firm, smooth cross keeps the arc from climbing past its high line. A round cross costs little spin and spares the gut. 26/24 kg."
+                <tr data-config="gut-mains" data-id="gh-tour982026-2">
+                  <td class="gut-config-cell gut-config-mains">
+                    <span class="gut-config-icon">
+                      "⬆"
+                    <span class="gut-config-label">
+                      "Gut Mains"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="gut">
+                      <span class="gut-string-name">
+                        "Babolat VS Touch"
+                      <span class="gut-string-gauge">
+                        "1.30 / 16"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="toroline">
+                      <span class="gut-string-name">
+                        "Caviar"
+                      <span class="gut-string-gauge">
+                        "1.20 / 17"
+                  <td class="gut-feel-cell">
+                    "Med-Firm · Lively"
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "High"
+                      <div class="bar">
+                        <div class="bar-fill power" style="width: 78%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "High"
+                      <div class="bar">
+                        <div class="bar-fill spin" style="width: 80%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Excellent"
+                      <div class="bar">
+                        <div class="bar-fill comfort" style="width: 90%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Medium"
+                      <div class="bar">
+                        <div class="bar-fill gut-protection" style="width: 49%;">
+                  <td class="gut-tension-cell">
+                    <span class="tension-side">
+                      "Mains 26 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
+                  <td class="gut-notes-cell">
+                    "Gut mains over Caviar hex crosses: more bite than with ALU Power, at the cost of gut life, as the hex edges saw at the mains. On the 64 RA 98 the gut softens the solid impact and lifts the moderate power; the firm cross keeps the response lively and the high arc in check. Bite plus snapback. A frequent-restring setup. 26/23 kg."
+                <tr data-config="gut-mains" data-id="gh-tour982026-3">
+                  <td class="gut-config-cell gut-config-mains">
+                    <span class="gut-config-icon">
+                      "⬆"
+                    <span class="gut-config-label">
+                      "Gut Mains"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="gut">
+                      <span class="gut-string-name">
+                        "Wilson Natural Gut"
+                      <span class="gut-string-gauge">
+                        "1.25 / 17"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="luxilon">
+                      <span class="gut-string-name">
+                        "ALU Power Soft"
+                      <span class="gut-string-gauge">
+                        "1.25 / 16L"
+                  <td class="gut-feel-cell">
+                    "Plush · Soft"
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Very High"
+                      <div class="bar">
+                        <div class="bar-fill power" style="width: 88%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Medium"
+                      <div class="bar">
+                        <div class="bar-fill spin" style="width: 52%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Very Good"
+                      <div class="bar">
+                        <div class="bar-fill comfort" style="width: 85%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Very High"
+                      <div class="bar">
+                        <div class="bar-fill gut-protection" style="width: 87%;">
+                  <td class="gut-tension-cell">
+                    <span class="tension-side">
+                      "Mains 25 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
+                  <td class="gut-notes-cell">
+                    "Thin Wilson 17 gut mains over ALU Power Soft crosses, the softest of these gut setups. On the crisp 64 RA 98 it turns the solid impact soft and lifts the moderate free power to very high; the arc, high for a 98, climbs further. Two round strings give modest spin, toward flatter drives; the smooth cross spares the gut. 25/23 kg."
+                <tr data-config="gut-crosses" data-id="gh-tour982026-4">
+                  <td class="gut-config-cell gut-config-crosses">
+                    <span class="gut-config-icon">
+                      "⬇"
+                    <span class="gut-config-label">
+                      "Gut Crosses"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="toroline">
+                      <span class="gut-string-name">
+                        "Caviar"
+                      <span class="gut-string-gauge">
+                        "1.24 / 16L"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="gut">
+                      <span class="gut-string-name">
+                        "Babolat VS Touch"
+                      <span class="gut-string-gauge">
+                        "1.30 / 16"
+                  <td class="gut-feel-cell">
+                    "Med-Firm · Crisp"
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Med-High"
+                      <div class="bar">
+                        <div class="bar-fill power" style="width: 68%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "High"
+                      <div class="bar">
+                        <div class="bar-fill spin" style="width: 80%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Very Good"
+                      <div class="bar">
+                        <div class="bar-fill comfort" style="width: 85%;">
+                  <td>
+                    <span class="gut-dash">
+                      "—"
+                  <td class="gut-tension-cell">
+                    <span class="tension-side">
+                      "Mains 24 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 26"
+                  <td class="gut-notes-cell">
+                    "Caviar hex mains over gut crosses: the mains set spin and a low launch, the gut adds power, feel and comfort. On the crisp 64 RA 98 the firm mains bring the high arc down to a driving line and keep feedback clear, while the gut takes the edge off the solid impact. As crosses the gut lasts longer. 24/26 kg."
+                <tr data-config="gut-crosses" data-id="gh-tour982026-5">
+                  <td class="gut-config-cell gut-config-crosses">
+                    <span class="gut-config-icon">
+                      "⬇"
+                    <span class="gut-config-label">
+                      "Gut Crosses"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="toroline">
+                      <span class="gut-string-name">
+                        "O-Toro Tour"
+                      <span class="gut-string-gauge">
+                        "1.25 / 16L"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="gut">
+                      <span class="gut-string-name">
+                        "Babolat VS Touch"
+                      <span class="gut-string-gauge">
+                        "1.30 / 16"
+                  <td class="gut-feel-cell">
+                    "Firm · Crisp"
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Med-High"
+                      <div class="bar">
+                        <div class="bar-fill power" style="width: 60%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Med-High"
+                      <div class="bar">
+                        <div class="bar-fill spin" style="width: 74%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Excellent"
+                      <div class="bar">
+                        <div class="bar-fill comfort" style="width: 90%;">
+                  <td>
+                    <span class="gut-dash">
+                      "—"
+                  <td class="gut-tension-cell">
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 25"
+                  <td class="gut-notes-cell">
+                    "O-Toro Tour hex mains at 1.10 kg/mm over gut crosses. On the crisp 64 RA 98 the firm, tension-stable mains hold the high arc down and keep the feedback sharp; the gut adds dwell, a softer impact and more power than with Caviar mains. Hex bite plus snapback; the hex edges wear the gut less as crosses than as mains. 23/25 kg."
+                <tr data-config="gut-crosses" data-id="gh-tour982026-6">
+                  <td class="gut-config-cell gut-config-crosses">
+                    <span class="gut-config-icon">
+                      "⬇"
+                    <span class="gut-config-label">
+                      "Gut Crosses"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="luxilon">
+                      <span class="gut-string-name">
+                        "4G"
+                      <span class="gut-string-gauge">
+                        "1.30 / 16"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="gut">
+                      <span class="gut-string-name">
+                        "Babolat VS Touch"
+                      <span class="gut-string-gauge">
+                        "1.30 / 16"
+                  <td class="gut-feel-cell">
+                    "Very Firm · Stable"
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Medium"
+                      <div class="bar">
+                        <div class="bar-fill power" style="width: 53%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Med-High"
+                      <div class="bar">
+                        <div class="bar-fill spin" style="width: 62%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Outstanding"
+                      <div class="bar">
+                        <div class="bar-fill comfort" style="width: 95%;">
+                  <td>
+                    <span class="gut-dash">
+                      "—"
+                  <td class="gut-tension-cell">
+                    <span class="tension-side">
+                      "Mains 23 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 25"
+                  <td class="gut-notes-cell">
+                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and high tension hold, the gut feel and comfort. On the 64 RA 98 this is a low-powered gut setup: the moderate power held down, pace from a full swing and the ball under the high arc, the gut softening the solid impact. Snapback spin, toward flatter drives. 23/25 kg."
+                <tr data-config="gut-crosses" data-id="gh-tour982026-7">
+                  <td class="gut-config-cell gut-config-crosses">
+                    <span class="gut-config-icon">
+                      "⬇"
+                    <span class="gut-config-label">
+                      "Gut Crosses"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="solinco">
+                      <span class="gut-string-name">
+                        "Tour Bite"
+                      <span class="gut-string-gauge">
+                        "1.20 / 17"
+                  <td class="gut-string-cell">
+                    <div class="gut-string-pill" data-brand="gut">
+                      <span class="gut-string-name">
+                        "Wilson Natural Gut"
+                      <span class="gut-string-gauge">
+                        "1.25 / 17"
+                  <td class="gut-feel-cell">
+                    "Firm · Lively"
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Medium"
+                      <div class="bar">
+                        <div class="bar-fill power" style="width: 58%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Very High"
+                      <div class="bar">
+                        <div class="bar-fill spin" style="width: 90%;">
+                  <td>
+                    <div class="gut-bar-wrap">
+                      <span class="gut-bar-label">
+                        "Very Good"
+                      <div class="bar">
+                        <div class="bar-fill comfort" style="width: 80%;">
+                  <td>
+                    <span class="gut-dash">
+                      "—"
+                  <td class="gut-tension-cell">
+                    <span class="tension-side">
+                      "Mains 22 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 24"
+                  <td class="gut-notes-cell">
+                    "Tour Bite 1.20 square mains over thin Wilson 17 gut crosses. The edges bite and the gut adds elasticity and some power; on the 64 RA 98 the gripping square mains keep the arc near its high line, for heavy topspin: the least plush of these gut setups. As crosses the gut wears less than under square mains. 22/24 kg."
+        " "
+    <div class="legend">
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(148, 163, 184), rgb(71, 85, 105));">
+        "Stiffness (higher = firmer)"
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(251, 146, 60), rgb(220, 38, 38));">
+        "Power (higher = more power)"
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(16, 185, 129), rgb(5, 150, 105));">
+        "Spin potential"
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(167, 139, 250), rgb(124, 58, 237));">
+        "Control"
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(96, 165, 250), rgb(129, 140, 248));">
+        "Comfort"
+      " "
+    <div class="version-tag">
+      "v*"
+    " "

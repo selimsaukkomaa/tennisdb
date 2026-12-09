@@ -4008,5 +4008,193 @@
         }
       ]
     }
+  },
+  {
+    "id": "tour982026",
+    "brand": "Prince",
+    "model": "Tour 98 2026",
+    "headSizeSqIn": 98,
+    "pattern": {
+      "mains": 16,
+      "crosses": 19
+    },
+    "ra": 64,
+    "profile": {
+      "edition": "The 2026 model, the first Tour with the ISO-Fiber layup.",
+      "released": 2026,
+      "summary": "A 98 on a 23 mm beam that narrows to 20 mm at the throat, in graphite with Textreme and Zylon, 64 RA, on a 16×19, its lengthwise fibres laid round a foam core. Head-light at 323 g strung, with a 323 swingweight. Contact is crisp and direct with long dwell, spin comes easily and the ball flies fairly high; free power is moderate.",
+      "construction": [
+        {
+          "name": "ISO-Fiber",
+          "text": "The lengthwise fibres, which set how the frame bends, are wrapped round a foam core at the top and bottom of the frame's section, away from where it bends, for a more efficient flex and less wobble on off-centre hits.",
+          "sources": [
+            "tenncom-2026",
+            "tw-ptr698",
+            "tw-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        {
+          "name": "Anti-Torque System",
+          "text": "Zylon woven into Textreme at 10 and 2 o'clock on the head and in the shaft, to resist twisting and return energy.",
+          "sources": [
+            "tw-ptr698",
+            "prince-jp-2025",
+            "tw-2026"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 323,
+        "balancePtsHL": 6,
+        "swingweight": 323,
+        "beamMm": [
+          23,
+          23,
+          20
+        ],
+        "sources": [
+          "tw-ptr698",
+          "tw-2026"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "crisp",
+          "basis": "Crisp and direct, with clear feedback and nothing muted, yet the ball sinks into the strings and dwells before it leaves.",
+          "sources": [
+            "tenncom-2026",
+            "tennisnerd-2026",
+            "dandan-2026",
+            "tennistraveller-2026"
+          ]
+        },
+        "power": {
+          "word": "medium",
+          "basis": "Moderate free power for a 98: a full swing brings depth and serves get some pop, while slower swings take added effort.",
+          "sources": [
+            "tennisnerd-2026",
+            "dandan-2026",
+            "tw-2026",
+            "tenncom-2026",
+            "tennistraveller-2026"
+          ]
+        },
+        "launch": {
+          "word": "high",
+          "basis": "A higher arc than most control 98s, which carries the ball deep; shaped, grippy strings lift it further.",
+          "sources": [
+            "dandan-2026",
+            "tenncom-2026",
+            "tennisnerd-2026"
+          ]
+        },
+        "spin": {
+          "word": "high",
+          "basis": "Topspin, kick and slice come easily from the 16×19, and the amount is easy to vary, from heavy, looping balls to flatter drives.",
+          "sources": [
+            "tenncom-2026",
+            "tw-2026",
+            "tennistraveller-2026",
+            "tennisnerd-2026",
+            "dandan-2026"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Steady on volleys, returns and defence; heavy pace and off-centre hits move it more than the steadiest 98s.",
+          "sources": [
+            "tenncom-2026",
+            "tw-2026",
+            "tennistraveller-2026",
+            "dandan-2026"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "Comfortable on clean hits, with the shock filtered; impact feels solid rather than soft.",
+          "sources": [
+            "tw-2026",
+            "tennistraveller-2026",
+            "dandan-2026"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Precise in direction and depth, at the net as much as from the back; the flexing hoop makes the response a little less uniform, and off-centre hits drop off.",
+          "sources": [
+            "tennisnerd-2026",
+            "tennistraveller-2026",
+            "tw-2026",
+            "tenncom-2026"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tw-2026",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Prince Tour 98 2026 review",
+          "author": "Chris, Brittany, Michelle",
+          "date": "2026-07",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/PTR698review.html"
+        },
+        {
+          "id": "tennisnerd-2026",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Prince Tour 2026 review: the return of a classic",
+          "author": "Jonas Eriksson",
+          "date": "2026-05-18",
+          "url": "https://www.tennisnerd.net/gear/racquets/racquet-reviews/prince-tour-2026-racquet-review-the-return-of-a-classic/65936",
+          "covers": "The 2026 Tour range, with a section on the Tour 98"
+        },
+        {
+          "id": "tennistraveller-2026",
+          "kind": "review",
+          "publisher": "TennisTraveller",
+          "title": "TennisTraveller tests: Prince Tour 98 and Prince Tour 100",
+          "date": "2026-07-02",
+          "url": "https://www.tennistraveller.net/en/blog/tennistraveller-tests-prince-tour",
+          "covers": "The Tour 98 and the Tour 100"
+        },
+        {
+          "id": "tenncom-2026",
+          "kind": "review",
+          "publisher": "TennCom",
+          "title": "The 2026 Prince Tours: 98 vs. 100P vs. 100 290g",
+          "author": "Beckett",
+          "date": "2026-05-21",
+          "url": "https://www.youtube.com/watch?v=KTC0GXa0ODo",
+          "covers": "The Tour 98, the Tour 100P and the Tour 100 290 g, with an interview with the frames' engineer"
+        },
+        {
+          "id": "dandan-2026",
+          "kind": "review",
+          "publisher": "Dandan Tennis",
+          "title": "Prince Tour 98 2026 review",
+          "date": "2026-05-23",
+          "url": "https://www.youtube.com/watch?v=uhNHMyyq6QE"
+        },
+        {
+          "id": "tw-ptr698",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Prince Tour 98 2026",
+          "date": "2026",
+          "url": "https://www.tennis-warehouse.com/Prince_Tour_98_2026/descpage-PTR698.html"
+        },
+        {
+          "id": "prince-jp-2025",
+          "kind": "article",
+          "publisher": "Prince (Japan)",
+          "title": "Tour 98 (7TJ257)",
+          "date": "2025-11",
+          "url": "https://princetennis.jp/product/7tj257",
+          "covers": "The Japanese edition"
+        }
+      ]
+    }
   }
 ]

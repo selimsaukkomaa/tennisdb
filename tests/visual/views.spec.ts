@@ -75,6 +75,8 @@ const VIEWS: View[] = [
   { name: 'EZONE 98 2025', clicks: racquet('ezone982025') },
   // The sixteenth (v1.29): a sixth Head, a vintage frame, at the Regna's tensions less 2 kg.
   { name: 'Ti.Radical MP', clicks: racquet('tiradicalmp') },
+  // The seventeenth (v1.30): the first Prince, at the Regna's tensions.
+  { name: 'Tour 98 2026', clicks: racquet('tour982026') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

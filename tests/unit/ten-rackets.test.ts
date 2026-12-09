@@ -4,7 +4,7 @@
 // when the UI was made ready for about ten, tested ten: the data's racquets plus placeholders
 // strung as in the Regna, named for the common frames proposed for the data. Each placeholder
 // gave way to its real frame as it came in (v1.13 to v1.18), so the test now runs on the data's
-// racquets: nineteen since v1.29. The Clash 100 v3's gut setups are left out of its fixture, so one
+// racquets: twenty since v1.30. The Clash 100 v3's gut setups are left out of its fixture, so one
 // racquet still has none.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -22,10 +22,10 @@ import { CHOICE_KEY } from '../../src/ui/prefs';
 import { initSearch, rebuildIndex } from '../../src/ui/search';
 import { renderShell } from '../../src/ui/shell';
 
-/** The data's nineteen racquets, the Clash 100 v3 without its gut pairings. */
+/** The data's twenty racquets, the Clash 100 v3 without its gut pairings. */
 function withTenRackets(): TennisDb {
   const base = assembleDb();
-  expect(base.racquets).toHaveLength(19);
+  expect(base.racquets).toHaveLength(20);
   return assembleDb({ gutHybrids: base.gutHybrids.filter((g) => g.racquetId !== 'clash100v3') });
 }
 const pairingIn = (db: TennisDb, itemId: string, rid: string) =>
@@ -65,8 +65,8 @@ const menuText = (menu: string): string[] =>
       : `${el.getAttribute('aria-selected') === 'true' ? '✓ ' : '  '}${el.querySelector('.rpick-model')!.textContent} · ${el.querySelector('.rpick-spec')!.textContent}`,
   );
 
-describe('nineteen racquets from data alone', () => {
-  test('the card menu lists all nineteen by brand, A–Z, the racquet on screen ticked', () => {
+describe('twenty racquets from data alone', () => {
+  test('the card menu lists all twenty by brand, A–Z, the racquet on screen ticked', () => {
     expect(menuText('card')).toEqual([
       'Babolat',
       '  Pure Aero 98 2026 · 66 RA · 16×20 · 98 sq in',
@@ -79,6 +79,8 @@ describe('nineteen racquets from data alone', () => {
       '  Radical MP 2025 · 66 RA · 16×19 · 98 sq in',
       '  Speed MP 2026 · 60 RA · 16×19 · 100 sq in',
       '  Ti.Radical MP · 65 RA · 18×20 · 95 sq in',
+      'Prince',
+      '  Tour 98 2026 · 64 RA · 16×19 · 98 sq in',
       'Wilson',
       '  Blade 98 v10 · 61 RA · 16×19 · 98 sq in',
       '  Blade 100 v10 · 61 RA · 16×19 · 100 sq in',
@@ -263,7 +265,7 @@ describe('compare', () => {
 
   test('the modal menu offers every racquet, opens on the one on screen, shows its tensions', () => {
     click('#compare-open');
-    expect($$('[data-rpick="compare"] [role="option"]')).toHaveLength(19);
+    expect($$('[data-rpick="compare"] [role="option"]')).toHaveLength(20);
     expect($('[data-rpick="compare"] [data-rpick-current]').textContent).toBe(
       'Pro Staff 97 Classic',
     );
@@ -289,7 +291,7 @@ describe('search', () => {
   test('lists every racquet, and each string once, opening in the racquet on screen', () => {
     showRacquet('clash100v3');
     const index = rebuildIndex();
-    expect(index.filter((i) => i.type === 'racquet')).toHaveLength(19);
+    expect(index.filter((i) => i.type === 'racquet')).toHaveLength(20);
     const strings = index.filter((i) => i.type === 'string');
     expect(strings).toHaveLength(72);
     expect(strings.every((i) => i.racquet === 'clash100v3')).toBe(true);

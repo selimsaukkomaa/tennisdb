@@ -22,8 +22,8 @@
 // v1.14 adds the EZONE 100 2025, v1.15 the Pure Aero 2026, v1.16 the Pro Staff 97 Classic,
 // v1.17 the Blade 98 v10, v1.18 the Speed MP 2026 and the Clash 100 v3, v1.24 the VCORE 100
 // 2026 and the Pure Aero 98 2026, v1.26 the Radical MP 2025 and the Gravity Tour 2025, v1.27 the
-// Boom MP 2026 and the Ultra 100 v5, v1.28 the Blade 100 v10 and the EZONE 98 2025, and v1.29 the
-// Ti.Radical MP the same way.
+// Boom MP 2026 and the Ultra 100 v5, v1.28 the Blade 100 v10 and the EZONE 98 2025, v1.29 the
+// Ti.Radical MP, and v1.30 the Prince Tour 98 2026 the same way.
 // v1.15 also names a split's sides ("Mains 23 / Crosses 24"); v0.990 printed "23/24", so the
 // conversion prints splits that way (legacyTension) and every other kind by tensionLabel.
 // v1.19 revises every note of the three original rackets (scripts/revise-notes.ts): 246
@@ -94,6 +94,7 @@ const ADDED_RACQUETS = [
   { id: 'blade100v10', pairings: 82, gutHybrids: 7 },
   { id: 'ezone982025', pairings: 82, gutHybrids: 7 },
   { id: 'tiradicalmp', pairings: 82, gutHybrids: 7 },
+  { id: 'tour982026', pairings: 82, gutHybrids: 7 },
 ] as const;
 
 /** The data without the rackets added since v0.990; asserts each took exactly its own. */

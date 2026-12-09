@@ -6,6 +6,341 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.30 — The Prince Tour 98 2026, the newer frames' notes retuned, named gut bars on phones
+
+**Date:** 2026-12-09
+**Base:** v1.29 (the Ti.Radical MP, and the vintage Heads at 95 sq in)
+**Status:** data release with one style fix.
+- **The last of the nine rackets joins:** the Prince Tour 98 2026, the first Prince, a 98 with a
+  16×19. It has its frame profile, a pairing for each of the 82 strings and hybrids, and seven
+  gut setups. The app now has twenty rackets: 1,640 pairings and 140 gut setups.
+- **The notes of the sixteen rackets added since v1.13 are retuned:** all 1,424, rewritten around
+  each frame's own profile.
+- **The phone gut cards** name each rating bar.
+
+The owner's calls:
+- the gut-card fix and the Prince's profile, as drafted, with the 22–26 kg range (2026-12-09);
+- the Prince's notes after a sample of five, with the gut ratings, then all 89 (2026-12-09);
+- the notes "read essentially the same between the rackets" (2026-12-09). The owner chose to
+  retune all the newer frames now (option B of two; A was the Prince's 89 now and the rest over
+  later releases). A sample of five in the Prince, then five across five other frames, came
+  first; then all sixteen, approved with a review of the result (2026-12-09).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## Phone gut cards
+
+- **The bug** (the owner's report, with a screenshot, 2026-12-09): on a phone, the Natural gut
+  table's four bars showed only their word, such as "Very High", with no rating name.
+- **The cause:** below 900px the tables become cards and hide their header row
+  (`mobile-cards.css`). The string and grip cards put each bar's name in a `::before`; the gut
+  cards never did.
+- **The fix**, a block at the end of `additions.css`:
+  - each of the four bars gets its name, "Power", "Spin", "Comfort" and "Gut protection", on
+    one row with its word and its bar, as on the string cards;
+  - the name column is wider for "Gut protection";
+  - a gut-crosses setup has no gut-protection rating, so its dash lines up under the other rows'
+    words.
+- **Desktop is unchanged**, and so are the DOM baselines (the names are CSS). One pixel view
+  changes (below).
+
+## The racket
+
+- **In `racquets.json`:** `tour982026`, Prince Tour 98 2026, 98 sq in, 16×19, 64 RA, released
+  2026. These are Tennis Warehouse's figures. It comes last in the file, so a first visit still
+  opens on the Regna 100. In the menu, Prince is a new brand group between Head and Wilson, with
+  this one racket.
+- **Which frame:** the 2026 model, the first Tour with the ISO-Fiber layup, as sold in the US and
+  Europe. Prince Japan sells its own edition (below).
+- **No brand colour:** racket brands carry none in the app. Only string and grip brands do.
+- **The profile:** five hands-on reviews and two articles, used for construction and specs only.
+  - **Reviews:**
+    - Tennis Warehouse: three testers, with scores.
+    - Tennisnerd: the 2026 Tour range at hitting sessions with Prince's engineer, with a section
+      on the 98.
+    - TennisTraveller: one tester, with scores out of five.
+    - Two videos, read from their transcripts:
+      - TennCom: the 98 against the two Tour 100s, with an interview with the frames' engineer;
+      - Dandan Tennis: a one-reviewer channel with a regular review format.
+  - **Articles:**
+    - Tennis Warehouse's product page;
+    - Prince Japan's page for its edition, used for the Anti-Torque System only.
+  - **Specs:** 323 g strung, 6 pts HL, swingweight 323, beam 23/23/20 mm.
+  - **Construction:**
+    - ISO-Fiber: the lengthwise fibres wrapped round a foam core at the top and bottom of the
+      section;
+    - the Anti-Torque System: Zylon woven into Textreme at 10 and 2 o'clock and in the shaft.
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Tour 98 2026 | crisp | medium | high | high | medium | high | high | 7 |
+
+- **The closest calls**, each flagged below: stability above all, then the feel, power, launch and
+  comfort.
+
+## Tensions
+
+- **The rule** gives 0, so the Prince takes the Regna's tensions as they are. A 98 with a 16×19
+  gives a density term of −0.24, and 64 RA adds −0.14: −0.38, so 0. At 63 RA it would be −1
+  (−0.52).
+- **The cap** caps nothing. Tennis Warehouse rates it 48–58 lb; Tennis Warehouse Europe and
+  TennisTraveller give 22–26 kg, the range kept. The highest tension is 26 kg, the maximum.
+- **Prince Japan's edition** is rated 40–56 lb. Its 25 kg maximum would cap 11 items, but the
+  profile describes the US and European frame.
+- **The minimum** floors nothing (the owner's call, 2026-12-01). One item of 89 starts below
+  22 kg: Grapplesnake Soldier, 21–23. Its note gives the band and doesn't mention the minimum.
+
+## Notes: the Prince
+
+- **82 pairing notes and 7 gut notes**, written to the note order with the profile as step 2. A
+  sample of five was approved first, then all 89. Before the release they were retuned with the
+  newer frames (below), so the notes shipped are the retuned ones: 53–63 words, median 61.
+- **The texts:** the band is stated in kilograms, and no reviewer or player is named. The notes
+  don't mention the other frames. The Tour 98 is "the crisp 64 RA 98", and the notes draw on:
+  - the foam-cored hoop's pocket, with crisp feedback that isn't muted;
+  - an arc high for a 98, which shaped, grippy strings lift further;
+  - moderate free power, so slower swings take more effort;
+  - spin that is easy to vary, from heavy loops to flatter drives;
+  - an impact that feels solid rather than soft.
+
+## Natural gut: the Prince
+
+- **The Regna's seven setups**, at the Regna's tensions, with new notes.
+- **Ratings set for the frame** from its profile against the Regna's, one step per rating for all
+  seven setups:
+  - power minus 2: medium against medium-high, as the EZONE 98 and the Gravity Tour;
+  - spin plus 2: high from an easy 16×19, as the Gravity Tour and the Pure Aero 98;
+  - comfort 0: high, as the Regna's, but crisp where the Regna is neutral;
+  - gut protection minus 1: with high spin the strings move more and notch the gut sooner, as on
+    the Gravity Tour.
+
+  One rating word differs: setup 7's power, Med-High to Medium.
+- **The feel labels** are the Regna's: they describe the setup.
+
+## Notes: the newer frames retuned
+
+- **Why:** the sixteen rackets added since v1.13 took the Regna's notes as their pattern and
+  swapped in a description of the frame. The same string read almost the same in every one of
+  them. A Boom MP 2026 note and a Blade 100 v10 note shared 86% of their three-word runs on
+  average (62% now).
+- **What changed:** all 89 notes of each frame, 1,424 in all: the Pure Drive 2025, EZONE 100 2025,
+  Pure Aero 2026, Pro Staff 97 Classic, Blade 98 v10, Speed MP 2026, Clash 100 v3, VCORE 100 2026,
+  Pure Aero 98 2026, Radical MP 2025, Gravity Tour 2025, Boom MP 2026, Ultra 100 v5, Blade 100
+  v10, EZONE 98 2025 and Ti.Radical MP.
+  - **The middle is new.** It is written from the frame's profile, its construction and its
+    seven trait lines, and says how this string changes that frame's play. Two examples: the Boom
+    MP's power grommets and the flat, hard swings that can carry long; the Speed MP's planted
+    swingweight and its steadiness on returns.
+  - **The opening:** each note's middle opens on the frame's RA and head, sometimes with a trait
+    word ("On the light 61 RA 100").
+  - **The pattern** is named only where it matters: the Ti.Radical's dense 18×20, the Pure Aero
+    98's 16×20, the EZONE 98's tighter 16×19.
+- **What stayed word for word:** each note's first sentence (the string's own description), its
+  tension band, its gauges and how it is strung (full bed, mains or crosses, and phrases such as
+  "a frequent-restring setup"). A script checked every note against v1.29's. Tensions, ratings
+  and every other field are untouched.
+- **The Regna 100, the Percept 100D and the Pro Tour 630 are unchanged.** Their notes were written
+  around their own frames.
+- **A second pass** after the first rewrite, about a hundred notes, rewritten again from each
+  frame's traits:
+  - about seventy notes whose frame wording was still near-identical to another frame's, most in
+    the soft, high-launching group (Boom MP, Gravity Tour, Speed MP, Blade 98, Clash 100,
+    Blade 100);
+  - the Tourna Pro Tour note, which read the same in twelve frames;
+  - a stock phrase for soft strings ("the softnesses stack: a very plush bed, long dwell, extra
+    pace and a launch above…"), in 29 notes.
+- **No unsourced claims:** six Blade 100 drafts credited a firmer string with steadying the frame
+  against heavy pace. No source says a string changes a frame's stability, so they were reworded
+  before they reached the data.
+- **Length:** 45–63 words, median 58 (60 before); 81,859 words in all, 84,723 before.
+- **How alike the notes are now.** The measure is the share of a note's three-word runs found in
+  the same string's note for another frame. The string's first sentence, the band and how it is
+  strung are the same in every frame by design, so the figures never reach zero.
+  - **The sixteen:**
+    - averaged over the other frames: 41–48%, down from 44–57%;
+    - with the closest frame: 51–66%, down from 56–86%.
+  - **The Regna:** its notes are unchanged, but the others no longer reuse its wording. 41% and
+    55%, down from 54% and 72%.
+  - **Close pairs**, the frame part alone (after the first sentence, before the band):
+
+| Pair | v1.29 | v1.30 |
+|---|---:|---:|
+| Pure Aero 2026 / Pure Aero 98 2026 | 56% | 38% |
+| Gravity Tour 2025 / Boom MP 2026 | 57% | 32% |
+| Blade 98 v10 / Blade 100 v10 | 50% | 32% |
+| Speed MP 2026 / Gravity Tour 2025 | 51% | 29% |
+| Clash 100 v3 / Blade 100 v10 | 59% | 43% |
+| EZONE 100 2025 / EZONE 98 2025 | 26% | 23% |
+| Pure Drive 2025 / Pure Aero 2026 | 39% | 23% |
+| Regna 100 / Blade 100 v10 | 34% | 16% |
+
+## Tests
+
+- **The round trip** sets the Prince aside as well (`ADDED_RACQUETS`: 82 pairings and 7 gut
+  setups). The retuned rackets were set aside already, so the retune doesn't touch it.
+- **Smoke:** 140 gut setups.
+- **Labels:** the data's twenty in `racquetGroups`: Babolat, Head, Prince, Wilson, then Yonex.
+- **Search:** twenty rackets in the Rackets group.
+- **Ten rackets** (the file keeps its name): the test runs on the data's twenty. The menu lists the
+  Tour 98 2026 under Prince, with its specs. The card menu, the compare menu and search have
+  twenty.
+
+## Baselines updated
+
+Approved on 2026-12-09, then `--update-snapshots=all`:
+
+- **New:** one pixel view, "Tour 98 2026" (at both sizes), and two DOM scenarios, the racket with
+  Toroline and with Natural gut. That makes 35 views and 60 scenarios.
+- **Changed:**
+  - **The phone gut cards:** "Natural gut table (Pro Tour 630)" on the phone.
+  - **The racket menu** gains the Prince group: the "racket menu open" view at both sizes and its
+    DOM scenario.
+  - **The retuned notes:** the sixteen frames' desktop views and their 32 DOM scenarios (with
+    Toroline and with Natural gut). Their phone views show no notes on the first screen.
+  - **Where the pointer rests after a menu pick**, since the Prince moves the options:
+    - the Radical MP 2025 and Speed MP 2026 phone views lose a hover on the Solinco chip (282
+      pixels each, under the 0.1% tolerance but kept as a real change);
+    - the Ti.Radical MP phone view's hover moves from Natural gut to Solinco.
+- **Restored:** fifteen other images that differed, only below the per-pixel threshold.
+
+---
+
+## Data corrections
+
+None. The retune rewrites how each note relates the string to the frame; it corrects no fact, so
+no note carries a parenthetical.
+
+## Flags left open
+
+Since v1.29, plus these. Where a review disagrees, the word rests on the others.
+
+**Tour 98 2026:**
+
+- **The reviews:**
+  - Tennis Warehouse: Chris, Brittany and Michelle, July 2026, with scores.
+  - Tennisnerd: Jonas Eriksson, the 2026 range at hitting sessions with Prince's engineer, with a
+    section on the 98.
+  - TennisTraveller: one tester, with rackets sent by Tennis Warehouse Europe; scores out of five.
+  - TennCom: Beckett, the 98 against the 100s, with an interview with Prince's engineer; read
+    from the transcript.
+  - Dandan Tennis: a one-reviewer channel with a regular review format; read from the transcript.
+  - **Not counted:**
+    - Lucas Pouille's playtest video, a single pro's test;
+    - Tennis Tension Lab (specs, no playtest);
+    - The Tennis Tribe's roundup;
+    - Tennis Warehouse's Tour 98 against Blade 98 video (the same publisher as its review);
+    - Tennis Warehouse's customer reviews;
+    - two YouTube videos not read: "Racquet Review: 2026 Prince Tours" and "Tour 98 vs Phantom
+      100P".
+- **Stability, the closest call.** "Medium" follows TennCom's ranking against a racket in the app;
+  "high" would follow TennisTraveller and Tennis Warehouse.
+  - TennisTraveller gives it 5 of 5.
+  - Tennis Warehouse scores it 8.5 and counts it among the positives.
+  - Dandan Tennis finds it steadier than the Gravity Tour (medium here).
+  - TennCom finds it much improved but behind the Pure Aero 98 (medium here), with off-centre
+    hits dropping off.
+- **Feel.** "Crisp"; "neutral" would follow Tennis Warehouse.
+  - TennCom finds it crisp and pure, with a lot of pocketing.
+  - Tennisnerd finds it crisper and more responsive than the last Tour 98.
+  - Dandan Tennis finds it slightly crisp and solid, neither muted nor stiff.
+  - TennisTraveller finds it very direct.
+  - Tennis Warehouse finds it plush and silky without being muted.
+- **Power.** "Medium"; "low-medium" would follow Tennis Warehouse and TennisTraveller.
+  - **Above it:**
+    - Tennisnerd finds more than the Blade 98 (low-medium here);
+    - Dandan Tennis finds more than the Gravity Tour (medium) and the Radical MP (low-medium).
+  - **Below it:**
+    - Tennis Warehouse's testers found modest free power (8.1), and two wanted more;
+    - TennisTraveller gives power 3 of 5, its lowest score;
+    - Tennis Warehouse's product page says low-medium;
+    - Tennisnerd finds the EZONE 98 (medium) more powerful.
+- **Launch.** "High"; "medium" if two comparisons and a warning aren't enough.
+  - Dandan Tennis finds it a little higher than the Gravity Tour (high here), enough to trouble
+    many players.
+  - TennCom warns that shaped strings and the flexing hoop can send the ball high.
+  - Tennisnerd finds the EZONE 98's launch lower.
+  - Tennis Warehouse and TennisTraveller say nothing.
+- **Comfort.** "High"; "medium" would weigh the firmer reports.
+  - Tennis Warehouse scores it 8.6, and Chris finds it plush and comfortable. TennisTraveller
+    gives it 4 of 5.
+  - Firmer reports: Dandan Tennis finds the impact harder and a little stiff; Tennisnerd and
+    Tennis Warehouse's Michelle find it firmer than the last generation.
+- **Spin and control:** "high" for both; all five agree.
+- **Specs:**
+  - Kept: Tennis Warehouse's strung figures, 323 g, 6 pts head-light, swingweight 323, beam
+    23/23/20 mm.
+  - Tennisnerd lists a 21/21/19 mm beam and a 320 mm unstrung balance.
+  - Prince Japan lists 23.5/23.5/21 mm, with 305 g, 315 mm and a 290 swingweight unstrung.
+- **Stiffness:** 64 RA from Tennis Warehouse. TennisTraveller and Tennis Tension Lab give the
+  same figure, probably taken from it, so there is no independent second figure. At 63 RA the
+  offset would be −1.
+- **Construction:**
+  - ISO-Fiber is described by Prince's engineer in TennCom's video. Tennis Warehouse's page lists
+    it, with foam placed for comfort.
+  - Zylon: TennisTraveller's spec line says Twaron, but its text and both makers' pages say
+    Zylon, so Zylon is kept.
+  - Prince Japan's page lists more: P.V.S II elastomer in the handle and shaft, a two-piece
+    throat, Expand Holes, an X-Morph section and "Made in China". That page is for its own
+    edition, grey-blue and turquoise, rated 40–56 lb. Tennis Warehouse's page for the US and
+    European frame lists none of these, so they are left out.
+- **Release:** Prince Japan sold its edition from late November 2025. The profile takes the model
+  year, 2026.
+
+**All rackets:**
+
+- **Solinco Confidential's stiffness wording:** its first sentence reads "Four-sided co-poly at
+  1.00 kg/mm, between Tour Bite and Hyper-G in stiffness" in all twenty rackets. Its 1.00 kg/mm
+  is below both, Tour Bite at 1.12 and Hyper-G at 1.10 (Racketpedia's figures for all three).
+  Found in the retune and left as it is, since the retune keeps first sentences word for word. It
+  waits for the owner's call as a data correction.
+- **The closest pair after the retune** is the Clash 100 v3 and the Blade 100 v10, at 43% of
+  their frame wording. Both are flexible, muted 100s with a high launch, so their notes describe
+  much the same play.
+
+## Verification
+
+`npm run check` passes: 402 Vitest tests (the tests above changed; none added), and the browser
+suite, 133 passed and 61 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  Percept's 89 notes last, and the seventeen added rackets set aside.
+- **The notes:** all 1,513 notes of the seventeen rackets added since v1.13 are 45–63 words and
+  name their frame's RA. The 1,424 retuned notes keep v1.29's first sentences word for word,
+  checked by script against v1.29's data. The validators pass, the praise and price words
+  included.
+- **iOS:** not rebuilt; nothing native changed. The app takes the new racket, the notes and the
+  gut-card fix at its next `npm run build:ios`.
+
+## File size
+
+| | v1.29 | v1.30 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 1,156,204 | 1,184,061 | +27,857 |
+| gzip | 137,575 | 160,608 | +23,033 bytes |
+
+Almost all of it is data, measured as JSON:
+
+| | Total | Pairings | Gut setups | Racket and profile |
+|---|---:|---:|---:|---:|
+| Tour 98 2026 | 48,685 | 39,004 | 5,056 | 4,625 |
+| The sixteen frames' retuned notes | −22,714 | −20,642 | −2,072 | |
+
+The gut-card CSS adds 1,887 bytes. The retuned notes are shorter but repeat less from frame to
+frame, so they compress less: the page grows more compressed than its raw size suggests. It now
+passes 1.18 MB, 161 KB compressed.
+
+## Still open
+
+Unchanged from v1.29, except:
+
+- **Closed:** the nine more rackets. All nine are in, the Prince Tour 98 2026 the last.
+- **Next: Gosen as a string brand** (the owner's wish, 2026-12-08, after the batch of rackets).
+- **Solinco Confidential's stiffness wording** (above): the owner's call as a data correction.
+
+---
+
 # v1.29 — The Ti.Radical MP, and the vintage Heads at 95 sq in
 
 **Date:** 2026-12-09

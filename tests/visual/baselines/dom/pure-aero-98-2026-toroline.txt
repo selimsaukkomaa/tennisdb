@@ -278,7 +278,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Firm hexagonal co-poly, 1.10 kg/mm. In the firm 66 RA 98 the bed stays firm and precise, with clean feedback; the flax filters the buzz but not the shock. Short dwell and a low, penetrating flight under the frame's moderate arc; hex bite plus snapback in the spin-grommet 16×20. 21–23 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
+                    "Firm hexagonal co-poly, 1.10 kg/mm. On the 66 RA 98 it adds firmness to an already precise frame: a low, penetrating line for narrow targets, though flat drives without spin get little margin; the flax at 3 and 9 takes the buzz but not the shock. Short dwell; hex bite plus snapback. 21–23 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="toroline-caviar" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-caviar" type="checkbox">
@@ -329,7 +329,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Firm hex co-poly, 1.00 kg/mm, with low power and a narrow launch window. In the firm, controlled 66 RA 98 it leaves pace to the swing and keeps the ball low; the flax filters the buzz. Short dwell, clean feedback, hex bite plus snapback through the spin grommets, long tension hold. 21–23 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
+                    "Firm hex co-poly, 1.00 kg/mm, with low power and a narrow launch window. On the 66 RA 98 it leaves the pace to the swing: fast, spinning swings drive the ball deep and dip it in, slower ones get little help. Clean, slightly muted feedback; hex bite plus snapback, long tension hold. 21–23 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
                 <tr data-feel="crisp,soft" data-id="toroline-vamos" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-vamos" type="checkbox">
@@ -376,7 +376,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Hexagonal co-poly on the A5 polymer, medium in stiffness, built for a higher launch than its round base. In the firm 66 RA 98 that lift raises the frame's moderate arc for a higher, deep ball; feedback stays clean. Hex bite plus snapback in the spin-grommet 16×20. 21–23 kg; single gauge 1.23. Full bed or mains."
+                    "Hexagonal co-poly on the A5 polymer, medium in stiffness, built for a higher launch than its round base. On the 66 RA 98 the lift gives the moderate arc more net clearance and topspin drives more margin, but flat drives sail sooner. Clean feedback. Hex bite plus snapback through the spin grommets. 21–23 kg; single gauge 1.23. Full bed or mains."
                 <tr data-feel="crisp,firm" data-id="toroline-cash" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-cash" type="checkbox">
@@ -425,7 +425,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Firm round co-poly with a control-oriented response and strong tension hold. In the firm, precise 66 RA 98 it checks the pace and flattens the moderate arc; the flax filters vibration and leaves the feedback clean. Spin comes from snapback in the spin-grommet 16×20, with no edges to bite. 21–23 kg; single gauge 1.25. Full bed or crosses."
+                    "Firm round co-poly with a control-oriented response and strong tension hold. On the 66 RA 98 it holds the ball down and keeps direction exact, so slower or flatter swings get a little more margin; contact is clean. With no edges, spin is snapback alone, given room by the spin grommets. 21–23 kg; single gauge 1.25. Full bed or crosses."
                 <tr data-feel="crisp,soft" data-id="toroline-a5" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-a5" type="checkbox">
@@ -472,7 +472,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–23"
                   <td class="notes">
-                    "Round co-poly whose spin comes from snapback alone and holds up as the string ages. In the firm 66 RA 98 the launch stays predictable at the frame's moderate height, with clean feedback and the buzz filtered by the flax; the spin grommets give the snapback room in the 16×20. Medium dwell. 22–23 kg; single gauge 1.25. Full bed or crosses."
+                    "Round co-poly whose spin comes from snapback alone and holds up as the string ages. On the 66 RA 98 it keeps the moderate arc and the frame's precision steady over the string's life, with clean feedback on touch shots and volleys. Medium dwell; the spin grommets give the snapback room in the 16×20. 22–23 kg; single gauge 1.25. Full bed or crosses."
                 <tr data-feel="soft,plush" data-id="toroline-a5-infrared" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-a5-infrared" type="checkbox">
@@ -519,7 +519,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–23"
                   <td class="notes">
-                    "The softened 1.20 version of A5: deeper pocketing, more launch, less firmness. In the firm 66 RA 98 the extra give takes the firm edge off contact and lifts the moderate arc into a higher, deeper ball. Feedback is soft; spin is snapback in the spin-grommet 16×20. 22–23 kg; single gauge 1.20. Full bed, or crosses under a firm hex main."
+                    "The softened 1.20 version of A5: deeper pocketing, more launch, less firmness. On the 66 RA 98 the give lifts the moderate arc and adds pace, so topspin clears the net higher, while flat drives sail sooner. Soft feedback; snapback spin. 22–23 kg; single gauge 1.20. Full bed, or crosses under a firm hex main."
                 <tr data-feel="soft,lively" data-id="toroline-o-toro" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro" type="checkbox">
@@ -570,7 +570,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Hexagonal co-poly at 0.95 kg/mm, more elastic and damped than the Tour version. In the firm 66 RA 98 it adds pocketing and comfort, softens the firm contact and lifts the moderate arc a little; feedback is quiet. Heavy spin from hex bite plus snapback in the spin-grommet 16×20. 22–24 kg; single gauge 1.23. Full bed, or mains over a slick round cross."
+                    "Hexagonal co-poly at 0.95 kg/mm, more elastic and damped than the Tour version. On the 66 RA 98 it adds pocketing and comfort and lifts the arc a little; the clean feedback turns quieter. Heavy topspin and a biting slice from hex bite plus snapback. 22–24 kg; single gauge 1.23. Full bed, or mains over a slick round cross."
                 <tr data-feel="crisp,firm" data-id="toroline-o-toro-octa" data-shape="octagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-octa" type="checkbox">
@@ -617,7 +617,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Octagonal take on the firm Tour formula, about 1.10 kg/mm; eight shallower edges bite a little less but hold their shape longer. In the firm 66 RA 98 the ball flies lower and more penetrating than the frame's moderate arc. Short dwell, clean feedback, bite plus snapback in the spin-grommet 16×20. 21–23 kg; single gauge 1.25. Full bed or mains."
+                    "Octagonal take on the firm Tour formula, about 1.10 kg/mm; eight shallower edges bite a little less but hold their shape longer. On the 66 RA 98 the ball flies lower and more penetrating than the moderate arc, keeping drives on narrow targets; clean, firm contact. Bite plus snapback in the 16×20. 21–23 kg; single gauge 1.25. Full bed or mains."
                 <tr data-feel="soft" data-id="toroline-o-toro-spin" data-shape="pentagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-spin" type="checkbox">
@@ -666,7 +666,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Pentagonal co-poly, about 0.95 kg/mm, with a grippy surface and an elastic, damped feel. In the firm 66 RA 98 its higher launch lifts the moderate arc into a heavy topspin flight; feedback turns quiet, and direction is less precise than with firm hex strings. Bite plus snapback in the spin-grommet 16×20. 22–24 kg; single gauge 1.23. Full bed or mains."
+                    "Pentagonal co-poly, about 0.95 kg/mm, with a grippy surface and an elastic, damped feel. On the 66 RA 98 its lift turns the moderate arc into a heavy topspin flight that dips in steeply, though direction loosens next to firm hex strings; feedback is quiet. Bite plus snapback through the spin grommets. 22–24 kg; single gauge 1.23. Full bed or mains."
                 <tr data-feel="soft" data-id="toroline-o-toro-snap" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-snap" type="checkbox">
@@ -714,7 +714,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Round co-poly with an ultra-slick surface, about 0.95 kg/mm. In the firm 66 RA 98 it gives a smooth, moderately damped bed and a flatter flight than the shaped O-Toros, at or below the frame's moderate arc. Spin is snapback, which the spin grommets free in the 16×20, with little bite. 22–24 kg; single gauge 1.25. Mostly crosses under a shaped main."
+                    "Round co-poly with an ultra-slick surface, about 0.95 kg/mm. On the 66 RA 98 it gives a smooth, moderately damped bed and a flatter flight than the shaped O-Toros; the slick surface lets the mains of the denser 16×20 slide and snap back. Little bite. 22–24 kg; single gauge 1.25. Mostly crosses under a shaped main."
                 <tr data-feel="soft" data-id="toroline-wasabi" data-shape="square" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-wasabi" type="checkbox">
@@ -763,7 +763,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "Square co-poly at 0.95–1.00 kg/mm with sharp edges and a moderately damped feel. Its contact turns plasticky in stiff frames; the firm 66 RA 98 shows it a little. Strong bite plus snapback in the spin-grommet 16×20 for high spin, at the frame's moderate height. 21–23 kg; single gauge 1.23. Full bed, or mains over a slick cross."
+                    "Square co-poly at 0.95–1.00 kg/mm, sharp-edged and moderately damped, with a contact that turns plasticky in stiff frames; at 66 RA it shows a little. On the 98 the edges give heavy topspin, kick and a slice that bites, and drives that dip in. Strong bite plus snapback. 21–23 kg; single gauge 1.23. Full bed, or mains over a slick cross."
                 <tr data-feel="soft" data-id="toroline-toro-toro" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-toro-toro" type="checkbox">
@@ -814,7 +814,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "Hexagonal co-poly at 0.95 kg/mm, with more pocketing and damping than the O-Toro family. In the firm 66 RA 98 it gives medium dwell, takes the firm edge off contact and lifts the moderate arc slightly. Hex bite plus snapback in the spin-grommet 16×20. 22–24 kg; 1.27 firms and steadies the bed. Full bed, mains or crosses."
+                    "Hexagonal co-poly at 0.95 kg/mm, with more pocketing and damping than the O-Toro family. On the 66 RA 98 it lengthens dwell, mutes the contact further and lifts the arc slightly, so touch shots and volleys feel softer and duller. Hex bite plus snapback. 22–24 kg; 1.27 firms and steadies the bed. Full bed, mains or crosses."
                 <tr data-feel="soft" data-id="toroline-enso-pro-carbon" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-enso-pro-carbon" type="checkbox">
@@ -867,7 +867,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "22–24"
                   <td class="notes">
-                    "PEEK polymer at 0.90 kg/mm with a low-friction surface; carbon plays firmer than pink. As a full bed in the firm 66 RA 98 it is soft and lively, adds pace, lifts the moderate arc and quiets the feedback. 22–24 kg, knots at 16 kg or below; gauges 1.24–1.27. Built as crosses under a firm hex main, freeing snapback in the 16×20."
+                    "PEEK polymer at 0.90 kg/mm with a low-friction surface; carbon plays firmer than pink. As a full bed on the 66 RA 98 it is soft and lively, turning the frame's explosive side up and its precision down, with quiet feedback. 22–24 kg, knots at 16 kg or below; gauges 1.24–1.27. Built as crosses under a firm hex main."
                 <tr data-feel="soft" data-id="toroline-snapper" data-shape="octagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-snapper" type="checkbox">
@@ -914,7 +914,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Octagonal co-poly at 0.85 kg/mm, soft and damped. In the firm, controlled 66 RA 98 it softens contact and adds free pace, lifting the moderate arc into a higher, longer flight; feedback turns quiet. Spin grommets free the 16×20 for edge bite plus generous snapback. 23–25 kg; single gauge 1.23. Full bed, or mains over a firm slick cross."
+                    "Octagonal co-poly at 0.85 kg/mm, soft and damped. On the 66 RA 98 it softens contact and adds free pace, lifting the arc into a higher, longer flight, much as loose stringing turns the frame lively; feedback goes quiet. Edge bite plus generous snapback through the spin grommets. 23–25 kg; single gauge 1.23. Full bed, or mains over a firm slick cross."
                 <tr data-feel="soft" data-id="toroline-super-toro" data-shape="hexagonal" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-super-toro" type="checkbox">
@@ -962,7 +962,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "23–25"
                   <td class="notes">
-                    "Hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the firm 66 RA 98 it gives moderate dwell, a muted feel and a launch a little above the moderate arc. Hex bite plus snapback in the spin-grommet 16×20; tension drops sooner. 23–25 kg; single gauge 1.23. Full bed."
+                    "Hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. On the 66 RA 98 it gives moderate dwell and a muted feel that dulls the frame's feedback on touch shots, with a launch a little above the moderate arc. Hex bite plus snapback; tension drops sooner. 23–25 kg; single gauge 1.23. Full bed."
                 <tr data-feel="soft,plush" data-id="toroline-truffle-x" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-truffle-x" type="checkbox">
@@ -1009,7 +1009,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "24 (5% PS)"
                   <td class="notes">
-                    "Very soft PEEK polymer. As a full bed in the firm 66 RA 98 it sets the character: very high dwell and power, a launch above the frame's moderate arc, little feedback, a far softer impact. 24 kg with 5% prestretch, knots at 16 kg or below; single gauge 1.30. Built as crosses under a firm hex main, freeing snapback in the 16×20."
+                    "Very soft PEEK polymer. As a full bed on the 66 RA 98 it overrides the frame's controlled response: very high dwell and power, a launch above the moderate arc, little feedback, a far softer impact. 24 kg with 5% prestretch, knots at 16 kg or below; single gauge 1.30. Built as crosses under a firm hex main."
                 <tr data-feel="firm" data-id="toroline-o-toro-snap-tour-flex" data-shape="round" data-type="string">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-snap-tour-flex" type="checkbox">
@@ -1057,7 +1057,7 @@
                   <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
                     "21–23"
                   <td class="notes">
-                    "The stiffer version of O-Toro Snap: the same ultra-slick round surface with more control and tension hold. In the firm 66 RA 98 it plays firm, low and flat, with smooth, clean contact and the buzz filtered by the flax. Spin is snapback in the spin-grommet 16×20. 21–23 kg; single gauge 1.25. Mostly crosses, firming up a softer shaped main."
+                    "The stiffer version of O-Toro Snap: the same ultra-slick round surface with more control and tension hold. On the 66 RA 98 it plays firm, low and flat, adding to the frame's precision; flat drives keep more margin than with livelier strings. Smooth, clean contact; snapback spin. 21–23 kg; single gauge 1.25. Mostly crosses, firming up a softer shaped main."
               " "
           <div class="card" style="margin-top: 1rem;">
             " "
@@ -1144,7 +1144,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the firm, precise 66 RA 98 it holds output down and keeps a flat, driving line with clear feedback; pace comes from the swing. Spin grommets free the 16×20 for edge bite plus snapback and high spin; Caviar holds tension. 22/23 kg, gauges set by the pack."
+                    "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. On the 66 RA 98 it holds output down and keeps a flat, driving line for narrow targets, the pace coming from the swing; clean feedback. Edge bite plus snapback give high spin, and Caviar holds tension. 22/23 kg, gauges set by the pack."
                 <tr data-feel="soft,plush,lively" data-id="toroline-k-pop-spin" data-shape="hexagonal,pentagonal" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-k-pop-spin" type="checkbox">
@@ -1188,7 +1188,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="notes">
-                    "O-Toro Spin pentagonal mains, with high string-to-ball friction, over slick O-Toro hex crosses for snapback; both about 0.95 kg/mm. In the firm 66 RA 98 the medium, pocketing bed lifts the moderate arc into a heavy topspin flight with a steep drop, and feedback turns quiet. Very high spin in the spin-grommet 16×20. 21/22 kg."
+                    "O-Toro Spin pentagonal mains, with high string-to-ball friction, over slick O-Toro hex crosses for snapback; both about 0.95 kg/mm. On the 66 RA 98 the medium, pocketing bed lifts the moderate arc into a heavy topspin flight with a steep drop, and feedback turns quiet. Very high spin. 21/22 kg."
                 <tr data-feel="crisp,firm,lively" data-id="toroline-dreddy" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-dreddy" type="checkbox">
@@ -1232,7 +1232,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="notes">
-                    "Firm O-Toro Tour hex mains at 1.10 kg/mm over slick, medium O-Toro Snap round crosses. The mains bite and keep the firm 66 RA 98's flight low; the crosses add snapback and soften contact a little. Clean feedback, the buzz filtered by the flax, high spin from edge bite plus snapback in the spin-grommet 16×20. 22/23 kg."
+                    "Firm O-Toro Tour hex mains at 1.10 kg/mm over slick, medium O-Toro Snap round crosses. On the 66 RA 98 the mains bite and keep the flight low and direct; the crosses add snapback and soften contact a little. Clean feedback on touch shots; high spin from edge bite plus snapback. 22/23 kg."
                 <tr data-feel="firm,plush" data-id="toroline-stevie" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-stevie" type="checkbox">
@@ -1276,7 +1276,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="notes">
-                    "Firm O-Toro Tour hex mains over very soft Truffle X crosses, a PEEK polymer. The mains set launch and spin; the crosses add pocketing and power and take the firm edge off contact in the 66 RA 98. In the spin-grommet 16×20 the hex mains still bite and snap back. 22/24 kg; Truffle X knots at 16 kg or below."
+                    "Firm O-Toro Tour hex mains over very soft Truffle X crosses, a PEEK polymer. On the 66 RA 98 the mains set launch and spin, and the crosses add pocketing and free pace and take the firm edge off contact. The hex mains bite and snap back. 22/24 kg; Truffle X knots at 16 kg or below."
                 <tr data-feel="soft,plush,lively" data-id="toroline-101" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-101" type="checkbox">
@@ -1320,7 +1320,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="notes">
-                    "Medium-soft O-Toro hex mains over slick O-Toro Snap round crosses, both about 0.95 kg/mm. In the firm 66 RA 98 the pocketing bed softens the firm contact, adds pace and lifts the moderate arc, with plenty of spin from bite plus snapback in the spin-grommet 16×20. Quiet feedback, the buzz filtered by the flax. 21/22 kg."
+                    "Medium-soft O-Toro hex mains over slick O-Toro Snap round crosses, both about 0.95 kg/mm. On the 66 RA 98 the pocketing bed softens the firm contact, adds pace and lifts the arc, much as loose stringing would, with plenty of spin from bite plus snapback. Quiet feedback. 21/22 kg."
                 <tr data-feel="crisp,soft,lively" data-id="toroline-o-snap" data-shape="hexagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-snap" type="checkbox">
@@ -1364,7 +1364,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="notes">
-                    "Medium-soft O-Toro hex mains over the firmer, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and gives the bed definition, and the firm cross keeps the 66 RA 98's flight at its moderate height where an all-soft hybrid would lift it. A medium bed and high spin from bite plus snapback in the spin-grommet 16×20. 21/22 kg."
+                    "Medium-soft O-Toro hex mains over the firmer, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and gives the bed definition. On the 66 RA 98 the firm cross holds the arc at its moderate height where an all-soft hybrid would lift it, keeping drives precise; a medium bed, high spin. 21/22 kg."
                 <tr data-feel="firm" data-id="toroline-wasabi-pro" data-shape="round,square" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-wasabi-pro" type="checkbox">
@@ -1408,7 +1408,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="notes">
-                    "Square Wasabi mains over slick round Wasabi X crosses, so the sharp edges bite and then snap back freely. In the firm 66 RA 98 the medium-firm bed is lively, with a less refined contact and a launch a little above the moderate arc. Very high spin in the spin-grommet 16×20, with less directional predictability than K-Pop. 21/22 kg."
+                    "Square Wasabi mains over slick round Wasabi X crosses, so the sharp edges bite and then snap back freely. On the 66 RA 98 the lively, medium-firm bed adds pace and lifts the arc a little, its less refined contact loosening the frame's precision. Very high spin, with less directional predictability than K-Pop. 21/22 kg."
                 <tr data-feel="soft,plush" data-id="toroline-what-the-hybrid" data-shape="hexagonal,square" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-what-the-hybrid" type="checkbox">
@@ -1452,7 +1452,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="notes">
-                    "Square Wasabi mains over softer Toro Toro hex crosses at 0.95 kg/mm. Hex crosses slide less freely than a round one, so snapback is lower and spin edge-led, even in the spin-grommet 16×20; the contact is softer and quiet. In the firm 66 RA 98 the medium bed sits between K-Pop's control and Wasabi Pro's liveliness, at the moderate height. 21/22 kg."
+                    "Square Wasabi mains over softer Toro Toro hex crosses at 0.95 kg/mm. Hex crosses slide less freely than a round one, so snapback is lower and spin edge-led, the denser 16×20 adding to it; the contact is softer and quiet. On the 66 RA 98 the medium bed sits between K-Pop's control and Wasabi Pro's liveliness. 21/22 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-snapaholic" data-shape="octagonal,round" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-snapaholic" type="checkbox">
@@ -1496,7 +1496,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="notes">
-                    "Soft octagonal Snapper mains at 0.85 kg/mm over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and the edges add bite: very high spin in the spin-grommet 16×20. In the firm 66 RA 98 the med-firm bed is lively and elastic, and the firm cross keeps the launch at the frame's moderate height. 21/22 kg."
+                    "Soft octagonal Snapper mains at 0.85 kg/mm over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and the edges add bite: very high spin, the slice biting too. On the 66 RA 98 the med-firm bed is lively and elastic, and the firm cross keeps the launch near the moderate arc. 21/22 kg."
                 <tr data-feel="crisp,firm" data-id="toroline-cole" data-shape="hexagonal" data-type="hybrid">
                   <td class="string-name">
                     <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-cole" type="checkbox">
@@ -1540,7 +1540,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="notes">
-                    "Firm O-Toro Tour hex mains at 1.10 kg/mm for control and tension hold, over O-Toro hex crosses at 0.95 for spin and softer contact. Hex-on-hex crosses slide less, so spin is edge-led even in the spin-grommet 16×20. In the firm 66 RA 98 the bed is clean and penetrating, under the moderate arc, with clear feedback. 21/22 kg."
+                    "Firm O-Toro Tour hex mains at 1.10 kg/mm for control and tension hold, over O-Toro hex crosses at 0.95 for spin and softer contact. Hex-on-hex crosses slide less, so spin is edge-led. On the 66 RA 98 the bed is clean and penetrating, under the moderate arc, holding drives on narrow targets. 21/22 kg."
               " "
           <div class="footer">
             " "

@@ -210,6 +210,15 @@ const SCENARIOS: Scenario[] = [
     name: 'Ti.Radical MP, Natural gut',
     steps: [...racquet('tiradicalmp'), '#btn-gut'],
   },
+  // the Tour 98 2026 (v1.30): the first Prince, at the Regna's tensions, its own gut ratings
+  {
+    name: 'Tour 98 2026, Toroline',
+    steps: racquet('tour982026'),
+  },
+  {
+    name: 'Tour 98 2026, Natural gut',
+    steps: [...racquet('tour982026'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

@@ -166,6 +166,16 @@
                   "65 RA · 18×20 · 95 sq in"
             <div aria-labelledby="rpick-card-g2" class="rpick-group" role="group">
               <div class="rpick-brand" id="rpick-card-g2">
+                "Prince"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="tour982026" id="rpick-card-tour982026" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "Tour 98 2026"
+                <span class="rpick-spec">
+                  "64 RA · 16×19 · 98 sq in"
+            <div aria-labelledby="rpick-card-g3" class="rpick-group" role="group">
+              <div class="rpick-brand" id="rpick-card-g3">
                 "Wilson"
               <div aria-selected="false" class="rpick-option" data-rpick-value="blade98v10" id="rpick-card-blade98v10" role="option">
                 <span aria-hidden="true" class="rpick-check">
@@ -202,8 +212,8 @@
                   "Ultra 100 v5"
                 <span class="rpick-spec">
                   "67 RA · 16×19 · 100 sq in"
-            <div aria-labelledby="rpick-card-g3" class="rpick-group" role="group">
-              <div class="rpick-brand" id="rpick-card-g3">
+            <div aria-labelledby="rpick-card-g4" class="rpick-group" role="group">
+              <div class="rpick-brand" id="rpick-card-g4">
                 "Yonex"
               <div aria-selected="false" class="rpick-option" data-rpick-value="ezone982025" id="rpick-card-ezone982025" role="option">
                 <span aria-hidden="true" class="rpick-check">

@@ -306,3 +306,54 @@
    column shows it on two lines instead of pushing the notes off the table. */
 .tension-side { white-space: nowrap; }
 .gut-tension-cell { white-space: normal; }
+
+/* ── Phone gut cards: each bar names its rating ───────────────────────
+   Below 900px the tables become cards and their header row is hidden (mobile-cards.css). The
+   string and grip cards name each bar in a ::before; the gut cards never did, so their four
+   bars showed only a word. They get the same row as the string cards: the rating's name, its
+   word, then the bar. "Gut protection" is the longest name, so the column is wider. */
+@media (max-width: 900px) {
+  #strings-content .gut-table tbody td:nth-child(n + 5):nth-child(-n + 8) {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 0;
+  }
+  #strings-content .gut-table tbody td:nth-child(n + 5):nth-child(-n + 8)::before {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.62rem;
+    color: #aaa;
+    width: 88px;
+    min-width: 88px;
+    flex-shrink: 0;
+    text-align: right;
+  }
+  #strings-content .gut-table tbody td:nth-child(5)::before { content: 'Power'; }
+  #strings-content .gut-table tbody td:nth-child(6)::before { content: 'Spin'; }
+  #strings-content .gut-table tbody td:nth-child(7)::before { content: 'Comfort'; }
+  #strings-content .gut-table tbody td:nth-child(8)::before { content: 'Gut protection'; }
+  #strings-content .gut-table tbody .gut-bar-wrap {
+    flex: 1;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+  }
+  #strings-content .gut-table tbody .gut-bar-label {
+    font-size: 0.65rem;
+    width: 72px;
+    min-width: 72px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+  #strings-content .gut-table tbody .gut-bar-wrap .bar {
+    flex: 1;
+    max-width: 140px;
+  }
+  /* a gut-crosses setup has no gut-protection rating: its dash stands in the words' column */
+  #strings-content .gut-table tbody .gut-dash {
+    width: 72px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+}

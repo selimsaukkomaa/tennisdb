@@ -285,7 +285,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="gut-notes-cell">
-                    "Gut mains over ALU Power crosses. In the flexible, damped 61 RA frame the gut's elasticity and dwell make a plush bed and add the free power the frame holds back; the firm, smooth cross gives a controlled floor and keeps the arc moderate. A round cross costs little spin in the open 16×19 and is gentle on the gut. 25/23 kg."
+                    "Gut mains over ALU Power crosses. On the 61 RA 98 the gut's elasticity and dwell make a plush bed and add the free power the frame holds back, blocked returns included; the firm, smooth cross gives a controlled floor and keeps the arc moderate. A round cross costs little spin and is gentle on the gut. 25/23 kg."
                 <tr data-config="gut-mains" data-id="gh-blade98v10-2">
                   <td class="gut-config-cell gut-config-mains">
                     <span class="gut-config-icon">
@@ -337,7 +337,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="gut-notes-cell">
-                    "Gut mains over Caviar hex crosses: more bite than with ALU Power, at the cost of gut life, as the hex edges saw at the mains. In the flexible, damped 61 RA frame the gut adds the free power the frame holds back; the firm cross keeps the response lively and the arc moderate. Bite plus snapback in the open 16×19. 25/22 kg."
+                    "Gut mains over Caviar hex crosses: more bite than with ALU Power, at the cost of gut life, as the hex edges saw at the mains. On the 61 RA 98 the gut adds the free power the frame holds back; the firm cross keeps the response lively and the arc moderate, and its edges bite on slice. 25/22 kg."
                 <tr data-config="gut-mains" data-id="gh-blade98v10-3">
                   <td class="gut-config-cell gut-config-mains">
                     <span class="gut-config-icon">
@@ -389,7 +389,7 @@
                     <span class="tension-side">
                       "Crosses 22"
                   <td class="gut-notes-cell">
-                    "Thin Wilson 17 gut mains over ALU Power Soft crosses, the softest of these gut setups. In the flexible, damped 61 RA frame the softnesses stack: a very plush, powerful bed and a launch above the frame's moderate arc. Spin is modest from two round strings in the open 16×19; gut life is long with a smooth, soft cross. 24/22 kg."
+                    "Thin Wilson 17 gut mains over ALU Power Soft crosses, the softest of these gut setups. On the 61 RA 98 the pair gives blocked shots pace and long dwell for redirecting it; the moderate arc lifts and the plush hoop turns plusher still. Spin is modest from two round strings; gut life is long with a smooth, soft cross. 24/22 kg."
                 <tr data-config="gut-crosses" data-id="gh-blade98v10-4">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -438,7 +438,7 @@
                     <span class="tension-side">
                       "Crosses 25"
                   <td class="gut-notes-cell">
-                    "Caviar hex mains over gut crosses: the mains set spin and a low launch, the gut adds power, feel and comfort. In the flexible, damped 61 RA frame the gut and the plush hoop soften the firm mains. Crosses move less than mains, so the gut lasts longer; the bed is firmer than with gut mains. 23/25 kg."
+                    "Caviar hex mains over gut crosses: the mains set spin and a low launch, the gut adds power, feel and comfort. On the 61 RA 98 the gut and the plush hoop soften the firm mains. Crosses move less than mains, so the gut lasts longer; the bed is firmer than with gut mains. 23/25 kg."
                 <tr data-config="gut-crosses" data-id="gh-blade98v10-5">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -487,7 +487,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="gut-notes-cell">
-                    "O-Toro Tour hex mains at 1.10 kg/mm over gut crosses. The firm, tension-stable mains keep the ball low, under the flexible, damped 61 RA frame's moderate arc; the gut adds dwell, feel, comfort and a little free pace. Hex bite plus snapback in the open 16×19, and the hex edges wear the gut less as crosses than they would as mains. 22/24 kg."
+                    "O-Toro Tour hex mains at 1.10 kg/mm over gut crosses. On the 61 RA 98 the firm mains keep the moderate arc in check and bite on slice; the gut lengthens the dwell and gives blocked shots a little help. Hex bite plus snapback, and the hex edges wear the gut less as crosses than they would as mains. 22/24 kg."
                 <tr data-config="gut-crosses" data-id="gh-blade98v10-6">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -536,7 +536,7 @@
                     <span class="tension-side">
                       "Crosses 24"
                   <td class="gut-notes-cell">
-                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and high tension hold, the gut feel and comfort. In the flexible, damped 61 RA frame this is a low-powered gut setup: the pace comes from the swing and the ball stays low, on a soft, quiet bed. Spin comes from snapback in the open 16×19. 22/24 kg."
+                    "4G mains over gut crosses: the round, very firm mains bring lockdown control and high tension hold, the gut feel and comfort. On the 61 RA 98 this is a low-powered gut setup: pace from the swing, little help on blocked shots, the ball low, on a soft, quiet bed. Snapback spin. 22/24 kg."
                 <tr data-config="gut-crosses" data-id="gh-blade98v10-7">
                   <td class="gut-config-cell gut-config-crosses">
                     <span class="gut-config-icon">
@@ -585,7 +585,7 @@
                     <span class="tension-side">
                       "Crosses 23"
                   <td class="gut-notes-cell">
-                    "Tour Bite 1.20 square mains over thin Wilson 17 gut crosses. The edges bite, the gut adds elasticity and some free power to the flexible, damped 61 RA frame, and the firm mains hold the ball low: the least plush of these gut setups. Bite plus snapback in the open 16×19; as crosses the gut wears less. 21/23 kg."
+                    "Tour Bite 1.20 square mains over thin Wilson 17 gut crosses. On the 61 RA 98 the square edges grab on slice and kick and keep the moderate arc low; the gut softens the hoop's response a little and adds some pop: the least plush of these gut setups. As crosses the gut wears less. 21/23 kg."
         " "
     <div class="legend">
       " "
