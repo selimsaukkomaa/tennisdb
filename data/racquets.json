@@ -468,7 +468,7 @@
     "id": "headpt630",
     "brand": "Head",
     "model": "Pro Tour 630",
-    "headSizeSqIn": 98,
+    "headSizeSqIn": 95,
     "pattern": {
       "mains": 18,
       "crosses": 20
@@ -3798,6 +3798,213 @@
           "title": "EZONE 98",
           "date": "2025",
           "url": "https://www.yonex.com/tennis/racquets/ezone/ez98"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiradicalmp",
+    "brand": "Head",
+    "model": "Ti.Radical MP",
+    "headSizeSqIn": 95,
+    "pattern": {
+      "mains": 18,
+      "crosses": 20
+    },
+    "ra": 65,
+    "profile": {
+      "edition": "The 1999 frame, the first Radical with titanium, made in Austria.",
+      "released": 1999,
+      "summary": "A 95 on a dense 18×20, made in Austria in 1999: graphite with titanium in a TwinTube build, on a constant 21 mm beam, 65 RA. 305 g strung, 3 pts head-light, with a 312 swingweight. Free power is low and the ball stays low; contact flexes and stays comfortable, with clear feedback, and placement is precise.",
+      "construction": [
+        {
+          "name": "Graphite and titanium",
+          "text": "Graphite with titanium; a titanium mesh shows in the throat.",
+          "sources": [
+            "tw-tirad",
+            "tw-lmrad-2003",
+            "tennishead-2023",
+            "tenniscoffee-2024"
+          ]
+        },
+        {
+          "name": "TwinTube",
+          "text": "A hard graphite inner shell inside a soft polyamide outer shell, meant to add feel.",
+          "sources": [
+            "tw-lmrad-2003"
+          ]
+        },
+        {
+          "name": "Constant beam",
+          "text": "A 21 mm beam throughout, with a rectangular section.",
+          "sources": [
+            "tw-tirad",
+            "tennisnerd-2019"
+          ]
+        },
+        {
+          "name": "Made in Austria",
+          "text": "The frame is made in Austria.",
+          "sources": [
+            "tenniscoffee-2024",
+            "tt-2019"
+          ]
+        }
+      ],
+      "specs": {
+        "strungWeightG": 305,
+        "balancePtsHL": 3,
+        "swingweight": 312,
+        "beamMm": [
+          21
+        ],
+        "sources": [
+          "tw-tirad",
+          "tw-irad-2001"
+        ]
+      },
+      "traits": {
+        "feel": {
+          "word": "neutral",
+          "basis": "Flexes at contact, with a clear, low-pitched sound and plenty of feedback; neither muted nor crisp.",
+          "sources": [
+            "tennisnerd-2019",
+            "tw-irad-2001",
+            "tt-2007"
+          ]
+        },
+        "power": {
+          "word": "low",
+          "basis": "Little free power: depth takes a full, well-timed swing, and a steady length is hard to hold.",
+          "sources": [
+            "tennisnerd-2019",
+            "tenniscoffee-2024",
+            "tt-2007",
+            "tw-tirad"
+          ]
+        },
+        "launch": {
+          "word": "low",
+          "basis": "The ball leaves low and bounces low; flat drives come off cleanly.",
+          "sources": [
+            "tennisnerd-2019"
+          ]
+        },
+        "spin": {
+          "word": "medium",
+          "basis": "Enough topspin for a dense 18×20, given a full swing; the ball does not bounce high.",
+          "sources": [
+            "tennisnerd-2019",
+            "tenniscoffee-2024",
+            "sttp-2025"
+          ]
+        },
+        "stability": {
+          "word": "medium",
+          "basis": "Quick to move and steady on most balls; the light, flexible frame gives a little against heavy pace and at the net.",
+          "sources": [
+            "tennisnerd-2019",
+            "tw-irad-2001",
+            "tt-2007"
+          ]
+        },
+        "comfort": {
+          "word": "high",
+          "basis": "Easy on the arm, with a soft, flexing response.",
+          "sources": [
+            "tennisnerd-2019",
+            "tw-irad-2001",
+            "sttp-2025"
+          ]
+        },
+        "control": {
+          "word": "high",
+          "basis": "Composed and precise, on volleys as much as from the back; the dense 18×20 keeps the ball on line.",
+          "sources": [
+            "tennisnerd-2019",
+            "tenniscoffee-2024",
+            "sttp-2025"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "tennisnerd-2019",
+          "kind": "review",
+          "publisher": "Tennisnerd",
+          "title": "Classic racket: Head Ti Radical Mid Plus",
+          "author": "Ferenc Ferdinánd Weisz",
+          "date": "2019-11-29",
+          "url": "https://www.tennisnerd.net/gear/racquets/classic-racquet-head-ti-radical-mid-plus/16351"
+        },
+        {
+          "id": "tenniscoffee-2024",
+          "kind": "review",
+          "publisher": "Tennis Coffee",
+          "title": "Head Ti.Radical: powerful and precise, with titanium inserts and over 20 years behind it (in Italian)",
+          "date": "2024-09-22",
+          "url": "https://www.youtube.com/watch?v=iJC3bZz-BOE"
+        },
+        {
+          "id": "sttp-2025",
+          "kind": "review",
+          "publisher": "Straight To The Point Tennis",
+          "title": "Head Ti.Radical MP review: a three-minute racket review",
+          "date": "2025-01-17",
+          "url": "https://www.youtube.com/watch?v=ch9v2rCtx9E"
+        },
+        {
+          "id": "tw-irad-2001",
+          "kind": "review",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Intelligence i.Radical review",
+          "author": "Granville, Dan, John, Don",
+          "date": "2001",
+          "url": "https://www.tennis-warehouse.com/learning_center/racquet_reviews/IRADreview.html",
+          "covers": "The i.Radical MP, played side by side with the Ti.Radical MP"
+        },
+        {
+          "id": "tt-2007",
+          "kind": "players",
+          "publisher": "Talk Tennis",
+          "title": "Why no love for the Ti.Radical",
+          "date": "2007-05-02",
+          "url": "https://tt.tennis-warehouse.com/index.php?threads/why-no-love-for-the-ti-radical.131294/"
+        },
+        {
+          "id": "tt-2019",
+          "kind": "players",
+          "publisher": "Talk Tennis",
+          "title": "Head Intelligence Radical Oversize",
+          "date": "2019-04-26",
+          "url": "https://tt.tennis-warehouse.com/index.php?threads/head-intelligence-radical-oversize.642392/",
+          "covers": "A thread on the i.Radical OS, with posts on the Ti.Radical"
+        },
+        {
+          "id": "tw-tirad",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Ti.Radical Midplus",
+          "date": "2026",
+          "url": "https://www.racquetfinder.com/?pcode=TIRAD"
+        },
+        {
+          "id": "tw-lmrad-2003",
+          "kind": "article",
+          "publisher": "Tennis Warehouse",
+          "title": "Head Liquidmetal Radical review",
+          "date": "2003",
+          "url": "https://www.tennis-warehouse.com/learning_center/shoe_reviews/LMRADreview.html",
+          "covers": "Its history of the Radical line"
+        },
+        {
+          "id": "tennishead-2023",
+          "kind": "article",
+          "publisher": "Tennishead",
+          "title": "Iconic tennis rackets series, No. 1: the HEAD Radical",
+          "author": "Tim Farthing",
+          "date": "2023-06-19",
+          "url": "https://tennishead.net/iconic-tennis-rackets-series-no-1-the-head-radical-it-was-like-an-extension-of-your-hand/"
         }
       ]
     }

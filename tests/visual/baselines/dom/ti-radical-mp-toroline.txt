@@ -1,0 +1,1574 @@
+" "
+<div id="topbar">
+  " "
+  <div class="topbar-inner">
+    " "
+    <h1 class="topbar-mark">
+      "strung"
+    " "
+    <span class="topbar-div">
+    " "
+    <div class="category-switcher" id="topbar-cats">
+      " "
+      <button class="cat-active" data-nav-category="strings" id="btn-cat-strings">
+        "Strings"
+      " "
+      <button class="cat-inactive" data-nav-category="grips" id="btn-cat-grips">
+        "Grips"
+      " "
+    <span class="topbar-spacer">
+    " "
+    <button aria-label="Search everything" class="topbar-btn" id="btn-palette" type="button">
+      " "
+      <span class="topbar-btn-icon">
+        "🔍"
+      <span class="topbar-btn-label">
+        "Search"
+      <kbd id="palette-kbd">
+        "⌘K"
+      " "
+    <button aria-expanded="false" class="topbar-btn" id="btn-filters" type="button">
+      " "
+      <span class="topbar-btn-icon">
+        "⚙"
+      <span class="topbar-btn-label">
+        "Filters"
+      " "
+<div aria-live="polite" class="compare-bar hidden" id="compare-bar">
+  " "
+  <div class="compare-bar-inner">
+    " "
+    <span class="compare-count" id="compare-count">
+      "0 / 4"
+    " "
+    <div class="compare-chips" id="compare-chips">
+    " "
+    <button class="compare-btn-primary" disabled="" id="compare-open">
+      "Select 2 more"
+    " "
+    <button class="compare-btn-secondary" id="compare-clear">
+      "Clear"
+    " "
+<div aria-label="Compare strings" aria-modal="true" class="compare-modal hidden" id="compare-modal" role="dialog">
+  " "
+  <div class="compare-modal-backdrop">
+  " "
+  <div class="compare-modal-panel">
+    " "
+    <div class="compare-modal-header">
+      " "
+      <h2>
+        "Compare"
+      " "
+      <div class="compare-racquet" id="compare-racquet">
+      " "
+      <button aria-label="Close" class="compare-modal-close" id="compare-modal-close">
+        "✕"
+      " "
+    <div class="compare-modal-body" id="compare-modal-body">
+    " "
+<div class="container">
+  " "
+  <div class="cat-visible category-content" id="strings-content" style="display: block;">
+    " "
+    <div class="selector" id="selector">
+      " "
+      <div class="sel-title">
+        <span class="sel-racquet" data-sel-racquet="">
+          "Ti.Radical MP"
+        <span class="sel-x">
+          "×"
+        <span class="sel-strings" data-sel-strings="">
+          "Toroline"
+      " "
+      <div class="sel-spec">
+        <span class="sel-spec-text" data-sel-spec="">
+          "Head · 65 RA · 18×20 · 95 sq in"
+      " "
+      <div class="sel-row">
+        <span class="sel-label">
+          "Racket"
+        <div class="rpick" data-rpick="card">
+          <button aria-controls="rpick-card-list" aria-expanded="false" aria-haspopup="listbox" class="rpick-button" data-rpick-toggle="" type="button">
+            <span class="rpick-current" data-rpick-current="">
+              "Ti.Radical MP"
+            <span aria-hidden="true" class="rpick-caret">
+              "▾"
+      " "
+      <div class="sel-row">
+        <span class="sel-label">
+          "Strings"
+        <div class="switcher" id="strings-switcher">
+          " "
+          <button class="active-toroline" data-nav-brand="toroline" id="btn-toroline">
+            "Toroline"
+          " "
+          <button class="inactive" data-nav-brand="solinco" id="btn-solinco">
+            "Solinco"
+          " "
+          <button class="inactive" data-nav-brand="yonex" id="btn-yonex">
+            "Yonex"
+          " "
+          <button class="inactive" data-nav-brand="restring" id="btn-restring">
+            "ReString"
+          " "
+          <button class="inactive" data-nav-brand="grapplesnake" id="btn-grapplesnake">
+            "Grapplesnake"
+          " "
+          <button class="inactive" data-nav-brand="luxilon" id="btn-luxilon">
+            "Luxilon"
+          " "
+          <button class="inactive" data-nav-brand="tourna" id="btn-tourna">
+            "Tourna"
+          " "
+          <button class="gut-choice inactive" data-nav-brand="gut" id="btn-gut">
+            "Natural gut"
+          " "
+      <div class="sel-frame" data-frame="">
+        <div class="frame-row sel-row">
+          <span class="sel-label">
+            "Frame"
+          <ul aria-label="Frame character" class="frame-traits">
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Feel"
+              " "
+              <span class="frame-trait-word">
+                "neutral"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Power"
+              " "
+              <span class="frame-trait-word">
+                "low"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Launch"
+              " "
+              <span class="frame-trait-word">
+                "low"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Spin"
+              " "
+              <span class="frame-trait-word">
+                "medium"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Stability"
+              " "
+              <span class="frame-trait-word">
+                "medium"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Comfort"
+              " "
+              <span class="frame-trait-word">
+                "high"
+            <li class="frame-trait">
+              <span class="frame-trait-label">
+                "Control"
+              " "
+              <span class="frame-trait-word">
+                "high"
+          <button aria-controls="frame-details" aria-expanded="false" class="frame-toggle" data-frame-toggle="" type="button">
+            "Details"
+            <span aria-hidden="true" class="frame-caret">
+              "▾"
+        " "
+    <div id="racquet-pages">
+      " "
+      <div data-racquet-page="tiradicalmp" id="tiradicalmp-content" style="display: block;">
+        " "
+        <div class="active brand-section toroline-view" id="tiradicalmp-toroline-section">
+          " "
+          <div class="table-wrap">
+            " "
+            <table data-brand="toroline" data-racquet="tiradicalmp" data-render="strings">
+              " "
+              <thead>
+                " "
+                <tr>
+                  " "
+                  <th class="sortable" data-col="string">
+                    "String"
+                  " "
+                  <th>
+                    "Shape"
+                  " "
+                  <th>
+                    "Gauge"
+                  " "
+                  <th>
+                    "Colors"
+                  " "
+                  <th class="sortable" data-col="stiffness">
+                    "Stiffness"
+                  " "
+                  <th class="sortable" data-col="power">
+                    "Power"
+                  " "
+                  <th>
+                    "Feel"
+                  " "
+                  <th class="sortable" data-col="spin">
+                    "Spin"
+                  " "
+                  <th class="sortable" data-col="control">
+                    "Control"
+                  " "
+                  <th class="sortable" data-col="comfort">
+                    "Comfort"
+                  " "
+                  <th>
+                    "Tension (kg)"
+                  " "
+                  <th>
+                    "Notes"
+                  " "
+              <tbody>
+                <tr data-feel="crisp,firm" data-id="toroline-o-toro-tour" data-shape="hexagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-tour" type="checkbox">
+                    "O-Toro Tour"
+                  <td>
+                    "Hexagonal"
+                  <td>
+                    "1.23 / 17"
+                    <br>
+                    "1.20 / 17+"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(62, 230, 138);" title="Mint">
+                      <span class="color-dot" style="background: rgb(57, 255, 20);" title="Neon Green">
+                    <span class="color-label">
+                      "Mint, Neon Green"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Firm · 1.10"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 93%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 38%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <span class="tag tag-firm">
+                      "Firm"
+                    <br>
+                    "Firm, high-feedback"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 92%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Outstanding"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 95%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Moderate"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 55%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "20–22"
+                  <td class="notes">
+                    "Firm hexagonal co-poly, 1.10 kg/mm. In the light, low-powered 65 RA 95 the bed stays firm and direct: short dwell, clear feedback, shock taken up without muting, a low, flat ball, pace from the swing. Hex bite carries the spin where the dense 18×20 limits snapback, fading as the edges wear. 20–22 kg; 1.20 livelier, 1.23 tighter. Full bed or mains."
+                <tr data-feel="crisp,firm" data-id="toroline-caviar" data-shape="hexagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-caviar" type="checkbox">
+                    "Caviar"
+                  <td>
+                    "Hexagonal"
+                  <td>
+                    "1.16 / 18"
+                    <br>
+                    "1.20 / 17"
+                    <br>
+                    "1.24 / 16L"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(255, 224, 51);" title="Neon Yellow">
+                    <span class="color-label">
+                      "Neon Yellow"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm · 1.00"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 78%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 30%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <br>
+                    "Direct, precise"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 80%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Excellent"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 92%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Moderate"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 55%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "20–22"
+                  <td class="notes">
+                    "Firm hex co-poly, 1.00 kg/mm, with low power and a narrow launch window. In the light, low-powered 65 RA 95 it makes a very controlled bed: a low, flat ball, pace from the swing, precise placement. Clear feedback; hex bite carries the spin in the dense 18×20, and tension holds long. 20–22 kg; 1.16 livelier, 1.24 tighter. Full bed, mains or crosses."
+                <tr data-feel="crisp,soft" data-id="toroline-vamos" data-shape="hexagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-vamos" type="checkbox">
+                    "Vamos"
+                  <td>
+                    "Hexagonal"
+                  <td>
+                    "1.23 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(200, 169, 126);" title="Latte">
+                    <span class="color-label">
+                      "Latte"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 55%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <br>
+                    "Shaped A5, higher launch"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 88%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 85%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 62%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "20–22"
+                  <td class="notes">
+                    "Hexagonal co-poly on the A5 polymer, medium in stiffness, built for a higher launch than its round base. In the light, low-powered 65 RA 95 that lift raises the low line to a moderate arc; contact stays solid and direct, with clear feedback. Hex bite carries the spin where the dense 18×20 limits snapback. 20–22 kg; single gauge 1.23. Full bed or mains."
+                <tr data-feel="crisp,firm" data-id="toroline-cash" data-shape="round" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-cash" type="checkbox">
+                    "Cash"
+                  <td>
+                    "Round"
+                  <td>
+                    "1.25 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(34, 197, 94);" title="Green">
+                    <span class="color-label">
+                      "Green"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 79%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 35%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <span class="tag tag-firm">
+                      "Firm"
+                    <br>
+                    "Solid, direct, round"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 55%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Excellent"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 92%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Moderate"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 50%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "20–22"
+                  <td class="notes">
+                    "Firm round co-poly with a control-oriented response and strong tension hold. In the light, low-powered 65 RA 95 it adds little pace and keeps the low line flatter still; contact is solid, with clear feedback. With no edges to bite and snapback limited in the dense 18×20, spin is low. 20–22 kg; single gauge 1.25. Full bed or crosses."
+                <tr data-feel="crisp,soft" data-id="toroline-a5" data-shape="round" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-a5" type="checkbox">
+                    "A5"
+                  <td>
+                    "Round"
+                  <td>
+                    "1.25 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(107, 114, 128);" title="Carbon Gray">
+                    <span class="color-label">
+                      "Carbon Gray"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Soft · 0.90"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 63%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 52%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <br>
+                    "Round, snapback-driven"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 78%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 82%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 65%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "21–22"
+                  <td class="notes">
+                    "Round co-poly whose spin comes from snapback alone and holds up as the string ages. In the light, low-powered 65 RA 95 it gives a predictable, flat ball on the low line, with solid contact and clear feedback; the dense 18×20 limits the snapback it relies on, so spin is low. Medium dwell. 21–22 kg; single gauge 1.25. Full bed or crosses."
+                <tr data-feel="soft,plush" data-id="toroline-a5-infrared" data-shape="round" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-a5-infrared" type="checkbox">
+                    "A5 Infrared"
+                  <td>
+                    "Round"
+                  <td>
+                    "1.20 / 17+"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(255, 45, 32);" title="Infrared">
+                    <span class="color-label">
+                      "Infrared"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Soft"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 60%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-High"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 65%;">
+                  <td>
+                    <span class="tag tag-soft">
+                      "Soft"
+                    <br>
+                    "Plusher A5, more pop"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 75%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 68%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 78%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "21–22"
+                  <td class="notes">
+                    "The softened 1.20 version of A5: deeper pocketing, more launch, less firmness. In the light, low-powered 65 RA 95 the extra give adds dwell, a little pace and lift above its low line. Feedback is soft; the dense 18×20 limits snapback, so spin stays modest. 21–22 kg; single gauge 1.20. Full bed, or crosses under a firm hex main."
+                <tr data-feel="soft,lively" data-id="toroline-o-toro" data-shape="hexagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro" type="checkbox">
+                    "O-Toro"
+                  <td>
+                    "Hexagonal"
+                  <td>
+                    "1.23 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(57, 255, 20);" title="Neon Green">
+                      <span class="color-dot" style="background: rgb(255, 255, 255);" title="White">
+                      <span class="color-dot" style="background: rgb(255, 105, 180);" title="Neon Pink">
+                      <span class="color-dot" style="background: rgb(34, 34, 34);" title="Black">
+                      <span class="color-dot" style="background: rgb(255, 140, 0);" title="Orange">
+                    <span class="color-label">
+                      "Green, White, Pink, Black, Orange"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium · 0.95"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 55%;">
+                  <td>
+                    <span class="tag tag-lively">
+                      "Elastic"
+                    <br>
+                    "More muted than Tour"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Elite"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 95%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 72%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 82%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "21–23"
+                  <td class="notes">
+                    "Hexagonal co-poly at 0.95 kg/mm, more elastic and damped than the Tour version. In the light, low-powered 65 RA 95 it softens the clear contact: longer dwell, quieter feedback, a little pace and a launch just above the low line. Hex bite carries the spin in the dense 18×20. 21–23 kg; single gauge 1.23. Full bed, or mains over a slick round cross."
+                <tr data-feel="crisp,firm" data-id="toroline-o-toro-octa" data-shape="octagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-octa" type="checkbox">
+                    "O-Toro Octa"
+                  <td>
+                    "Octagonal"
+                  <td>
+                    "1.25 / 16L"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(34, 34, 34);" title="Black">
+                    <span class="color-label">
+                      "Black"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Firm · ~1.10"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 93%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 42%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <br>
+                    "Octagonal, lower launch"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 82%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Excellent"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 90%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Moderate"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 52%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "20–22"
+                  <td class="notes">
+                    "Octagonal take on the Tour formula, about 1.10 kg/mm; eight shallower edges bite less but last longer. In the light, low-powered 65 RA 95 the bed plays firm and direct: short dwell, clear feedback and a low, flat ball. Edge bite carries the spin where the dense 18×20 limits snapback. 20–22 kg; single gauge 1.25. Full bed or mains."
+                <tr data-feel="soft" data-id="toroline-o-toro-spin" data-shape="pentagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-spin" type="checkbox">
+                    "O-Toro Spin"
+                  <td>
+                    "Pentagonal"
+                  <td>
+                    "1.23 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(255, 105, 180);" title="Neon Pink">
+                      <span class="color-dot" style="background: rgb(255, 255, 255);" title="White">
+                      <span class="color-dot" style="background: rgb(196, 181, 253);" title="Lavender">
+                    <span class="color-label">
+                      "Pink, White, Lavender"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium · ~0.95"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 52%;">
+                  <td>
+                    <span class="tag tag-soft">
+                      "Moderate"
+                    <br>
+                    "More ball grip"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 93%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 75%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 68%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "21–23"
+                  <td class="notes">
+                    "Pentagonal co-poly, about 0.95 kg/mm, with a grippy surface and an elastic, damped feel. In the light, low-powered 65 RA 95 its higher launch lifts the frame's low line into a topspin arc; feedback is quieter, and direction less precise than with firm hex strings. Pentagonal bite carries the spin in the dense 18×20. 21–23 kg; single gauge 1.23. Full bed or mains."
+                <tr data-feel="soft" data-id="toroline-o-toro-snap" data-shape="round" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-snap" type="checkbox">
+                    "O-Toro Snap"
+                  <td>
+                    "Round"
+                  <td>
+                    "1.25 / 16L"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(34, 34, 34);" title="Black">
+                      <span class="color-dot" style="background: rgb(62, 230, 138);" title="Mint">
+                    <span class="color-label">
+                      "Black, Mint"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium · ~0.95"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-High"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 62%;">
+                  <td>
+                    <span class="tag tag-round">
+                      "Smooth"
+                    <br>
+                    "Round, slick, medium"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 68%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 82%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 65%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "21–23"
+                  <td class="notes">
+                    "Round co-poly with an ultra-slick surface, about 0.95 kg/mm. As a full bed in the light, low-powered 65 RA 95 it plays smooth and moderately damped, with a flat ball on the low line; the dense 18×20 limits the snapback it is built for, so spin is low. 21–23 kg; single gauge 1.25. Mostly crosses under shaped mains, helping them move."
+                <tr data-feel="soft" data-id="toroline-wasabi" data-shape="square" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-wasabi" type="checkbox">
+                    "Wasabi"
+                  <td>
+                    "Square"
+                  <td>
+                    "1.23 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(255, 105, 180);" title="Neon Pink">
+                      <span class="color-dot" style="background: rgb(57, 255, 20);" title="Neon Green">
+                      <span class="color-dot" style="background: rgb(147, 51, 234);" title="Grape Purple">
+                    <span class="color-label">
+                      "Pink, Green, Purple"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium · 0.95–1.00"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 74%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 35%;">
+                  <td>
+                    <span class="tag tag-soft">
+                      "Moderate"
+                    <br>
+                    "Soft for a shaped string"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 85%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 78%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 72%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "20–22"
+                  <td class="notes">
+                    "Square co-poly at 0.95–1.00 kg/mm, sharp-edged and moderately damped. Its contact turns plasticky in stiff frames; the light, low-powered 65 RA 95 softens most of it, with clear feedback, and the string adds a little pace. Strong edge bite carries the spin in the dense 18×20; it notches sooner. 20–22 kg; single gauge 1.23. Full bed, or mains over a slick cross."
+                <tr data-feel="soft" data-id="toroline-toro-toro" data-shape="hexagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-toro-toro" type="checkbox">
+                    "Toro Toro"
+                  <td>
+                    "Hexagonal"
+                  <td>
+                    "1.23 / 17"
+                    <br>
+                    "1.27 / 16L"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(255, 105, 180);" title="Neon Pink">
+                      <span class="color-dot" style="background: rgb(255, 140, 0);" title="Neon Orange">
+                      <span class="color-dot" style="background: rgb(139, 195, 74);" title="Matcha Green">
+                    <span class="color-label">
+                      "Pink, Orange, Matcha"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium · 0.95"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 55%;">
+                  <td>
+                    <span class="tag tag-soft">
+                      "Softer"
+                    <br>
+                    "More pocketing"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 84%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 76%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 78%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "21–23"
+                  <td class="notes">
+                    "Hexagonal co-poly at 0.95 kg/mm, more pocketing and damping than the O-Toros. In the light, low-powered 65 RA 95 it softens the clear contact: medium dwell, moderately muted feedback, a little more pace and a launch slightly above the low line. Hex bite carries the spin in the dense 18×20. 21–23 kg; 1.27 firms and steadies the bed. Full bed, mains or crosses."
+                <tr data-feel="soft" data-id="toroline-enso-pro-carbon" data-shape="round" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-enso-pro-carbon" type="checkbox">
+                    "Enso Pro (Carbon)"
+                  <td>
+                    "Round"
+                  <td>
+                    "1.24 / 16L"
+                    <br>
+                    "1.25 / 16L"
+                    <br>
+                    "1.27 / 16"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(85, 85, 85);" title="Carbon Grey">
+                      <span class="color-dot" style="background: rgb(255, 105, 180);" title="Neon Pink">
+                      <span class="color-dot" style="background: rgb(139, 195, 74);" title="Matcha Green">
+                    <span class="color-label">
+                      "Carbon, Pink, Matcha"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Soft · 0.90"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 63%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 50%;">
+                  <td>
+                    <span class="tag tag-round">
+                      "Smooth"
+                    <br>
+                    "Carbon firmer than pink"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 60%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 82%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "21–23"
+                  <td class="notes">
+                    "Low-friction PEEK polymer at 0.90 kg/mm; carbon plays firmer than pink. As a full bed in the light, low-powered 65 RA 95 it plays soft and lively, adding pace and lifting the low line, with little feedback. 21–23 kg, knots at 16 kg or below; gauges 1.24–1.27. Built as crosses under a firm hex main, helping it move in the dense 18×20."
+                <tr data-feel="soft" data-id="toroline-snapper" data-shape="octagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-snapper" type="checkbox">
+                    "Snapper"
+                  <td>
+                    "Octagonal"
+                  <td>
+                    "1.23 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(196, 181, 253);" title="Lavender">
+                    <span class="color-label">
+                      "Lavender"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Soft · 0.85"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 55%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-High"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 60%;">
+                  <td>
+                    <span class="tag tag-soft">
+                      "Soft"
+                    <br>
+                    "Octagonal, soft, high spin"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 90%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 62%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 85%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "22–24"
+                  <td class="notes">
+                    "Octagonal co-poly at 0.85 kg/mm, soft and damped. In the light, low-powered 65 RA 95 it softens the clear contact: longer dwell, quiet feedback, the pace the frame holds back and a launch above its low line. Octagonal bite carries the spin where the dense 18×20 limits snapback. 22–24 kg; single gauge 1.23. Full bed, or mains over a firm slick cross."
+                <tr data-feel="soft" data-id="toroline-super-toro" data-shape="hexagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-super-toro" type="checkbox">
+                    "Super Toro"
+                  <td>
+                    "Hexagonal"
+                  <td>
+                    "1.23 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(59, 130, 246);" title="Blue">
+                      <span class="color-dot" style="background: rgb(57, 255, 20);" title="Green">
+                    <span class="color-label">
+                      "Blue, Green"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Soft · 0.90"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 63%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 28%;">
+                  <td>
+                    <span class="tag tag-soft">
+                      "Soft"
+                    <br>
+                    "Softer, simpler hex"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 82%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 68%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 80%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "22–24"
+                  <td class="notes">
+                    "Hex co-poly at 0.90 kg/mm, softer and more damped than the O-Toro family. In the light, low-powered 65 RA 95 it gives a soft, muted bed with moderate dwell, a little pace and a launch a little above the low line. Hex bite carries the spin where the dense 18×20 limits snapback; tension drops sooner. 22–24 kg; single gauge 1.23. Full bed."
+                <tr data-feel="soft,plush" data-id="toroline-truffle-x" data-shape="round" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-truffle-x" type="checkbox">
+                    "Truffle X"
+                  <td>
+                    "Round"
+                  <td>
+                    "1.30 / 16"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(147, 51, 234);" title="Purple">
+                    <span class="color-label">
+                      "Purple"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Soft"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 25%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 78%;">
+                  <td>
+                    <span class="tag tag-plush">
+                      "Plush"
+                    <br>
+                    "Ultra-soft PEEK polymer"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 45%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 40%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Outstanding"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 98%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "23 (5% PS)"
+                  <td class="notes">
+                    "Very soft PEEK polymer. As a full bed in the light, low-powered 65 RA 95 it sets the character: very high dwell and power, a launch well above its low line, little feedback. 23 kg with 5% prestretch, knots at 16 kg or below; single gauge 1.30. Built as crosses: in the dense 18×20 a firm hex main sets launch and spin."
+                <tr data-feel="firm" data-id="toroline-o-toro-snap-tour-flex" data-shape="round" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-toro-snap-tour-flex" type="checkbox">
+                    "O-Toro Snap Tour Flex"
+                  <td>
+                    "Round"
+                  <td>
+                    "1.25 / 16L"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(34, 34, 34);" title="Black">
+                      <span class="color-dot" style="background: rgb(62, 180, 137);" title="Mint">
+                    <span class="color-label">
+                      "Black, Mint"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 79%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 38%;">
+                  <td>
+                    <span class="tag tag-firm">
+                      "Firm"
+                    <br>
+                    "Firm, controlled, slick"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 78%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very Good"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 85%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Moderate"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 50%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "20–22"
+                  <td class="notes">
+                    "The stiffer version of O-Toro Snap: the same ultra-slick round surface with more control and tension hold. In the light, low-powered 65 RA 95 it plays firm and direct, with a low, flat ball, smooth contact and little free pace. In the dense 18×20, with no edges, full-bed spin is low. 20–22 kg; single gauge 1.25. Mostly crosses, letting shaped mains slide."
+              " "
+          <div class="card" style="margin-top: 1rem;">
+            " "
+            <h3 style="color: rgb(125, 211, 252); margin-bottom: 0.5rem;">
+              "⚡ Toroline Hybrids"
+            " "
+            <p style="font-size: 0.85rem; color: rgb(148, 163, 184); margin-bottom: 0.75rem;">
+              "Toroline's OMAKASE blends — poly/poly hybrids designed to be strung together. All sets come as two half-sets. String mains 1–1.5 kg lower than crosses for optimal balance."
+            " "
+            <table class="hybrid-table" data-brand="toroline" data-racquet="tiradicalmp" data-render="hybrid">
+              " "
+              <thead>
+                " "
+                <tr>
+                  " "
+                  <th class="sortable" data-col="string">
+                    "Hybrid Name"
+                  " "
+                  <th>
+                    "Mains"
+                  " "
+                  <th>
+                    "Crosses"
+                  " "
+                  <th class="sortable" data-col="stiffness">
+                    "Stiffness"
+                  " "
+                  <th class="sortable" data-col="power">
+                    "Power"
+                  " "
+                  <th class="sortable" data-col="spin">
+                    "Spin"
+                  " "
+                  <th>
+                    "Character"
+                  " "
+                  <th>
+                    "Tension (kg)"
+                  " "
+                  <th>
+                    "Notes"
+                  " "
+              <tbody>
+                <tr data-feel="crisp,firm" data-id="toroline-k-pop" data-shape="hexagonal,square" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-k-pop" type="checkbox">
+                    "K-Pop"
+                  <td>
+                    "Wasabi 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Square · Medium"
+                  <td>
+                    "Caviar 1.24"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Med-Firm"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 79%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 35%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 90%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <span class="tag tag-firm">
+                      "Controlled"
+                    <br>
+                    "Square bite, hex control"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
+                  <td class="notes">
+                    "Square Wasabi mains over hex Caviar crosses: a med-firm, low-powered hybrid. In the light 65 RA 95, itself short of free power, it makes a very controlled bed on a low, flat line, with clear feedback. Square edges and hex crosses give high spin in the dense 18×20, where snapback is limited; Caviar holds tension. 21/22 kg, gauges set by the pack."
+                <tr data-feel="soft,plush,lively" data-id="toroline-k-pop-spin" data-shape="hexagonal,pentagonal" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-k-pop-spin" type="checkbox">
+                    "K-Pop Spin"
+                  <td>
+                    "O-Toro Spin 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Pentagonal · Medium"
+                  <td>
+                    "O-Toro 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Medium"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 52%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Elite"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 97%;">
+                  <td>
+                    <span class="tag tag-plush">
+                      "Pocketing"
+                    <span class="tag tag-lively">
+                      "Lively"
+                    <br>
+                    "Ball dives into court"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 21"
+                  <td class="notes">
+                    "O-Toro Spin pentagonal mains, with high string-to-ball friction, over slick O-Toro hex crosses for snapback; both about 0.95 kg/mm. In the light, low-powered 65 RA 95 the bed turns medium and pocketing, lifting the low line into a topspin arc; feedback is quieter. High spin, mostly from bite in the dense 18×20. 20/21 kg."
+                <tr data-feel="crisp,firm,lively" data-id="toroline-dreddy" data-shape="hexagonal,round" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-dreddy" type="checkbox">
+                    "Dreddy"
+                  <td>
+                    "O-Toro Tour 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Very Firm"
+                  <td>
+                    "O-Toro Snap 1.25"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Round · Medium"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 79%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 52%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 88%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <span class="tag tag-lively">
+                      "Explosive"
+                    <br>
+                    "Bite + snapback"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 22"
+                  <td class="notes">
+                    "Firm O-Toro Tour hex mains at 1.10 kg/mm over slick, medium O-Toro Snap round crosses. The mains bite and keep the light, low-powered 65 RA 95 on its low line; the crosses add snapback and feel, for softer contact than a full Tour bed. Clear feedback, little free pace, high spin from edge bite in the dense 18×20. 21/22 kg."
+                <tr data-feel="firm,plush" data-id="toroline-stevie" data-shape="hexagonal,round" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-stevie" type="checkbox">
+                    "Stevie"
+                  <td>
+                    "O-Toro Tour 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Very Firm"
+                  <td>
+                    "Truffle X 1.30"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Round · Very Soft"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 79%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-High"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 62%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 78%;">
+                  <td>
+                    <span class="tag tag-plush">
+                      "Plush"
+                    <span class="tag tag-firm">
+                      "Precise"
+                    <br>
+                    "Tour control + comfort"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 21 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 23"
+                  <td class="notes">
+                    "Firm O-Toro Tour hex mains over very soft Truffle X PEEK crosses. The mains set launch and spin; the crosses add pocketing and the pace the light, low-powered 65 RA 95 holds back, for a soft-feeling bed. In the dense 18×20 the hex mains bite, the crosses helping them move. 21/23 kg; Truffle X knots at 16 kg or below."
+                <tr data-feel="soft,plush,lively" data-id="toroline-101" data-shape="hexagonal,round" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-101" type="checkbox">
+                    "101"
+                  <td>
+                    "O-Toro 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Medium"
+                  <td>
+                    "O-Toro Snap 1.25"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Round · Medium"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Soft"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 60%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-High"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 60%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 90%;">
+                  <td>
+                    <span class="tag tag-plush">
+                      "Comfortable"
+                    <span class="tag tag-lively">
+                      "Lively"
+                    <br>
+                    "Spin + comfort"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 21"
+                  <td class="notes">
+                    "Medium-soft O-Toro hex mains over slick O-Toro Snap round crosses, both about 0.95 kg/mm. In the light, low-powered 65 RA 95 the bed turns medium-soft and pocketing, with softer contact, a little pace and a launch a little above the low line; bite plus the slick cross give good spin in the dense 18×20. Quiet feedback. 20/21 kg."
+                <tr data-feel="crisp,soft,lively" data-id="toroline-o-snap" data-shape="hexagonal,round" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-o-snap" type="checkbox">
+                    "O-Snap"
+                  <td>
+                    "O-Toro 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Medium"
+                  <td>
+                    "O-Toro Snap TF 1.25"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Round · Med-Firm"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 55%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 88%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <span class="tag tag-lively">
+                      "Responsive"
+                    <br>
+                    "Faster snapback"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 21"
+                  <td class="notes">
+                    "Medium-soft O-Toro hex mains over the firmer, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and gives the bed definition, and the firm cross keeps the light, low-powered 65 RA 95 near its low line where an all-soft hybrid would lift it. A medium bed with clear contact; high spin from bite plus snapback, even in the dense 18×20. 20/21 kg."
+                <tr data-feel="firm" data-id="toroline-wasabi-pro" data-shape="round,square" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-wasabi-pro" type="checkbox">
+                    "Wasabi Pro"
+                  <td>
+                    "Wasabi 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Square · Medium"
+                  <td>
+                    "Wasabi X 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Round · Med-Soft"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 79%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 48%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Elite"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 95%;">
+                  <td>
+                    <span class="tag tag-firm">
+                      "Aggressive"
+                    <span class="tag tag-round">
+                      "Bite"
+                    <br>
+                    "Square bite, slick snapback"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 21"
+                  <td class="notes">
+                    "Square Wasabi mains over slick round Wasabi X crosses, so the sharp edges bite and snap back more freely. In the light, low-powered 65 RA 95 the medium-firm bed is lively, adding pace and a launch above the low line, with less refined contact. High spin in the dense 18×20, with less directional predictability than K-Pop. 20/21 kg."
+                <tr data-feel="soft,plush" data-id="toroline-what-the-hybrid" data-shape="hexagonal,square" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-what-the-hybrid" type="checkbox">
+                    "What The Hybrid"
+                  <td>
+                    "Wasabi 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Square · Medium"
+                  <td>
+                    "Toro Toro 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Medium"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 52%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 88%;">
+                  <td>
+                    <span class="tag tag-plush">
+                      "Pocketing"
+                    <span class="tag tag-round">
+                      "Bite"
+                    <br>
+                    "Wasabi bite + Toro feel"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 21"
+                  <td class="notes">
+                    "Square Wasabi mains over softer Toro Toro hex crosses at 0.95 kg/mm. Hex crosses slide less freely than a round one, so spin is edge-led, and more so in the dense 18×20; the contact is softer and more damped. In the light, low-powered 65 RA 95 the medium bed sits between K-Pop's control and Wasabi Pro's liveliness. 20/21 kg."
+                <tr data-feel="crisp,firm" data-id="toroline-snapaholic" data-shape="octagonal,round" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-snapaholic" type="checkbox">
+                    "Snapaholic"
+                  <td>
+                    "Snapper 1.23"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Octagonal · Med-Soft"
+                  <td>
+                    "O-Toro Snap TF 1.25"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Round · Med-Firm"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 79%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 40%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Elite"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 95%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <span class="tag tag-round">
+                      "Bite"
+                    <br>
+                    "Shaped mains + slick crosses"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 21"
+                  <td class="notes">
+                    "Soft octagonal Snapper mains at 0.85 kg/mm over the firm, ultra-slick Snap Tour Flex cross. The stiffness contrast speeds snapback and the edges add bite: high spin, even in the dense 18×20. In the light, low-powered 65 RA 95 the medium bed is lively and elastic, adding pace, and the firm cross keeps the launch near the low line. 20/21 kg."
+                <tr data-feel="crisp,firm" data-id="toroline-cole" data-shape="hexagonal" data-type="hybrid">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="toroline-cole" type="checkbox">
+                    "Cole"
+                  <td>
+                    "O-Toro Tour 1.23 Mint"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Very Firm"
+                  <td>
+                    "O-Toro 1.23 Green"
+                    <br>
+                    <span style="color: rgb(148, 163, 184); font-size: 0.8rem;">
+                      "Hexagonal · Medium"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 79%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 50%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 88%;">
+                  <td>
+                    <span class="tag tag-firm">
+                      "Precise"
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <br>
+                    "Control mains + spin crosses"
+                  <td style="font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    <span class="tension-side">
+                      "Mains 20 /"
+                    " "
+                    <span class="tension-side">
+                      "Crosses 21"
+                  <td class="notes">
+                    "Firm O-Toro Tour hex mains at 1.10 kg/mm for control and tension hold, over O-Toro hex crosses at 0.95 for spin and softer contact. Hex-on-hex crosses slide less, so spin is edge-led, with little snapback in the dense 18×20. In the light, low-powered 65 RA 95 the bed is clean, with a low, flat flight and clear feedback. 20/21 kg."
+              " "
+          <div class="footer">
+            " "
+            <p>
+              "Stiffness (kg/mm) from Racketpedia lab testing. Subjective ratings from TW playtests, Tennisnerd, and Toroline product descriptions. Stiffness bars share one scale across every brand, 0.55 to 1.15 kg/mm; a string without a figure is drawn at its band's midpoint. The rating bars are relative within the Toroline lineup. All sets come as two half-sets (hybrid-ready)."
+            " "
+    <div class="legend">
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(148, 163, 184), rgb(71, 85, 105));">
+        "Stiffness (higher = firmer)"
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(251, 146, 60), rgb(220, 38, 38));">
+        "Power (higher = more power)"
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(16, 185, 129), rgb(5, 150, 105));">
+        "Spin potential"
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(167, 139, 250), rgb(124, 58, 237));">
+        "Control"
+      " "
+      <div class="legend-item">
+        <div class="legend-swatch" style="background: linear-gradient(90deg, rgb(96, 165, 250), rgb(129, 140, 248));">
+        "Comfort"
+      " "
+    <div class="version-tag">
+      "v*"
+    " "

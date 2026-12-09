@@ -14,14 +14,16 @@
 // v1.8's "racket" for "racquet" (scripts/racket-spelling.ts) changes one note, four grip texts
 // and the Yonex About box; each is applied here, or undone on the copy, phrase by phrase.
 // v1.11 corrects the Regna 100's RA from 64 to 65 (scripts/regna-ra.ts): the figure, and "64 RA"
-// in the 67 Regna notes that cite it, applied after the other text edits.
+// in the 67 Regna notes that cite it, applied after the other text edits. v1.29 corrects the Pro
+// Tour 630's head size from 98 to 95 sq in, its strung area (scripts/vintage-heads.ts), applied
+// with it; none of its notes gives the size.
 // v1.13 adds the Pure Drive 2025, a racket v0.990 never had: it is set aside with its 82
 // pairings and 7 gut pairings before the conversion (ADDED_RACQUETS), and nothing else is.
 // v1.14 adds the EZONE 100 2025, v1.15 the Pure Aero 2026, v1.16 the Pro Staff 97 Classic,
 // v1.17 the Blade 98 v10, v1.18 the Speed MP 2026 and the Clash 100 v3, v1.24 the VCORE 100
 // 2026 and the Pure Aero 98 2026, v1.26 the Radical MP 2025 and the Gravity Tour 2025, v1.27 the
-// Boom MP 2026 and the Ultra 100 v5, and v1.28 the Blade 100 v10 and the EZONE 98 2025 the same
-// way.
+// Boom MP 2026 and the Ultra 100 v5, v1.28 the Blade 100 v10 and the EZONE 98 2025, and v1.29 the
+// Ti.Radical MP the same way.
 // v1.15 also names a split's sides ("Mains 23 / Crosses 24"); v0.990 printed "23/24", so the
 // conversion prints splits that way (legacyTension) and every other kind by tensionLabel.
 // v1.19 revises every note of the three original rackets (scripts/revise-notes.ts): 246
@@ -51,6 +53,7 @@ import { RACKET_ABOUT_EDITS, RACKET_GRIP_EDITS } from '../../scripts/racket-spel
 import { REGNA_RA } from '../../scripts/regna-ra';
 import { REVISED_FEEL } from '../../scripts/revise-feel';
 import { REVISED_GRIPS } from '../../scripts/revise-grips';
+import { PT630_HEAD } from '../../scripts/vintage-heads';
 import { REVISED_NOTE_WORDS } from '../../scripts/revise-note-words';
 import { REVISED_NOTES } from '../../scripts/revise-notes';
 import { REVISED_PERCEPT_NOTES } from '../../scripts/revise-percept-notes';
@@ -90,6 +93,7 @@ const ADDED_RACQUETS = [
   { id: 'ultra100v5', pairings: 82, gutHybrids: 7 },
   { id: 'blade100v10', pairings: 82, gutHybrids: 7 },
   { id: 'ezone982025', pairings: 82, gutHybrids: 7 },
+  { id: 'tiradicalmp', pairings: 82, gutHybrids: 7 },
 ] as const;
 
 /** The data without the rackets added since v0.990; asserts each took exactly its own. */
@@ -233,6 +237,12 @@ const expected = (): unknown => {
   )!;
   expect(regna.ra).toBe(REGNA_RA.from);
   regna.ra = REGNA_RA.to;
+  // v1.29: the Pro Tour 630 at 95 sq in, its strung area (scripts/vintage-heads.ts).
+  const pt630 = (
+    db as unknown as { racquets: { id: string; headSize: string }[] }
+  ).racquets.find((r) => r.id === PT630_HEAD.racquet)!;
+  expect(pt630.headSize).toBe(`${PT630_HEAD.from} sq in`);
+  pt630.headSize = `${PT630_HEAD.to} sq in`;
   // v1.4: the five grip tags that took their label's majority colour (patch I).
   type V0990Grip = { id: string; feelTags: { label: string; variant: string }[] };
   const grips = Object.values(

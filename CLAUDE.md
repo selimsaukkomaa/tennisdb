@@ -1,7 +1,7 @@
 # Strung
 
 Strung (this repo is `tennisdb`) is a tennis equipment database: how strings, hybrids, gut
-pairings and grips play in eighteen rackets, so a racket + string combination can be judged
+pairings and grips play in nineteen rackets, so a racket + string combination can be judged
 without searching around. The racket + string choice is the centre of the app. It ships as a
 PWA on GitHub Pages (`https://selimsaukkomaa.github.io/tennisdb/`) and as an iOS app
 (Capacitor). It was called EquipDB until v0.993, and was a personal tool with a stringing log
@@ -64,7 +64,7 @@ plus a line) and its sources. The owner's calls, 2026-11-23:
   rest on vintage-racket channels and single players' reviews of the old frame, and keeps the
   reviews that exist where five don't (at least one); the changelog says so. The profile's
   `released` year decides it: the model year, or for a new design on an older frame, that
-  frame's year. The Pro Tour 630 (1994) is one.
+  frame's year. The Pro Tour 630 (1994) and the Ti.Radical MP (1999) are two.
 - The Regna 100 alone of the newer frames may rest on personal blogs and single players' posts
   (no professional review of it exists). No other racket gets that exception.
 - The card shows no sources, and no shown text says who said what or quotes a review site's
@@ -161,7 +161,7 @@ scripts/           validate-data, export-schemas, make-icons, vendor-fonts; one-
                    derive-tag-colours, recheck-stiffness, derive-rating-words,
                    racket-spelling, regna-ra, revise-notes, revise-grips, revise-feel,
                    revise-note-words and revise-percept-notes with their JSON files,
-                   backfill-reviews, frame-years) are not meant to run again
+                   backfill-reviews, frame-years, vintage-heads) are not meant to run again
 tests/             data/, unit/, smoke/ (Vitest); visual/ (Playwright, with baselines/)
 ios/               Capacitor project (SPM)
 legacy/            v0.990 HTML, build_990.py, smoke_v990.js, v0.989/v0.990 changelogs (reference)
@@ -199,7 +199,8 @@ npm run build:ios    # build + cap sync ios; then npm run ios:open or run from X
   a pairing (tension and note) in `pairings.json` for every string and hybrid, and optionally
   gut pairings; `tests/unit/ten-rackets.test.ts` proves the UI follows for the data's rackets
   (ten since v1.18, twelve since v1.24, fourteen since v1.26, sixteen since v1.27, eighteen since
-  v1.28; its fixture leaves out the Clash 100 v3's gut setups, so one racket still has none).
+  v1.28, nineteen since v1.29; its fixture leaves out the Clash 100 v3's gut setups, so one
+  racket still has none).
   The menu orders brands A–Z, then models A–Z with numbers by value, so the Pure Aero 98 2026
   comes before the Pure Aero 2026 (`racquetGroups`); the first in `racquets.json` is where a
   first visit opens. Brand colours are per brand in CSS and need nothing. Views read pairings
@@ -211,11 +212,11 @@ Until v1.6 every view was compared with the v0.990 page; that comparison was ret
 redesign in v1.7. The app is now checked against its own approved baselines
 (`tests/visual/baselines`):
 
-- pixel baselines (`tests/visual/views.spec.ts`): 33 views at 1440×900 and 390×844, the first
+- pixel baselines (`tests/visual/views.spec.ts`): 34 views at 1440×900 and 390×844, the first
   screen or a close-up, threshold 0.1, at most 0.1% of pixels differing. Made on macOS and run
   only there: CI runs Linux, which renders text differently. Run `npm run check` on the Mac
   before every release.
-- DOM baselines (`tests/visual/dom.spec.ts`): 56 scenarios, the rendered DOM normalised to
+- DOM baselines (`tests/visual/dom.spec.ts`): 58 scenarios, the rendered DOM normalised to
   text (`tests/visual/dom.ts`; elements that don't render are left out). Run everywhere, CI
   included. Steps click, type, pick an option, press a key or reload (which keeps what the page
   stored); each test starts with empty storage.
@@ -235,7 +236,7 @@ click must not race that timer. After a pick from the racket menu the pointer re
 option was, so a view can show a hover there; a racket added to the menu moves the options and
 can change it (v1.24: the Pure Aero 2026 phone view, the Grapplesnake chip; v1.26: three
 Babolat phone views; v1.27: the Pro Tour 630 and Pure Drive 2025 phone views; v1.28: the Boom MP
-2026, Pro Tour 630 and Radical MP 2025 phone views).
+2026, Pro Tour 630 and Radical MP 2025 phone views; v1.29: none).
 
 Fonts are vendored in `src/assets/fonts`, and the tests block every request that isn't local.
 They also pin `navigator.platform` to a Mac (`tests/visual/support.ts`): the palette's shortcut
@@ -247,8 +248,10 @@ to the v0.990 shape, with every declared data change applied to the v0.990 blob
 (`ADDED_RACQUETS` in that test: the Pure Drive 2025, the EZONE 100 2025, the Pure Aero 2026, the
 Pro Staff 97 Classic, the Blade 98 v10, the Speed MP 2026, the Clash 100 v3, the VCORE 100 2026,
 the Pure Aero 98 2026, the Radical MP 2025, the Gravity Tour 2025, the Boom MP 2026, the Ultra 100
-v5, the Blade 100 v10 and the EZONE 98 2025) are set aside first, their pairing and gut counts
-asserted, since v0.990 had none of them. The three original rackets' 267 notes, revised in v1.19,
+v5, the Blade 100 v10, the EZONE 98 2025 and the Ti.Radical MP) are set aside first, their
+pairing and gut counts asserted, since v0.990 had none of them. The Pro Tour 630's head size,
+corrected from 98 to 95 sq in in v1.29 (`scripts/vintage-heads.ts`), is applied with the Regna's
+RA. The three original rackets' 267 notes, revised in v1.19,
 are applied last, each replaced whole by its text in `scripts/revise-notes.json`, so a later edit
 to one of them still fails the test. v1.20's grip and gut string texts are applied the same way
 from `scripts/revise-grips.json`, which also holds the About boxes and the gut intro it revised;

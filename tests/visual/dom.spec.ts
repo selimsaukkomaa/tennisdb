@@ -201,6 +201,15 @@ const SCENARIOS: Scenario[] = [
     name: 'EZONE 98 2025, Natural gut',
     steps: [...racquet('ezone982025'), '#btn-gut'],
   },
+  // the Ti.Radical MP (v1.29): a vintage frame, the Regna's tensions less 2 kg, its own gut ratings
+  {
+    name: 'Ti.Radical MP, Toroline',
+    steps: racquet('tiradicalmp'),
+  },
+  {
+    name: 'Ti.Radical MP, Natural gut',
+    steps: [...racquet('tiradicalmp'), '#btn-gut'],
+  },
   // the frame profile (v1.12): the details stay open across a racket switch
   {
     name: 'frame details open, then the Pro Tour 630',

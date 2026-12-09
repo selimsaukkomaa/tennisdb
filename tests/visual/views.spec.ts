@@ -73,6 +73,8 @@ const VIEWS: View[] = [
   // tensions less 1 kg.
   { name: 'Blade 100 v10', clicks: racquet('blade100v10') },
   { name: 'EZONE 98 2025', clicks: racquet('ezone982025') },
+  // The sixteenth (v1.29): a sixth Head, a vintage frame, at the Regna's tensions less 2 kg.
+  { name: 'Ti.Radical MP', clicks: racquet('tiradicalmp') },
   { name: 'Grips', clicks: ['#btn-cat-grips'] },
   { name: 'Natural gut (Regna)', clicks: ['#btn-gut'] },
   {

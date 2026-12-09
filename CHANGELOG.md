@@ -6,6 +6,290 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.29 — The Ti.Radical MP, and the vintage Heads at 95 sq in
+
+**Date:** 2026-12-09
+**Base:** v1.28 (the Blade 100 v10 and the EZONE 98 2025)
+**Status:** data release. The vintage frame joins: the Head Ti.Radical MP, a 95 with an 18×20,
+released in 1999. It has its frame profile, a pairing for each of the 82 strings and hybrids,
+and seven gut setups. The app now has nineteen rackets. Both vintage Heads, the Ti.Radical and
+the Pro Tour 630, now give their strung area, 95 sq in, instead of the 98 Head listed. The
+owner's calls:
+- the profile approved as drafted, with Tennis Warehouse's 65 RA kept over the reviews' reading
+  (2026-12-09; option A of two);
+- the notes approved after a sample of five, with the gut ratings, then all 89 with the screens
+  (2026-12-09);
+- both vintage Heads at 95 sq in over Head's listed 98 (2026-12-09; option A of two), the
+  Ti.Radical's notes after a sample of five, then all with the screens.
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The racket
+
+- **In `racquets.json`:** `tiradicalmp`, Head Ti.Radical MP, 95 sq in, 18×20, 65 RA, released
+  1999. The pattern and RA are Tennis Warehouse's spec-listing figures; the head size is the
+  strung area (below). It comes last in the file, so a first visit still opens on the Regna 100.
+  In the menu it comes last of six Heads, after the Speed MP 2026.
+- **Which frame:** the 1999 frame, the first Radical with titanium, made in Austria.
+- **A vintage frame:** released more than ten years ago, so the vintage rule applies (since
+  v1.26): vintage-racket channels and single players' reviews may count, and one review is
+  enough. It has four reviewers.
+- **The profile:** four hands-on reviews, players' reports from two Talk Tennis threads, and three
+  articles, used for construction and specs only.
+  - Reviews: Tennisnerd (a reader's review of a frame bought again), Tennis Coffee (a video in
+    Italian, read from its transcript), Straight To The Point Tennis (a video, read from its
+    chapter titles) and Tennis Warehouse's 2001 i.Radical review, whose testers played the
+    Ti.Radical MP side by side.
+  - Articles: Tennis Warehouse's spec listing, its 2003 Liquidmetal Radical review (for the line's
+    history) and Tennishead's history of the Radical.
+  - Specs: 305 g strung, 3 pts HL, swingweight 312, beam 21 mm.
+  - Construction: graphite with titanium (a titanium mesh shows in the throat), TwinTube, a
+    constant 21 mm beam, and made in Austria.
+
+| | Feel | Power | Launch | Spin | Stability | Comfort | Control | Sources |
+|---|---|---|---|---|---|---|---|---:|
+| Ti.Radical MP | neutral | low | low | medium | medium | high | high | 9 |
+
+- **The closest calls**, each flagged below: the feel, the launch (one review), the spin and the
+  stability. The stiffness figure is flagged too.
+
+## Tensions
+
+- **The rule** gives −2: the Regna's tensions less 2 kg, as the Clash 100 v3. A dense 18×20 on a
+  95 gives a density term of −2.40, and 65 RA adds nothing: −2.40, so −2. It would stay −2 for
+  any RA from 65 to 71; at 64 it would be −3 (−2.55). At the listed 98 it was −2.07, the same
+  offset.
+- **The cap** caps nothing. Tennis Warehouse rates it 50–62 lb, read as 23–28 kg; the highest
+  tension after the shift is 24 kg. So all 89 items (82 pairings, 7 gut setups) take the Regna's
+  tensions less 2 kg. Ranges keep their width; splits and prestretch move down whole.
+- **The minimum** floors nothing (the owner's call, 2026-12-01). The notes give the bands and
+  don't mention it. 88 of 89 start below 23 kg (71 ranges, 17 splits), 48 of them wholly below:
+  11 by 1 kg, 35 by 2, 41 by 3 and Grapplesnake Soldier (19–21) by 4. Only Truffle X (23 kg with
+  5% prestretch) is not. These are the Clash 100 v3's counts exactly: the same minimum and the
+  same offset.
+
+## Notes
+
+- **82 pairing notes and 7 gut notes**, written to the note order with the profile as step 2:
+  49–63 words, median 61. A sample of five was approved first, then all 89.
+- **The texts:** as for the rackets before it, the band is stated in kilograms, a disputed
+  stiffness gets no figure, and no reviewer or player is named. The Ti.Radical is "the light,
+  low-powered 65 RA 95" (written as 98, then changed with the head size): contact flexes but
+  feedback stays clear, soft strings add the pace the frame holds back and lift the ball above
+  its low line, and in the dense 18×20 snapback is limited, so edges carry the spin. The notes
+  don't mention the other frames.
+
+## Natural gut
+
+- **The Regna's seven setups**, at the Regna's tensions less 2 kg, with new notes.
+- **Ratings set for the frame** from its profile against the Regna's, one step per rating for all
+  seven setups:
+  - power minus 6: low against medium-high, one step past the low-medium frames' minus 4 (the Pro
+    Staff 97 Classic, the Blade 98 v10, the Radical MP 2025);
+  - spin minus 3: both medium, but on the densest bed of the frames added since v1.13, one past
+    the 98s with a 16×19 (minus 1);
+  - comfort plus 1: both high and both 65 RA; the reviews find it flexing and easy on the arm, as
+    the Blade 98 and the EZONE 98 (plus 1). One player's wrist complaint keeps it from plus 2;
+  - gut protection plus 3: the dense bed lets the strings move least, so the gut notches least;
+    more than the EZONE 98's plus 1 for a tighter 16×19.
+
+  Eight rating words differ:
+  - setup 1: power Very High to High, spin Med-High to Medium, gut protection High to Very High;
+  - setup 2: power High to Med-High;
+  - setup 3: power Very High to High;
+  - setups 5 and 7: power Med-High to Medium;
+  - setup 6: spin Med-High to Medium.
+- **The feel labels** are the Regna's: they describe the setup.
+
+## The vintage Heads at 95 sq in
+
+- **Why:** Head listed both frames at 98 sq in (630 cm²), but its old labels ran about 3 sq in
+  over the area inside the hoop, which is what a head size gives.
+  - **Head's own relabelling:** Tennis Warehouse's review of the Graphene Touch Prestige MP
+    (January 2018) gives its official size as 95 sq in (613 cm²), the same size as the previous
+    Prestige MP listed as 98, because Head had moved to measuring the inner hoop. The Prestige
+    MPs descend from the Pro Tour 630's PT57 mould.
+  - **Pro Tour 630:** Tennisnerd's history of Head's frames, one of its sources, calls the PT57
+    frames, from 1993, "630 (95)" in size. A Talk Tennis player gives the Pro Tour 630 and the
+    Prestige MPs as 95s (613 cm²), listed as 98.
+  - **Ti.Radical MP:** on a different mould, the PT113 it shares with the 2001 i.Radical.
+    Tennisnerd's review gives its actual size as 615 cm², 95 sq in, and the old Radicals as 95s.
+    The Talk Tennis player measured a Liquidmetal Radical, on what the player believes is the
+    i.Radical's mould, at 95.
+- **The data** (`scripts/vintage-heads.ts`, a one-off kept for provenance; it asserts its counts,
+  and ran on a sample of five first):
+  - both rackets' `headSizeSqIn`, 98 to 95;
+  - **Pro Tour 630:** a data correction (below). None of its notes or profile texts gives the
+    size, so only the card and the menu change;
+  - **Ti.Radical MP:** new in this release, so nothing published changes. "65 RA 98" became
+    "65 RA 95" in all 89 notes, once in each, and "A 98" became "A 95" in its summary.
+- **Tensions:** unchanged. At 95 the rule gives −2.40 for the Ti.Radical, still −2, and −3.40 for
+  the Pro Tour 630, still −3, so the 630's fit to the rule stands.
+
+## Tests
+
+- **The round trip** sets the Ti.Radical aside as well (`ADDED_RACQUETS`: 82 pairings and 7 gut
+  setups). It also declares the Pro Tour 630's head size, 98 to 95 (`PT630_HEAD`), applied with
+  the Regna's RA.
+- **Smoke:** "PT630 98 sq in" becomes "PT630 95 sq in".
+- **Ten rackets** (the file keeps its name): the test runs on the data's nineteen. The menu lists
+  the Ti.Radical MP last under Head, with its specs, and both vintage Heads at 95 sq in.
+- **Counts:**
+  - nineteen rackets in the menu, the compare menu and search;
+  - six Heads in `racquetGroups`;
+  - 133 gut setups.
+- **The vintage rule's test** checks the data in 2003, when neither the Pro Tour 630 (1994) nor
+  the Ti.Radical MP (1999) was ten years old: both fall short of five reviewers, so the test now
+  expects both. The rule is unchanged.
+
+## Baselines updated
+
+Approved with screenshots on 2026-12-09, then `--update-snapshots=all`:
+
+- **New:** one pixel view, "Ti.Radical MP" (at both sizes), and two DOM scenarios, the racket
+  with Toroline and with Natural gut. That makes 34 views and 58 scenarios.
+- **Changed:**
+  - **The racket menu** gains the Ti.Radical MP under Head, and both vintage Heads read 95 sq in:
+    the "racket menu open" view at both sizes and its DOM scenario.
+  - **The Pro Tour 630's size line**, 95 sq in: the "Pro Tour 630" view at both sizes (12 pixels
+    each, under the 0.1% tolerance but kept as a real change) and five DOM scenarios that show
+    it: "frame details open, then the Pro Tour 630", "Natural gut on all racquets", "Pro Tour
+    630, sort by stiffness twice", "search Enter switches to a racket" and "strings carry over on
+    a racket switch".
+  - No view changes where the pointer rests after a menu pick.
+- **Restored:** every other image that differed, only below the per-pixel threshold: eighteen
+  after the new racket, sixteen after the head size.
+
+---
+
+## Data corrections
+
+- **Pro Tour 630 head size:** 98 to 95 sq in, its strung area (the owner's call, 2026-12-09).
+  v0.990 to v1.28 showed Head's listed 98; v1.12 flagged "really 95" and kept it. None of the
+  630's notes gives the size, so no note carries a parenthetical; the card and the menu change,
+  and the round trip declares it.
+
+## Flags left open
+
+Since v1.28, plus these. Where a review disagrees, the word rests on the others.
+
+**Ti.Radical MP:**
+
+- **Stiffness:** 65 RA, Tennis Warehouse's spec listing (the owner's call, 2026-12-09). The
+  reviews read it as more flexible than the i.Radical, which Tennis Warehouse gives 64: its
+  tester finds the i.Radical noticeably stiffer, and a Talk Tennis player finds it more brittle
+  and stiffer than the Ti. The reviews give no figure. At 64 the offset would be −3, the Pro
+  Tour 630's; at the listed 98 it took 62.
+- **The reviews:**
+  - Tennisnerd's is a reader's review, strung with a soft poly at 22 kg.
+  - Tennis Coffee played a matched pair, a little under the listed weight and balanced down to
+    32.3 cm, strung with Head Lynx Touch 1.30 at 23/22, a bed the reviewer found too stiff.
+  - Straight To The Point Tennis has no captions or text on screen, so only its chapter titles,
+    which carry the scores, could be read.
+  - Tennis Warehouse's 2001 review is of the i.Radical. It counts for the Ti.Radical MP because
+    the testers played the two side by side: one tester's comparison and the two measured
+    swingweights.
+  - Not counted: a "Ti Radical Elite" video (a different, pre-strung frame); Windsor's
+    old-against-new video and LAFINO's history interview (no play of this frame); a video of a
+    player's 1999 racket (a pro stock frame); My Racket Sports (a spec sheet that gives 16×19,
+    wrong); a sale listing with mismatched specs.
+- **Feel, the closest call.** "Neutral": it flexes, but the feedback is clear rather than muted;
+  "damped" would rest on the flex alone.
+  - Tennisnerd: a clear, low sound and good feedback.
+  - Tennis Warehouse's tester: the i.Radical noticeably stiffer, without the Ti's flexy feel, with
+    a little less comfort and feel.
+  - Talk Tennis: light and flexible (one player); the i.Radical more brittle and stiffer (a
+    second); a third didn't care for its feel, with no detail.
+- **Power.** "Low", the spec listing's level; "low-medium" would split the difference.
+  - Tennisnerd: low, with a constant depth hard to hold. A Talk Tennis player asks where the
+    power is.
+  - Tennis Coffee: short of power with a stiff string bed, but the frame gives power to a strong,
+    technical swing.
+  - Straight To The Point scores it 7 of 10.
+- **Launch** rests on Tennisnerd alone: the ball doesn't bounce high and flat shots work well.
+  "Low"; "medium" if one review isn't enough.
+- **Spin.** "Medium"; "high" would follow Tennis Coffee.
+  - Tennisnerd: enough. Straight To The Point: 5 of 10.
+  - Tennis Coffee's description says it spins a lot despite the 18×20 and the midplus head; in
+    the video the reviewer reads the titanium mesh as easing spin and the dense pattern as
+    working against it.
+- **Stability.** "Medium"; "high" would follow Straight To The Point's score.
+  - Straight To The Point scores it 8 of 10, with net play 4.
+  - Tennis Warehouse's tester finds the stiffer i.Radical more stable than the Ti; a Talk Tennis
+    player finds the later, more substantial Radicals volley more comfortably.
+  - Tennisnerd finds it maneuverable and composed, and a reader asks how to add plow-through.
+- **Comfort.** "High". Tennisnerd finds it comfortable, Straight To The Point scores 9, and
+  Tennis Warehouse's tester gives it more comfort than the i.Radical. One Talk Tennis player's
+  wrist hurt on sudden balls.
+- **Control.** "High". Tennisnerd finds it composed and precise, volleys above all; Tennis Coffee
+  finds it precise, with a high-control pattern; Straight To The Point scores 9.
+- **Specs:**
+  - Weight: 305 g strung (Tennis Warehouse, kept); Tennishead gives 295 g, likely unstrung.
+  - Swingweight: 312 (Tennis Warehouse's listing, and measured in its i.Radical review, kept); a
+    Tennisnerd reader measured about 325 strung.
+  - Head: 95 sq in, the strung area (above); Head and Tennis Warehouse's listing give 98.
+- **Versions:** Talk Tennis mentions lighter L4 and L5 versions; the profile describes the
+  standard MP.
+- **Edition:** Tennishead says 1999 brought a whole new mould and the first Radical with
+  titanium; Tennis Warehouse says the Ti kept the TwinTube design and added titanium. The two
+  agree; both are cited.
+- **Construction:** Tennis Coffee reads the titanium mesh as softening the throat and easing
+  spin; nothing else says so, so the line names the mesh only.
+- **Name:** Tennis Warehouse lists it as the Ti.Radical Midplus, and v1.26 to v1.28 called it the
+  Radical Ti Midplus; the card reads "Ti.Radical MP", as the other Head MPs.
+- **Tension range:** Tennis Warehouse's 50–62 lb.
+
+**Both vintage Heads:**
+
+- **The head size:** the one source for 98 beyond Head's labels is Tennis Warehouse's listing of
+  the Pro Tour 2.0 (2020), on a similar mould, at 98. Tennisnerd gives that frame 95.
+- **How Head measured:** the usual explanation is that Head measured the outside of the hoop. A
+  Talk Tennis player points out that a Pro Tour 630 measured outside would come to nearer
+  700 cm² than 630, so the labels are read as running large, whatever the method.
+- **Closed:** the Pro Tour 630's head size (v1.12), now 95.
+
+## Verification
+
+`npm run check` passes: 402 Vitest tests (the tests above changed; none added), and the browser
+suite, 129 passed and 59 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, the
+  Percept's 89 notes last, and the sixteen added rackets set aside.
+- **iOS:** not rebuilt; nothing native changed. The app takes the new racket at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.28 | v1.29 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 1,106,933 | 1,156,204 | +49,271 |
+| gzip | 133,630 | 137,575 | +3,945 bytes |
+
+All of it is data, measured as JSON:
+
+| | Total | Pairings | Gut setups | Racket and profile |
+|---|---:|---:|---:|---:|
+| Ti.Radical MP | 49,272 | 39,439 | 5,021 | 4,812 |
+
+The page now passes 1.15 MB, 138 KB compressed.
+
+## Still open
+
+Unchanged from v1.28, except:
+
+- **Nine more rackets:** eight of nine are in. The last is the Prince Tour 98 2026 in v1.30, the
+  first Prince, a new brand in the menu, on five reviews, its profile shown first, then a sample
+  of five notes, then the rest.
+- **Closed:** the vintage frame, now the Ti.Radical MP.
+- **The newer Heads' head sizes:** one Talk Tennis player measured a 2021 Radical MP at about
+  95.5–96.5 sq in against its listed 98, and a Graphene Touch Speed MP at 98.5 against its 100.
+  The Heads from 2025 and 2026 (the Boom MP, Gravity Tour, Radical MP and Speed MP) keep their
+  listed sizes until a measurement of those frames turns up.
+
+---
+
 # v1.28 — The Blade 100 v10 and the EZONE 98 2025
 
 **Date:** 2026-12-08

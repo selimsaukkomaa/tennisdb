@@ -131,9 +131,10 @@ describe('each rule fires on broken data', () => {
     expect(p.released).toBe(2023);
     expect(rules(2032)).toEqual(['profile-reviews percept']);
     expect(rules(2033)).toEqual([]);
-    // the Pro Tour 630 (1994) was not vintage in 2003
+    // the Pro Tour 630 (1994) and the Ti.Radical MP (1999, four reviewers) were not vintage in 2003
     expect(validateData(base.db, base.copy, base.css, 2003).map((i) => i.where)).toEqual([
       'headpt630',
+      'tiradicalmp',
     ]);
   });
 

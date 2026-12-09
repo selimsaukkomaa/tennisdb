@@ -142,7 +142,7 @@
                 <span class="rpick-model">
                   "Pro Tour 630"
                 <span class="rpick-spec">
-                  "58 RA · 18×20 · 98 sq in"
+                  "58 RA · 18×20 · 95 sq in"
               <div aria-selected="false" class="rpick-option" data-rpick-value="radicalmp2025" id="rpick-card-radicalmp2025" role="option">
                 <span aria-hidden="true" class="rpick-check">
                   "✓"
@@ -157,6 +157,13 @@
                   "Speed MP 2026"
                 <span class="rpick-spec">
                   "60 RA · 16×19 · 100 sq in"
+              <div aria-selected="false" class="rpick-option" data-rpick-value="tiradicalmp" id="rpick-card-tiradicalmp" role="option">
+                <span aria-hidden="true" class="rpick-check">
+                  "✓"
+                <span class="rpick-model">
+                  "Ti.Radical MP"
+                <span class="rpick-spec">
+                  "65 RA · 18×20 · 95 sq in"
             <div aria-labelledby="rpick-card-g2" class="rpick-group" role="group">
               <div class="rpick-brand" id="rpick-card-g2">
                 "Wilson"

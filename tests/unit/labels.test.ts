@@ -19,12 +19,19 @@ const names = (racquets: readonly Racquet[]): [string, string[]][] =>
   racquetGroups(racquets).map((g) => [g.brand, g.racquets.map((r) => r.model)]);
 
 describe('racquetGroups', () => {
-  test("the data's eighteen: Babolat, Head, Wilson, then Yonex", () => {
+  test("the data's nineteen: Babolat, Head, Wilson, then Yonex", () => {
     expect(names(assembleDb().racquets)).toEqual([
       ['Babolat', ['Pure Aero 98 2026', 'Pure Aero 2026', 'Pure Drive 2025']],
       [
         'Head',
-        ['Boom MP 2026', 'Gravity Tour 2025', 'Pro Tour 630', 'Radical MP 2025', 'Speed MP 2026'],
+        [
+          'Boom MP 2026',
+          'Gravity Tour 2025',
+          'Pro Tour 630',
+          'Radical MP 2025',
+          'Speed MP 2026',
+          'Ti.Radical MP',
+        ],
       ],
       [
         'Wilson',

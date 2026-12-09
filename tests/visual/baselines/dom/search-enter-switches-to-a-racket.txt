@@ -83,7 +83,7 @@
       " "
       <div class="sel-spec">
         <span class="sel-spec-text" data-sel-spec="">
-          "Head · 58 RA · 18×20 · 98 sq in"
+          "Head · 58 RA · 18×20 · 95 sq in"
       " "
       <div class="sel-row">
         <span class="sel-label">
