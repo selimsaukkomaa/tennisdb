@@ -18,7 +18,7 @@ describe('search index', () => {
   test('for the racquet on screen: each string and hybrid once, its gut pairings, every racquet', () => {
     const count = (type: SearchItem['type']): number => index.filter((i) => i.type === type).length;
     expect(count('racquet')).toBe(20);
-    expect(count('string')).toBe(72);
+    expect(count('string')).toBe(78);
     expect(count('hybrid')).toBe(10);
     expect(count('grip')).toBe(35);
     expect(count('guthybrid')).toBe(7);

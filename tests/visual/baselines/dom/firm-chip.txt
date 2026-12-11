@@ -84,8 +84,8 @@
         " "
         <div class="filter-status" id="filter-status">
           <span class="count-highlight">
-            "33"
-          "of 82 strings"
+            "34"
+          "of 88 strings"
         " "
       <div class="filter-groups">
         " "
@@ -188,6 +188,9 @@
           " "
           <button class="inactive" data-nav-brand="tourna" id="btn-tourna">
             "Tourna"
+          " "
+          <button class="inactive" data-nav-brand="gosen" id="btn-gosen">
+            "Gosen"
           " "
           <button class="gut-choice inactive" data-nav-brand="gut" id="btn-gut">
             "Natural gut"
@@ -2291,6 +2294,109 @@
                     "22–24"
                   <td class="notes">
                     "No-frills round co-poly at 0.98 kg/mm, durable. In the medium-flex 65 RA frame it plays firm and flat; the string adds little pace, so depth comes from the frame's pop and the swing. Clear feedback; spin is snapback in the open 16×19. 22–24 kg; single gauge 1.30. Full bed."
+              " "
+        <div class="filter-brand-header filter-show" id="fh-regna-gosen-section">
+          "Gosen"
+        " "
+        <div class="brand-section filter-force-show gosen-view" id="regna-gosen-section">
+          " "
+          <div class="table-wrap">
+            " "
+            <table data-brand="gosen" data-racquet="regna" data-render="strings">
+              " "
+              <thead>
+                " "
+                <tr>
+                  " "
+                  <th class="sortable" data-col="string">
+                    "String"
+                  " "
+                  <th>
+                    "Shape"
+                  " "
+                  <th>
+                    "Gauge"
+                  " "
+                  <th>
+                    "Colors"
+                  " "
+                  <th class="sortable" data-col="stiffness">
+                    "Stiffness"
+                  " "
+                  <th class="sortable" data-col="power">
+                    "Power"
+                  " "
+                  <th>
+                    "Feel"
+                  " "
+                  <th class="sortable" data-col="spin">
+                    "Spin"
+                  " "
+                  <th class="sortable" data-col="control">
+                    "Control"
+                  " "
+                  <th class="sortable" data-col="comfort">
+                    "Comfort"
+                  " "
+                  <th>
+                    "Tension (kg)"
+                  " "
+                  <th>
+                    "Notes"
+                  " "
+              <tbody>
+                <tr data-feel="crisp,firm" data-id="gosen-polylon" data-shape="round" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="gosen-polylon" type="checkbox">
+                    "Polylon"
+                  <td>
+                    "Round"
+                  <td>
+                    "1.24 / 17"
+                    <br>
+                    "1.29 / 16"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(34, 34, 34);" title="Black">
+                      <span class="color-dot" style="background: rgb(245, 245, 244);" title="Clear">
+                    <span class="color-label">
+                      "Black, Clear"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Firm"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 88%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 40%;">
+                  <td>
+                    <span class="tag tag-crisp">
+                      "Crisp"
+                    <span class="tag tag-firm">
+                      "Firm"
+                    <br>
+                    "Firm, muted, low-powered"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Med-High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Excellent"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 92%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Moderate"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 48%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "22–24"
+                  <td class="notes">
+                    "Round polyester, firm and muted, with low power; tension falls off early. In the medium-flex 65 RA frame it firms the solid contact, with short dwell and muted feedback, and the ball flies flat and controlled on the medium launch. Snapback spin in the open 16×19 on fast swings. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
               " "
     <div class="legend">
       " "

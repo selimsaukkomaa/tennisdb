@@ -20,9 +20,9 @@ test('works offline after the first visit', async ({ context }, testInfo) => {
   await context.setOffline(true);
   await page.reload();
   await page.locator('html[data-ready="1"]').waitFor({ state: 'attached' });
-  // The start racquet's 82 string and hybrid rows and its 7 gut rows (pages build on first
-  // show since v1.10), and the 35 grips.
-  await expect(page.locator('tr[data-id]')).toHaveCount(124);
+  // The start racquet's 88 string and hybrid rows (82 until v1.31 added Gosen's six) and its 7
+  // gut rows (pages build on first show since v1.10), and the 35 grips.
+  await expect(page.locator('tr[data-id]')).toHaveCount(130);
   const fonts = await page.evaluate(async () => {
     await document.fonts.ready;
     return [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family);

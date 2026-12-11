@@ -233,7 +233,7 @@ test('a fourth racquet without notes lists exactly what it is missing', () => {
   db.racquets.push({ ...db.racquets[0]!, id: 'test4', model: 'Test 4' });
   const issues = validateData(db, base.copy, base.css);
   const missing = issues.filter((i) => i.rule === 'notes-present');
-  expect(missing).toHaveLength(72 + 10);
+  expect(missing).toHaveLength(78 + 10);
   expect(missing[0]!.where).toBe('toroline-o-toro-tour/test4');
-  expect(issues.filter((i) => i.rule === 'pairings-complete')).toHaveLength(82);
+  expect(issues.filter((i) => i.rule === 'pairings-complete')).toHaveLength(88);
 });

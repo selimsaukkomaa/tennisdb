@@ -179,6 +179,9 @@
           <button class="inactive" data-nav-brand="tourna" id="btn-tourna">
             "Tourna"
           " "
+          <button class="inactive" data-nav-brand="gosen" id="btn-gosen">
+            "Gosen"
+          " "
           <button class="active-gut gut-choice" data-nav-brand="gut" id="btn-gut">
             "Natural gut"
           " "

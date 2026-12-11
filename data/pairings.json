@@ -15829,6 +15829,1324 @@
     "note": "Nylon synthetic gut at 0.55 kg/mm, of wrapped construction. As a full bed on the 64 RA 98 the solid impact gives way, the moderate power turns very high and the arc climbs well above its high line, with low control and quick tension loss. 24–26 kg; 1.30 or 1.35. As a cross under a poly main it adds comfort and pace."
   },
   {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "regna",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. In the medium-flex 65 RA frame contact stays solid and direct, with clear feedback and a flat, carrying ball on the medium launch. The coated mains slide and snap back in the open 16×19; no edges to bite. 23–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "percept",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. In the firm but damped 66 RA frame the low power and the dense 18×19 give a low, controlled ball and firm, quiet contact. The coating frees the mains where the pattern holds them, so spin stays modest. 22–24 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "headpt630",
+    "tension": {
+      "kind": "range",
+      "minKg": 20,
+      "maxKg": 22
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. In the very flexible, damped 58 RA frame the flex softens it to a medium-soft, quiet bed with moderate dwell and a low, flat ball. With no edges and snapback pinned in the dense 18×20, the coating frees little spin. 20–22 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "puredrive2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 69 RA 100 its low power reins in the easy pace and brings the high launch down; contact stays firm but muted through the flax throat. The coated mains snap back in the open 16×19 for heavy topspin. 24–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "ezone1002025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 68 RA 100 it trims the free pace and keeps the flat, deep line under control, contact cushioned and clear. The coated mains slide and return in the open 16×19, so topspin builds with swing speed. 23–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "pureaero2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 66 RA 100 it tempers the easy power, so fast swings land; contact is crisp and direct. The coated mains slide through the spin grommets and snap back on the tight 16×19, adding topspin to the moderate line. 23–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 66 RA 97 the ball stays flat and penetrating and contact clean and solid, with clear feedback; pace comes from the swing. The closer-spaced centre holds the mains and the coating frees some movement, so spin is moderate. 23–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "blade98v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 61 RA 98 it firms the plush, long-dwell bed a little and keeps the medium launch in check, pace coming from the swing. The coated mains snap back in the open 16×19, adding topspin to the easy slice. 22–24 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "speedmp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 60 RA 100 its low power steadies the high, deep ball, and the plush-yet-solid contact gains some directness. The coated mains slide and snap back in the open 16×19, so full swings bring the arc down with topspin. 22–24 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "clash100v3",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 54 RA 100 the bending hoop softens it to a cushioned, long-dwell response, and its low power holds the high arc down on fast swings. Snapback from the coated mains in the open 16×19; no edges to bite. 21–23 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "vcore1002026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 65 RA 100 it reins in the ample power and height, so depth is easier to manage; contact stays solid and clear. The wide top grommets and the coating let the mains snap back for heavy topspin. 23–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "pureaero982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 66 RA 98 contact is clean and firm and the moderate arc stays precise, pace coming from the swing. In the 16×20 the coating and the spin grommets free some movement, so topspin needs a full swing. 22–24 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "radicalmp2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 66 RA 98 its low power adds to the frame's placement-first play: a flat, controlled ball and contact a little firm, with clear feedback. Spin is snapback from the coated mains, left to the swing. 23–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "gravitytour2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 59 RA 98 it keeps the plush, solid contact controlled and the high arc in check, pace coming from a full swing. The coated mains snap back in the open 16×19, so topspin grows with racket-head speed. 22–24 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "boommp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the light 61 RA 100 its low power calms the easy depth, so flat swings land; contact stays plush and quiet. Snapback spin from the coated mains in the open 16×19, with no edges to bite. 22–24 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "ultra100v5",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 67 RA 100 it cuts the free depth and pace back toward the swing's, with contact solid and a little firm. The coated mains snap back in the 16×19 for topspin on the moderate trajectory. 23–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "blade100v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 61 RA 100 it firms the soft, muted bed a little and holds the higher flight down, so depth stays under control. Snapback spin from the coated mains in the open 16×19, no edges to bite. 22–24 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "ezone982025",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 63 RA 98 the low, deep ball stays low and precise, contact plush and muted, with pace left to the swing. The coated mains slide and snap back in the 16×19 for moderate topspin; no edges to bite. 22–24 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "tiradicalmp",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the 65 RA 95 it keeps the low ball low and the contact clear and comfortable; little free power comes from either. With no edges and little string movement in the dense 18×20, spin stays low. 21–23 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-1",
+    "itemKind": "string",
+    "racquetId": "tour982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.93 kg/mm with a silicone oil coating, low in power. On the crisp 64 RA 98 contact stays direct with long dwell, and its low power keeps the fairly high ball in check. The coated mains slide and snap back in the 16×19, adding to the frame's easy spin. 23–25 kg; 1.25 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "regna",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. In the medium-flex 65 RA frame it softens the solid contact a little, adding dwell without muting the feedback, and the ball carries flat on the medium launch. The coated mains snap back in the open 16×19. 23–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "percept",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. In the firm but damped 66 RA frame it takes some of the firmness off the contact, while the dense 18×19 keeps the launch low and the ball controlled. Snapback is restricted, so spin is modest. 22–24 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "headpt630",
+    "tension": {
+      "kind": "range",
+      "minKg": 20,
+      "maxKg": 22
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. In the very flexible, damped 58 RA frame it adds pocketing to a bed that is already plush: long dwell, little feedback and a low ball. The dense 18×20 pins the coated mains, so spin is low. 20–22 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "puredrive2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 69 RA 100 it eases the stiff hoop's shock and lengthens the dwell, while its low power keeps the high launch from climbing further. The coated mains snap back in the open 16×19 for topspin. 24–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "ezone1002025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 68 RA 100 it adds dwell to the cushioned contact and keeps the flat, deep line under control at moderate pace. Snapback spin from the coated mains in the open 16×19; no edges to bite. 23–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "pureaero2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 66 RA 100 it rounds off the crisp contact and holds the easy power in check, the flight staying moderate. Spin is snapback through the spin grommets, driven by the swing. 23–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 66 RA 97 it softens the solid, clean contact and adds dwell, while the flat, penetrating line holds. The closer-spaced centre limits movement, so the coated mains give moderate snapback spin; pace stays with the swing. 23–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "blade98v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 61 RA 98 it deepens the plush, long-dwell bed, and its low power leaves pace to a full swing, the launch near medium. Snapback spin from the coated mains in the open 16×19, no edges to bite. 22–24 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "speedmp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 60 RA 100 it adds to the plush contact, with long dwell, while its low power steadies the high, deep ball. The coated mains snap back in the open 16×19, and topspin brings the arc down. 22–24 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "clash100v3",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 54 RA 100 the bending hoop and the soft string give long dwell and a quiet, cushioned response, while its low power keeps the high arc in check on fast swings. Snapback spin, no edges to bite. 21–23 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "vcore1002026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 65 RA 100 it softens the solid contact and adds dwell; the high trajectory stays, and its low power keeps depth manageable. The wide top grommets let the coated mains snap back for easy topspin. 23–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "pureaero982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 66 RA 98 it softens the clean, firm contact and keeps the arc moderate and precise. The 16×20 holds the mains closer, the spin grommets and coating freeing some movement, so topspin needs a fast swing. 22–24 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "radicalmp2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 66 RA 98 it takes the slight firmness out of the contact and keeps placement ahead of pace on a moderate trajectory. Spin is snapback from the coated mains, left to the swing; no edges to bite. 23–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "gravitytour2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 59 RA 98 it adds to the plush contact and lengthens the dwell; the ball still leaves high, and pace needs a full swing. Snapback in the open 16×19 brings heavy topspin. 22–24 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "boommp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the light 61 RA 100 it makes the plush bed softer still, while its low power trims the easy depth on flat swings. The coated mains snap back in the open 16×19 for topspin; no edges to bite. 22–24 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "ultra100v5",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 67 RA 100 it takes the edge off the solid, slightly firm contact, firmest off centre, and its low power trims the free depth. Snapback spin from the coated mains in the 16×19 on the moderate trajectory. 23–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "blade100v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 61 RA 100 it adds dwell to the soft, muted bed, and its low power holds the higher flight down. The sweet spot stays forgiving, and spin is snapback. 22–24 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "ezone982025",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 63 RA 98 it adds to the plush, muted contact, with long dwell, and the ball keeps the low, deep line. Snapback spin from the coated mains in the 16×19; the placement stays precise. 22–24 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "tiradicalmp",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the 65 RA 95 it softens the flexing contact further while the feedback stays clear, and the ball stays low. The dense 18×20 leaves the coated mains little room, so spin is low. 21–23 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-tour-3",
+    "itemKind": "string",
+    "racquetId": "tour982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round co-poly at 0.85 kg/mm with a silicone oil coating, softer than G-Tour 1. On the crisp 64 RA 98 it softens the direct contact and lengthens the dwell further, the ball still fairly high. Snapback spin on top of the frame's easy spin; pace stays moderate. 23–25 kg; 1.18 livelier, 1.28 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "regna",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. In the medium-flex 65 RA frame the six edges grip the ball and the open 16×19 lets the mains snap back, so spin comes from both; contact is solid, with clear feedback, and the ball carries on the medium launch. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "percept",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. In the firm but damped 66 RA frame the dense 18×19 restricts snapback, so the edges carry the spin; contact is firm and quiet, the launch low and the ball controlled. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "headpt630",
+    "tension": {
+      "kind": "range",
+      "minKg": 20,
+      "maxKg": 22
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. In the very flexible, damped 58 RA frame the edges do the work the dense 18×20 denies snapback: slice and kick bite, though topspin stays modest. The flex turns contact plush and the ball stays low. 20–22 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "puredrive2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 69 RA 100 the edges add bite to the frame's spin, and the open 16×19 lets the mains snap back, so heavy topspin brings the high ball down; contact turns firm but stays muted at the flax throat. 24–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "ezone1002025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 68 RA 100 the six edges and the open 16×19 add topspin to the flat, deep line, dipping drives that would carry; the cushioning keeps contact comfortable, the feedback clear. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "pureaero2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 66 RA 100 it trims the frame's easy pace; contact is crisp but not harsh, with medium dwell. Heavy topspin comes from edge bite on the fast swing, and the flight holds the frame's moderate line. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 66 RA 97 the closer-spaced centre holds the mains, so the edges carry most of the spin: slice and kick more than heavy topspin. The line stays flat and the contact clean and solid. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "blade98v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 61 RA 98 the six edges sharpen the frame's easy slice, and snapback in the open 16×19 adds topspin on full swings; the plush, long-dwell bed gains a firmer edge at contact. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "speedmp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 60 RA 100 the edges bite and the open 16×19 frees the mains, so topspin pulls the high, deep ball down; the plush, solid contact turns a shade firmer. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "clash100v3",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 54 RA 100 edge bite and snapback in the open 16×19 add to the easy spin, and the bending hoop softens the string's response; the ball still leaves high. 21–23 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "vcore1002026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 65 RA 100 the six edges bite and the wide top grommets free the mains, so heavy topspin comes easily and brings the high trajectory down; contact stays solid, never harsh. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "pureaero982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 66 RA 98 contact is clean and firm, the arc moderate and precise. The 16×20 holds the mains closer, so the edges and the spin grommets share the work: biting slice, and topspin from a fast swing. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "radicalmp2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 66 RA 98 the edges supply the bite the frame leaves to the swing, so slice holds its line and topspin comes sooner; placement stays first and contact a little firm, never harsh. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "gravitytour2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 59 RA 98 edge bite and snapback in the open 16×19 give heavy topspin and a biting slice off the teardrop head; the plush contact firms a little, and pace still needs a full swing. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "boommp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the light 61 RA 100 the edges and the open 16×19 add to the frame's easy spin, so quick swings dip the ball before it carries; the plush contact gains some feedback. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "ultra100v5",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 67 RA 100 the six edges and the snapback in the 16×19 add the topspin that keeps the frame's free depth inside the line; contact stays solid and slightly firm. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "blade100v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 61 RA 100 edge bite and snapback in the open 16×19 bring topspin and slice more readily than the frame alone, and the topspin pulls the higher flight down; the muted bed gains feedback. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "ezone982025",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 63 RA 98 the six edges give the low, deep ball some shape: slice bites and topspin lifts it over the net, without losing the precise placement. Contact stays plush and muted. 22–24 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "tiradicalmp",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the 65 RA 95 contact flexes and stays comfortable, with clear feedback and a low ball. The dense 18×20 holds the strings still, so the six edges carry the spin, mostly on slice. 21–23 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-g-spin-3",
+    "itemKind": "string",
+    "racquetId": "tour982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. On the crisp 64 RA 98 the six edges add bite to the frame's easy spin, so the fairly high ball dips sharply; contact keeps its direct feel and long dwell. 23–25 kg; single gauge 1.23. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "regna",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. In the medium-flex 65 RA frame the solid contact gives way to a pocketing bed with long dwell and more pop; the medium launch lifts, and precision drops on fast swings. Spin is bite-led in the open 16×19. 24–26 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "percept",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. In the firm but damped 66 RA frame the firm contact turns soft and gains the pop the frame withholds; the dense 18×19 still keeps the ball low. With snapback restricted, spin comes from bite. 23–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "headpt630",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. In the very flexible, damped 58 RA frame the bed turns very soft: long dwell, little feedback and a ball that lifts above the low line. The dense 18×20 pins snapback, so spin comes from bite. 21–23 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "puredrive2025",
+    "tension": {
+      "kind": "max",
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 69 RA 100 it takes the edge off the stiff hoop, but its pop adds to the frame's: a high, long ball that needs topspin, and less precision on fast swings. Spin is bite-led. Up to 25 kg, the frame's rated maximum; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "ezone1002025",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 68 RA 100 it adds pop to the power and lifts the flat, deep line, so fast swings need topspin to land; contact turns very cushioned. Spin is bite-led in the open 16×19. 24–26 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "pureaero2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 66 RA 100 the crisp contact turns soft, and its pop adds to the easy power: the moderate flight lifts, and precision drops on fast swings. Spin is bite-led, the spin grommets freeing what movement there is. 24–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 66 RA 97 the clean, solid contact turns very soft and the pop the frame holds back arrives, lifting the flat line a little. With the centre strings spaced closer, spin rests on the twisted surface's bite. 24–26 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "blade98v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 61 RA 98 the plush bed turns very soft, with longer dwell and pop on blocked shots, and the medium launch rises; precision drops on fast swings. Spin is bite-led in the open 16×19. 23–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "speedmp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 60 RA 100 its pop adds to the swingweight's, and the high, deep ball climbs further, so full swings need heavy topspin to land. Very soft, quiet contact; spin is bite-led in the open 16×19. 23–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "clash100v3",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 54 RA 100 the bending hoop and the very soft string give a deep pocket and a high, long ball, so precision drops and flat drives sail. Spin is bite-led, on top of the frame's easy spin. 22–24 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "vcore1002026",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 65 RA 100 its pop adds to the frame's ample power and height, so depth takes more managing; contact turns soft. The wide top grommets free the mains, but spin stays bite-led. 24–26 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "pureaero982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 66 RA 98 it softens the clean, firm contact and adds pop, lifting the moderate arc; the frame's precision comes down on fast swings. In the 16×20 spin rests on the twisted surface's bite. 23–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "radicalmp2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 66 RA 98 it adds the pace the frame withholds and softens the slightly firm contact; the moderate trajectory lifts, and placement loosens on fast swings. Spin is bite-led, the rest left to the swing. 24–26 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "gravitytour2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 59 RA 98 the plush contact turns very soft and the high arc rises further, so pace comes easier but precision drops on full swings. Spin is bite-led in the open 16×19. 23–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "boommp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the light 61 RA 100 its pop adds to the frame's easy depth, so flat swings carry long and heavy pace pushes the bed around. Very soft, plush contact; spin is bite-led in the open 16×19. 23–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "ultra100v5",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 67 RA 100 the solid, slightly firm contact turns very soft, and its pop adds to the free depth, so a normal swing needs heavy topspin to land. Spin is bite-led in the 16×19. 24–26 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "blade100v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 61 RA 100 the soft, muted bed turns softer still, and the higher flight rises further, so depth comes easily and precision drops. Spin is bite-led in the open 16×19. 23–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "ezone982025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 63 RA 98 the plush, muted contact turns very soft, and its pop lifts the low, deep ball; the frame's precise placement loosens on fast swings. Spin is bite-led in the 16×19. 23–25 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "tiradicalmp",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the 65 RA 95 it adds the pop the frame holds back and lifts the low ball, with very soft contact and less of the clear feedback. The dense 18×20 holds the strings still, so spin comes from bite. 22–24 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-sidewinder",
+    "itemKind": "string",
+    "racquetId": "tour982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Twisted co-poly at 0.55 kg/mm, very soft, with a grippy surface. On the crisp 64 RA 98 contact turns soft, the dwell longer still, and its pop lifts the fairly high ball and adds pace. Spin is bite-led, on top of the frame's easy spin; precision drops on fast swings. 24–26 kg; 1.22 livelier, 1.30 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "regna",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. In the medium-flex 65 RA frame it firms the solid contact, with short dwell and muted feedback, and the ball flies flat and controlled on the medium launch. Snapback spin in the open 16×19 on fast swings. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "percept",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. In the firm but damped 66 RA frame the two firmnesses meet: a firm, quiet bed, a low launch and tight control. The dense 18×19 restricts snapback, so spin stays modest. 21–23 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "headpt630",
+    "tension": {
+      "kind": "range",
+      "minKg": 19,
+      "maxKg": 21
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. In the very flexible, damped 58 RA frame it plays mid-firm, and its low power adds to the frame's: a low, flat ball that needs a full swing. With no edges and snapback pinned in the dense 18×20, spin is low. 19–21 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "puredrive2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 69 RA 100 the stiff hoop and the firm string meet in a firm, low-feedback contact, softened only by the flax throat; the easy pace drops and the high launch flattens. Snapback spin on full swings. 23–25 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "ezone1002025",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 68 RA 100 the frame's cushioning softens the firm string, and the flat, deep line tightens as the free pace falls away. Snapback spin on fast swings, no edges to bite. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "pureaero2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 66 RA 100 it takes the easy power out of fast swings, and the crisp contact turns firm and muted. Snapback through the spin grommets gives heavy topspin when the swing supplies the pace. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 66 RA 97 the firm string and the solid frame give a low-powered, flat, penetrating ball and firm, muted contact, with pace from a full swing alone. The closer-spaced centre holds the mains, so spin is moderate. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "blade98v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 61 RA 98 the flex softens its firmness a little, and the plush bed turns firmer and more direct; pace comes from the swing. Snapback in the open 16×19 adds topspin to the easy slice. 21–23 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "speedmp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 60 RA 100 the plush-yet-solid contact turns firm and quieter, and the high, deep ball comes down to a flatter, shorter line unless the swing supplies the pace. Snapback spin on full swings. 21–23 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "clash100v3",
+    "tension": {
+      "kind": "range",
+      "minKg": 20,
+      "maxKg": 22
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 54 RA 100 the very flexible hoop absorbs much of the firmness, leaving a mid-firm, quiet bed; the high arc flattens and fast swings stay in. Snapback spin in the open 16×19. 20–22 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "vcore1002026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 65 RA 100 the solid contact turns firm and muted, and the ample power and height fall away to a lower, shorter ball. The wide top grommets free the mains to snap back on full swings. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "pureaero982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 66 RA 98 contact turns firm and muted and the moderate arc stays tight, pace coming from the swing. The 16×20 holds the mains closer, so spin needs a fast swing through the spin grommets. 21–23 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "radicalmp2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 66 RA 98 the slightly firm contact turns firm and muted, and pace comes from the swing alone; the ball flies flat, placement first. Snapback spin, no edges to bite. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "gravitytour2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 59 RA 98 the flex softens it to a firm but quiet bed, and its low power keeps the high arc in check; pace needs a full swing. Snapback spin in the open 16×19 for heavy topspin. 21–23 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "boommp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the light 61 RA 100 the plush bed turns firm and muted, and flat swings that would carry long come down in the court; heavy pace still pushes the frame around. Snapback spin in the open 16×19. 21–23 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "ultra100v5",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 67 RA 100 it cuts the free pace back to the swing's and firms the solid contact further, firmest off centre. Snapback spin in the 16×19 on the moderate trajectory. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "blade100v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 61 RA 100 the soft, muted bed turns firm, with short dwell, and the flight drops lower than the frame usually sends it; depth then needs a full swing. Snapback spin in the open 16×19. 21–23 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "ezone982025",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 63 RA 98 the plush contact turns firmer, and the low, deep ball stays low and precise, with pace left to a full swing. Snapback spin in the 16×19, no edges to bite. 21–23 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "tiradicalmp",
+    "tension": {
+      "kind": "range",
+      "minKg": 20,
+      "maxKg": 22
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the 65 RA 95 the firm string and the low-powered frame give a low, flat ball that needs a full swing; contact flexes but turns firm. The dense 18×20 holds the round strings still, so spin is low. 20–22 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-polylon",
+    "itemKind": "string",
+    "racquetId": "tour982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Round polyester, firm and muted, with low power; tension falls off early. On the crisp 64 RA 98 the long dwell shortens and contact turns firm and muted; the fairly high ball flattens, and pace waits for the swing. The frame's easy spin stays, through snapback. 22–24 kg; 1.24 livelier, 1.29 firmer. Full bed or mains."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "regna",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed in the medium-flex 65 RA frame it cushions the lively contact and adds pace, lifting the medium launch; spin is low, tension holds well, but it wears quickly. 24–26 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "percept",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed in the firm but damped 66 RA frame it softens the contact and adds pace the frame holds back; the dense 18×19 keeps the launch and spin low. 23–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "headpt630",
+    "tension": {
+      "kind": "range",
+      "minKg": 21,
+      "maxKg": 23
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed in the very flexible, damped 58 RA frame it makes a deep pocket and lifts the ball off the low line; the dense 18×20 holds control, spin low. 21–23 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "puredrive2025",
+    "tension": {
+      "kind": "max",
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 69 RA 100 it absorbs the stiff hoop's shock but adds to the power and high launch, so long swings drift. Up to 25 kg, the frame's rated maximum; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "ezone1002025",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 68 RA 100 it softens the cushioned contact further and adds pace, lifting the flat, deep line; big swings lose control and spin is low. 24–26 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "pureaero2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 66 RA 100 it softens the crisp contact and adds to the easy power, lifting the moderate flight; spin is low, tension holds. 24–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "prostaff97classic",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the heavy 66 RA 97 it softens the clean contact and supplies pace the frame keeps back, lifting the flat line; spin is low. 24–26 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "blade98v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 61 RA 98 it adds pace the frame withholds and lifts the medium arc, with long dwell and low spin; tension holds well, but it wears quickly. 23–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "speedmp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 60 RA 100 it adds pace to the swingweight's and lifts the high, deep ball further, so flat swings carry long; spin is low, tension holds. 23–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "clash100v3",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 54 RA 100 the nylon adds pace and the high launch climbs further, so flat swings sail; spin is low, tension holds. 22–24 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "vcore1002026",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 65 RA 100 it softens the solid contact but adds to the power and height, so depth takes more managing; spin is low. 24–26 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "pureaero982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 66 RA 98 the clean contact turns plush and the moderate arc rises with the extra pace, blunting the frame's precision; spin is low. 23–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "radicalmp2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 66 RA 98 it supplies free pace the frame keeps back and softens its slightly firm contact; the moderate trajectory lifts and spin is low. 24–26 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "gravitytour2025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 59 RA 98 the plush contact turns softer and the ball leaves faster and higher, so flat drives float; spin is low, tension holds. 23–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "boommp2026",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the light 61 RA 100 it adds pace to the easy depth, so compact swings go deep and flat ones carry long; spin is low. 23–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "ultra100v5",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 67 RA 100 it cushions the firm off-centre hits and adds to the free pace, so normal swings land long; spin is low. 24–26 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "blade100v10",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 61 RA 100 the soft, muted bed turns softer and livelier, and the higher flight climbs, so flat swings go long; spin is low. 23–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "ezone982025",
+    "tension": {
+      "kind": "range",
+      "minKg": 23,
+      "maxKg": 25
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 63 RA 98 it gives the low, deep ball more pace and height, at some cost to the precise placement; contact turns softer, and spin is low. 23–25 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "tiradicalmp",
+    "tension": {
+      "kind": "range",
+      "minKg": 22,
+      "maxKg": 24
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the 65 RA 95 it turns the low-powered frame livelier and raises the low ball, the dense 18×20 keeping it controlled; spin is low. 22–24 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
+    "itemId": "gosen-ak-pro-cx",
+    "itemKind": "string",
+    "racquetId": "tour982026",
+    "tension": {
+      "kind": "range",
+      "minKg": 24,
+      "maxKg": 26
+    },
+    "note": "Nylon on a three-petal core wrapped in heat-resistant fibres; soft, though more controlled than a multi. As a full bed on the crisp 64 RA 98 it softens the direct contact and adds pace, the fairly high ball climbing further; spin is low, tension holds, and it wears quickly. 24–26 kg; 1.24 livelier, 1.30 tougher. Full bed, or crosses under a poly main."
+  },
+  {
     "itemId": "toroline-k-pop",
     "itemKind": "hybrid",
     "racquetId": "regna",

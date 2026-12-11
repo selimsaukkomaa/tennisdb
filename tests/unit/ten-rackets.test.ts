@@ -99,7 +99,7 @@ describe('twenty racquets from data alone', () => {
 
   test("at load only the start racquet's page exists, with its rows and gut pairings", () => {
     expect(pages()).toEqual(['regna']);
-    expect($$('#regna-content tr[data-type="string"]')).toHaveLength(72);
+    expect($$('#regna-content tr[data-type="string"]')).toHaveLength(78);
     expect($$('#regna-content tr[data-type="hybrid"]')).toHaveLength(10);
     expect($$('#regna-gut-section tr[data-id]')).toHaveLength(7);
   });
@@ -293,7 +293,7 @@ describe('search', () => {
     const index = rebuildIndex();
     expect(index.filter((i) => i.type === 'racquet')).toHaveLength(20);
     const strings = index.filter((i) => i.type === 'string');
-    expect(strings).toHaveLength(72);
+    expect(strings).toHaveLength(78);
     expect(strings.every((i) => i.racquet === 'clash100v3')).toBe(true);
     expect(strings[0]!.sublabel).toMatch(/· Clash 100 v3$/);
     expect(index.filter((i) => i.type === 'guthybrid')).toHaveLength(0);

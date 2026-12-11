@@ -139,6 +139,9 @@
           <button class="inactive" data-nav-brand="tourna" id="btn-tourna">
             "Tourna"
           " "
+          <button class="inactive" data-nav-brand="gosen" id="btn-gosen">
+            "Gosen"
+          " "
           <button class="gut-choice inactive" data-nav-brand="gut" id="btn-gut">
             "Natural gut"
           " "
@@ -772,6 +775,107 @@
             <p>
               "Stiffness (kg/mm) from Racketpedia lab testing. Subjective ratings from TennCom, Tennisnerd, Prostrung, and ReString product descriptions. Stiffness bars share one scale across every brand, 0.55 to 1.15 kg/mm; a string without a figure is drawn at its band's midpoint. The rating bars are relative within the ReString lineup. All strings feature a lubricated coating for enhanced snapback and durability."
             " "
+        <div class="filter-brand-header filter-show" id="fh-regna-gosen-section">
+          "Gosen"
+        " "
+        <div class="brand-section filter-force-show gosen-view" id="regna-gosen-section">
+          " "
+          <div class="table-wrap">
+            " "
+            <table data-brand="gosen" data-racquet="regna" data-render="strings">
+              " "
+              <thead>
+                " "
+                <tr>
+                  " "
+                  <th class="sortable" data-col="string">
+                    "String"
+                  " "
+                  <th>
+                    "Shape"
+                  " "
+                  <th>
+                    "Gauge"
+                  " "
+                  <th>
+                    "Colors"
+                  " "
+                  <th class="sortable" data-col="stiffness">
+                    "Stiffness"
+                  " "
+                  <th class="sortable" data-col="power">
+                    "Power"
+                  " "
+                  <th>
+                    "Feel"
+                  " "
+                  <th class="sortable" data-col="spin">
+                    "Spin"
+                  " "
+                  <th class="sortable" data-col="control">
+                    "Control"
+                  " "
+                  <th class="sortable" data-col="comfort">
+                    "Comfort"
+                  " "
+                  <th>
+                    "Tension (kg)"
+                  " "
+                  <th>
+                    "Notes"
+                  " "
+              <tbody>
+                <tr data-feel="soft" data-id="gosen-g-spin-3" data-shape="hexagonal" data-type="string">
+                  <td class="string-name">
+                    <input aria-label="Add to compare" class="compare-check" data-compare-id="gosen-g-spin-3" type="checkbox">
+                    "G-Spin 3"
+                  <td>
+                    "Hexagonal"
+                  <td>
+                    "1.23 / 17"
+                  <td>
+                    <div class="colors">
+                      <span class="color-dot" style="background: rgb(34, 34, 34);" title="Black">
+                      <span class="color-dot" style="background: rgb(185, 28, 28);" title="Crimson Red">
+                    <span class="color-label">
+                      "Black, Crimson Red"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Medium"
+                    <div class="bar">
+                      <div class="bar-fill stiff" style="width: 70%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Low-Med"
+                    <div class="bar">
+                      <div class="bar-fill power" style="width: 40%;">
+                  <td>
+                    <span class="tag tag-round">
+                      "Bite"
+                    <span class="tag tag-firm">
+                      "Controlled"
+                    <br>
+                    "Six edges, comfortable control"
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Very High"
+                    <div class="bar">
+                      <div class="bar-fill spin" style="width: 85%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Excellent"
+                    <div class="bar">
+                      <div class="bar-fill control" style="width: 88%;">
+                  <td class="bar-cell">
+                    <span class="bar-label">
+                      "Good"
+                    <div class="bar">
+                      <div class="bar-fill comfort" style="width: 62%;">
+                  <td style="white-space: nowrap; font-family: \"Space Mono\", monospace; font-size: 0.78rem; color: rgb(85, 85, 85);">
+                    "23–25"
+                  <td class="notes">
+                    "Hexagonal co-poly, medium in stiffness, with six sharp edges and low power. In the medium-flex 65 RA frame the six edges grip the ball and the open 16×19 lets the mains snap back, so spin comes from both; contact is solid, with clear feedback, and the ball carries on the medium launch. 23–25 kg; single gauge 1.23. Full bed or mains."
+              " "
     <div class="legend">
       " "
       <div class="legend-item">

@@ -209,6 +209,12 @@ npm run build:ios    # build + cap sync ios; then npm run ios:open or run from X
   comes before the Pure Aero 2026 (`racquetGroups`); the first in `racquets.json` is where a
   first visit opens. Brand colours are per brand in CSS and need nothing. Views read pairings
   through `src/core/pairings.ts`, never directly.
+- String brands are data-driven too. A new one needs a `brandsStrings.json` entry (name and
+  accent), its strings with a pairing in every racket, and its colour in the five rules each
+  string brand has (the active tab, the compare chip and column head, the gut view's pill, the
+  highlighted search result), in `additions.css` since v0.990's stylesheet stays as it was
+  (Gosen, v1.31). Its tab and search entries follow from the data; a footer and a hybrid card are
+  optional.
 
 ## Visual baselines
 
@@ -241,7 +247,8 @@ option was, so a view can show a hover there; a racket added to the menu moves t
 can change it (v1.24: the Pure Aero 2026 phone view, the Grapplesnake chip; v1.26: three
 Babolat phone views; v1.27: the Pro Tour 630 and Pure Drive 2025 phone views; v1.28: the Boom MP
 2026, Pro Tour 630 and Radical MP 2025 phone views; v1.29: none; v1.30: the Radical MP 2025,
-Speed MP 2026 and Ti.Radical MP phone views).
+Speed MP 2026 and Ti.Radical MP phone views). A string brand added to the strings row moves its
+buttons and can change it too (v1.31, Gosen: none).
 
 Fonts are vendored in `src/assets/fonts`, and the tests block every request that isn't local.
 They also pin `navigator.platform` to a Mac (`tests/visual/support.ts`): the palette's shortcut
@@ -254,7 +261,9 @@ to the v0.990 shape, with every declared data change applied to the v0.990 blob
 Pro Staff 97 Classic, the Blade 98 v10, the Speed MP 2026, the Clash 100 v3, the VCORE 100 2026,
 the Pure Aero 98 2026, the Radical MP 2025, the Gravity Tour 2025, the Boom MP 2026, the Ultra 100
 v5, the Blade 100 v10, the EZONE 98 2025, the Ti.Radical MP and the Prince Tour 98 2026) are set
-aside first, their pairing and gut counts asserted, since v0.990 had none of them. The Pro Tour
+aside first, their pairing and gut counts asserted, since v0.990 had none of them. String brands
+added since (`ADDED_STRING_BRANDS`: Gosen, v1.31) are set aside before them, with their strings
+and pairings, the counts asserted. The Pro Tour
 630's head size, corrected from 98 to 95 sq in in v1.29 (`scripts/vintage-heads.ts`), is applied
 with the Regna's RA. The three original rackets' 267 notes, revised in v1.19, are applied last,
 each replaced whole by its text in `scripts/revise-notes.json`, so a later edit to one of them

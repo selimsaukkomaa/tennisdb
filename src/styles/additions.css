@@ -357,3 +357,13 @@
     flex-shrink: 0;
   }
 }
+
+/* v1.31: Gosen, the eighth string brand, in red (#f87171, its accent in brandsStrings.json): its
+   strings tab, compare chip and column, gut-view pill and search result, as each string brand
+   has in v0.990's stylesheet. */
+.switcher button.active-gosen { background: #111; color: #f87171; }
+.compare-chip[data-brand="gosen"] { border-left-color: #f87171; }
+.cmp-col-head[data-brand="gosen"] { border-top-color: #f87171; }
+.gut-string-pill[data-brand="gosen"] { border-left-color: #f87171; }
+.search-result[data-brand="gosen"]:hover,
+.search-result[data-brand="gosen"].search-result-keynav { border-left-color: #f87171; }

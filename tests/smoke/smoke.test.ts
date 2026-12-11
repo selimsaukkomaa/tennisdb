@@ -54,7 +54,7 @@ beforeAll(async () => {
 describe('data', () => {
   test('TENNIS_DB present', () => expect(DB).toBeTruthy());
   test('data version 0.990', () => expect(DB.version).toBe('0.990'));
-  test('72 strings', () => expect(DB.strings).toHaveLength(72));
+  test('78 strings', () => expect(DB.strings).toHaveLength(78));
   test('10 hybrids', () => expect(DB.hybrids).toHaveLength(10));
   test('35 grips', () => {
     const n = Object.values(DB.grips).reduce(
@@ -66,7 +66,7 @@ describe('data', () => {
   test('140 gut pairings', () => {
     expect(DB.gutHybrids).toHaveLength(140);
   });
-  test('7 string brands', () => expect(Object.keys(DB.brandsStrings)).toHaveLength(7));
+  test('8 string brands', () => expect(Object.keys(DB.brandsStrings)).toHaveLength(8));
   test('PT630 95 sq in', () =>
     expect(DB.racquets.find((r) => r.id === 'headpt630')!.headSizeSqIn).toBe(95));
   test('no topPick keys in data', () => expect(JSON.stringify(DB)).not.toContain('topPick'));
@@ -140,9 +140,10 @@ describe('chrome', () => {
 
 // ---------------------------------------------------------------- rendering
 describe('rendering', () => {
-  // The start racquet's 82 string and hybrid rows and the 35 grips (v0.990: 281 over three).
-  test('117 rendered rows', () =>
-    expect($$('tr[data-id]').filter((tr) => !tr.closest('.gut-view'))).toHaveLength(117));
+  // The start racquet's 88 string and hybrid rows (82 until v1.31 added Gosen's six) and the 35
+  // grips (v0.990: 281 over three).
+  test('123 rendered rows', () =>
+    expect($$('tr[data-id]').filter((tr) => !tr.closest('.gut-view'))).toHaveLength(123));
   test('no other racquet page built at load', () =>
     expect($$('[data-racquet-page]').map((p) => p.id)).toEqual(['regna-content']));
   // Since v1.8 the gut tables render with their page, behind the "Natural gut" choice.

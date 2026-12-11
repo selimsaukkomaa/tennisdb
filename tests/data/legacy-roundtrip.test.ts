@@ -24,6 +24,8 @@
 // 2026 and the Pure Aero 98 2026, v1.26 the Radical MP 2025 and the Gravity Tour 2025, v1.27 the
 // Boom MP 2026 and the Ultra 100 v5, v1.28 the Blade 100 v10 and the EZONE 98 2025, v1.29 the
 // Ti.Radical MP, and v1.30 the Prince Tour 98 2026 the same way.
+// v1.31 adds Gosen, a string brand v0.990 never had: the brand, its 6 strings and their 120
+// pairings (20 rackets each) are set aside first (ADDED_STRING_BRANDS), then the rackets.
 // v1.15 also names a split's sides ("Mains 23 / Crosses 24"); v0.990 printed "23/24", so the
 // conversion prints splits that way (legacyTension) and every other kind by tensionLabel.
 // v1.19 revises every note of the three original rackets (scripts/revise-notes.ts): 246
@@ -97,19 +99,42 @@ const ADDED_RACQUETS = [
   { id: 'tour982026', pairings: 82, gutHybrids: 7 },
 ] as const;
 
-/** The data without the rackets added since v0.990; asserts each took exactly its own. */
+/** String brands added since v0.990, with how many strings and pairings each brought. */
+const ADDED_STRING_BRANDS = [{ id: 'gosen', strings: 6, pairings: 120 }] as const;
+
+/**
+ * The data without the string brands and rackets added since v0.990; asserts each took exactly
+ * its own. The brands go first, so each added racket then holds v0.990's 82 items.
+ */
 function withoutAdded(db: TennisDb): TennisDb {
+  const brands = new Set<string>(ADDED_STRING_BRANDS.map((b) => b.id));
+  for (const b of ADDED_STRING_BRANDS) {
+    expect(db.brandsStrings[b.id]).toBeDefined();
+    const own = new Set(db.strings.filter((s) => s.brand === b.id).map((s) => s.id));
+    expect(own.size).toBe(b.strings);
+    expect(db.hybrids.filter((h) => h.brand === b.id)).toHaveLength(0);
+    expect(db.pairings.filter((p) => own.has(p.itemId))).toHaveLength(b.pairings);
+  }
+  const addedStrings = new Set(db.strings.filter((s) => brands.has(s.brand)).map((s) => s.id));
+  const base: TennisDb = {
+    ...db,
+    brandsStrings: Object.fromEntries(
+      Object.entries(db.brandsStrings).filter(([id]) => !brands.has(id)),
+    ),
+    strings: db.strings.filter((s) => !brands.has(s.brand)),
+    pairings: db.pairings.filter((p) => !addedStrings.has(p.itemId)),
+  };
   const ids = new Set<string>(ADDED_RACQUETS.map((r) => r.id));
   for (const r of ADDED_RACQUETS) {
-    expect(db.racquets.filter((x) => x.id === r.id)).toHaveLength(1);
-    expect(db.pairings.filter((p) => p.racquetId === r.id)).toHaveLength(r.pairings);
-    expect(db.gutHybrids.filter((g) => g.racquetId === r.id)).toHaveLength(r.gutHybrids);
+    expect(base.racquets.filter((x) => x.id === r.id)).toHaveLength(1);
+    expect(base.pairings.filter((p) => p.racquetId === r.id)).toHaveLength(r.pairings);
+    expect(base.gutHybrids.filter((g) => g.racquetId === r.id)).toHaveLength(r.gutHybrids);
   }
   return {
-    ...db,
-    racquets: db.racquets.filter((r) => !ids.has(r.id)),
-    pairings: db.pairings.filter((p) => !ids.has(p.racquetId)),
-    gutHybrids: db.gutHybrids.filter((g) => !ids.has(g.racquetId)),
+    ...base,
+    racquets: base.racquets.filter((r) => !ids.has(r.id)),
+    pairings: base.pairings.filter((p) => !ids.has(p.racquetId)),
+    gutHybrids: base.gutHybrids.filter((g) => !ids.has(g.racquetId)),
   };
 }
 

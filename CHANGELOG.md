@@ -6,6 +6,215 @@ v0.990 shipped as a single HTML file. Their changelogs are in `legacy/`
 
 ---
 
+# v1.31 — Gosen, the eighth string brand, and a v1.30 flag withdrawn
+
+**Date:** 2026-12-11
+**Base:** v1.30 (the Prince Tour 98 2026, the newer frames' notes retuned, named gut bars on
+phones)
+**Status:** data release with a brand colour.
+- **Gosen joins as a string brand,** the first since v0.990: five polyesters and one solid-core
+  nylon, each with a pairing in all twenty rackets. The app now has 78 strings in eight brands,
+  1,760 pairings and 140 gut setups.
+- **A v1.30 flag is withdrawn:** Solinco Confidential's stiffness wording stands (below).
+
+The owner's calls:
+- the Confidential note stands and the flag is withdrawn (2026-12-10);
+- Gosen next, after the batch of rackets (2026-12-08), with the five polys and the Umishima AK
+  Pro CX (2026-12-11, option 1 of three plus the nylon);
+- the six records as drafted, with Polylon as an estimated Firm band (2026-12-11);
+- the six sample notes, then all 120 (2026-12-11);
+- the screens, with the red, then the baselines (2026-12-11).
+
+`TENNIS_DB.version` stays `0.990`.
+
+---
+
+## The brand
+
+- **In `brandsStrings.json`:** `gosen`, "Gosen", accent `#f87171`, a red no other brand uses. It
+  comes last, so its tab sits after Tourna and before Natural gut.
+- **The tab** comes from the data, as every string brand's does. Its red goes where each string
+  brand has its colour in v0.990's stylesheet, in five rules at the end of `additions.css`: the
+  active tab, the compare chip and column head, the gut view's pill and the highlighted search
+  result.
+- **No footer and no hybrid card:** Gosen has no hybrids, and a brand footer is optional (Luxilon
+  and Tourna have none).
+
+## The strings
+
+| String | Build | Stiffness | Power / Spin / Control / Comfort | Tags | Regna |
+|---|---|---|---|---|---|
+| G-Tour 1 | round co-poly, silicone-coated | 0.93, Medium | 45 / 68 / 90 / 58 | Controlled, Smooth | 23–25 |
+| G-Tour 3 | round co-poly, silicone-coated | 0.85, Med-Soft | 50 / 68 / 88 / 65 | Softer, Controlled | 23–25 |
+| G-Spin 3 | hexagonal co-poly | Medium, estimated | 40 / 85 / 88 / 62 | Bite, Controlled | 23–25 |
+| Sidewinder | twisted co-poly | 0.55, Very Soft | 68 / 85 / 68 / 80 | Very Soft, Bite | 24–26 |
+| Polylon | round polyester | Firm, estimated | 40 / 70 / 92 / 48 | Crisp, Firm | 22–24 |
+| AK Pro CX | nylon, solid core | Soft, estimated | 72 / 45 / 70 / 82 | Soft, Controlled | 24–26 |
+
+- **Which strings:** Gosen's current range at Tennis Warehouse, the five polyesters, and the
+  Umishima AK Pro CX, its solid-core nylon.
+- **Stiffness:**
+  - **Figures** from Racketpedia, retrieved 2026-12: G-Tour 1 at 1.25, G-Tour 3 at 1.23.
+  - **Sidewinder:** Gosen Australia's page says Sidewinder 17 was sold in Japan as Egg Power 17,
+    so it takes Racketpedia's Egg Power figure (1.24). Its feel line says so. Tennis Warehouse's
+    playtest and lab (159–163 lb/in) also put it among the softest polyesters.
+  - **G-Spin 3:** no lab has measured it. Medium, estimated: Tennis Warehouse calls it
+    comfortably firm, and its buyers compare it to Hyper-G Soft (Medium here).
+  - **Polylon:** the labs disagree. Firm, estimated (the owner's call), with Racketpedia's 0.83
+    (Soft) kept as a disputed reading, as Truffle X is handled. Tennis Warehouse's lab measures
+    208 lb/in, about Hyper-G's 219, and its review calls it a firm string. Tennis Warehouse
+    breaks the tie, as in v1.5.
+  - **AK Pro CX:** Racketpedia has measured only the older AK Pro, at 0.72 (Soft). Tennis
+    Warehouse's lab finds the CX softer than the AK Pro, 158 against 174 lb/in. Soft, estimated.
+- **The ratings and tags** as drafted and approved. Every Gosen string but Polylon carries the
+  Soft chip, G-Tour 1 and G-Spin 3 at Medium included: Medium and softer bands do, by
+  construction since v1.1.
+- **The feel texts** follow the feel-text rules: what the string is made of and how it plays,
+  with comparisons only where the stiffness backs them (G-Tour 1 "a little firmer than G-Tour
+  3").
+- **The Regna's tensions** follow what the app already gives strings of the same band and shape.
+
+## Tensions
+
+- **The other nineteen rackets:** each Gosen string takes, in each racket, the tension the
+  racket already gives its items at the same Regna tension. That is the racket's tension-rule
+  offset with its maximum's cap, so nothing new is computed. A script checked that each racket
+  gives one form per Regna tension.
+- **The Pro Tour 630** takes the rule's offset, −3, as approved with the sample. Its own tensions
+  are the owner's, and follow no single offset.
+- **The cap:** seven items.
+  - **Pure Drive 2025:** G-Tour 1, G-Tour 3 and G-Spin 3 at 24–25 (24–26 capped); Sidewinder and
+    AK Pro CX at "max 25". Their notes read "Up to 25 kg, the frame's rated maximum".
+  - **Pure Aero 2026:** Sidewinder and AK Pro CX at 24–25.
+- **The minimum** floors nothing (the owner's call, 2026-12-01). The notes give the bands and
+  don't mention it. 16 Gosen items start below the frame's minimum:
+  - **Clash 100 v3 and Ti.Radical MP** (23 kg): all six, Polylon (20–22) wholly below;
+  - **Speed MP 2026, Gravity Tour 2025 and Boom MP 2026** (22 kg): Polylon, 21–23;
+  - **Ultra 100 v5** (23 kg): Polylon, 22–24.
+
+  The other eleven newer frames have none.
+
+## Notes
+
+- **120 notes,** one for each string in each racket, in the note order with the frame's profile
+  as step 2. A sample of six, one for each string in a different racket, was approved first, then
+  all 120.
+- **Each string keeps its first sentence, its gauge lever and how it is strung** in every racket,
+  as the other strings do. The middle is written around each racket's own profile, as v1.30's
+  retune did.
+- **No two Gosen notes read alike within a racket.** The low-powered polyesters first came out
+  close to one another in the same frame, so each now leads with its own trait: G-Tour 1 its
+  control and coated snapback, G-Tour 3 its softer dwell, G-Spin 3 its edges and bite, Polylon its
+  firm, muted feel. Measured as five-word runs shared in the frame part, between two notes in the
+  same racket: median 2 and 95th percentile 6, as between the existing notes.
+- **One word the rules hold out:** six Polylon drafts said "dead" contact, which the neutral-text
+  rule bans in notes. They read "muted", "quieter" or "low-feedback" before they reached the data.
+- **Length:** 52–63 words, median 60; 7,092 words in all.
+
+## Tests
+
+- **The round trip** sets Gosen aside first (`ADDED_STRING_BRANDS`: the brand, 6 strings, 120
+  pairings, no hybrids), then the added rackets, so each still holds v0.990's 82 items.
+- **Counts:** 78 strings and 8 string brands (smoke); 88 items per racket (a fourth racket's
+  missing notes); 123 rows at load (smoke) and 130 with the gut rows (`pwa.spec`); 78 strings in
+  search and in the ten-rackets test.
+
+## Baselines updated
+
+Approved on 2026-12-11, then `--update-snapshots=all`:
+
+- **The strings row** gains the Gosen button in every view that shows the card: 25 desktop and 24
+  phone images, and 56 DOM scenarios.
+  - On desktop the button fits the row: 851 pixels, under the 0.1% tolerance but kept as a real
+    change. Natural gut moves along the row, so its view fails outright.
+  - On phones the row wraps to a third line.
+- **Filters:** the Firm chip counts 34 of 88 strings (33 of 82): Polylon is Firm. Hex + Soft
+  shows G-Spin 3.
+- **The pointer** rests where it did after a menu pick: no hover moved (on the Pure Aero 2026 and
+  Tour 98 2026 phone views it stays on Natural gut).
+- **Restored:** four other images that differed only below the per-pixel threshold.
+
+---
+
+## Data corrections
+
+None.
+
+## Flags left open
+
+Since v1.30, except:
+
+- **Withdrawn: Solinco Confidential's stiffness wording** (v1.30). Its notes' first sentence,
+  "Four-sided co-poly at 1.00 kg/mm, between Tour Bite and Hyper-G in stiffness", stands (the
+  owner's call, 2026-12-10). v1.30 flagged it on Racketpedia's 1.25 figures alone (Confidential
+  1.00 kg/mm, Hyper-G 1.10, Tour Bite 1.12). The other sources place it between the two:
+  - Tennis Warehouse's review: a tester finds it slightly firmer than Hyper-G, and another not
+    as firm as Tour Bite;
+  - Tennis Warehouse's guide to Solinco strings: between the softer Hyper-G and the firmer Tour
+    Bite;
+  - Tennisnerd: softer than Tour Bite, a little stiffer than Hyper-G;
+  - Tennis Warehouse University's lab: Confidential 222 lb/in, Hyper-G 219, both at 1.30;
+  - Racketpedia's other gauges: Confidential 1.00 and Hyper-G 1.00 at 1.20, 1.15 and 1.02 at
+    1.30.
+
+  Solinco's own page ranks none of them by stiffness.
+- **New: Confidential's figure against its note.** The app shows Racketpedia's 1.25 figures,
+  Confidential 1.00 kg/mm and Hyper-G 1.10, which read against "between". Both figures stay, as
+  measured at the gauge the app lists; the note follows the reviews and the second lab.
+- **New: Confidential's shape.** The data gives it Square and its notes "Four-sided". Racketpedia
+  lists it as pentagonal, and Tennisnerd counted five sides under 30× magnification; Tennis
+  Warehouse describes four edges. Unchanged; it waits for the owner's call.
+
+**Gosen:**
+
+- **Polylon's stiffness** (`stiffness.disputed`): Firm, estimated, against Racketpedia's 0.83
+  kg/mm (Soft). Tennis Warehouse's lab (208 lb/in) and review side with Firm.
+- **AK Pro CX's band:** Soft, estimated from the older AK Pro's 0.72. Tennis Warehouse's lab finds
+  the CX softer, so it may sit on the Soft / Very Soft line (below 0.70 kg/mm).
+- **G-Spin 3's band:** Medium, estimated with no lab figure. Its feel texts rest on Tennis
+  Warehouse's description and its buyers' reports, the thinnest sources of the six.
+- **Sidewinder's figure** is Egg Power 17's, by Gosen Australia's statement that they are the same
+  string. Racketpedia has no page under the Sidewinder name.
+- **No hands-on review** was found for G-Tour 1 or G-Tour 3. Their feel texts rest on the lab
+  figures and Gosen's and Tennis Warehouse's descriptions.
+
+## Verification
+
+`npm run check` passes: 402 Vitest tests (the tests above changed; none added), and the browser
+suite, 133 passed and 61 skipped on the Mac. On CI the pixel views are skipped as well.
+
+- **Against v0.990:** the data equals v0.990's value for value, with the declared changes, Gosen
+  and the seventeen added rackets set aside.
+- **The notes:** all 120 are 52–63 words and give the band of their pairing's tension. The
+  validators pass, the praise and price words and the neutral-text rule included.
+- **iOS:** not rebuilt; nothing native changed. The app takes Gosen at its next
+  `npm run build:ios`.
+
+## File size
+
+| | v1.30 | v1.31 | Δ |
+|---|---:|---:|---|
+| Page (HTML + JS + CSS) | 1,184,061 | 1,243,309 | +59,248 |
+| gzip | 160,608 | 167,770 | +7,162 bytes |
+
+Almost all of it is data, measured as JSON:
+
+| | Total | Pairings | Of which notes | Strings | Brand |
+|---|---:|---:|---:|---:|---:|
+| Gosen | 58,631 | 54,975 | 38,982 | 3,611 | 45 |
+
+The CSS adds 636 bytes. The page passes 1.24 MB, 168 KB compressed.
+
+## Still open
+
+Unchanged from v1.30, except:
+
+- **Closed:** Gosen as a string brand.
+- **Closed:** Solinco Confidential's stiffness wording (above).
+- **Confidential's shape** (above): the owner's call.
+
+---
+
 # v1.30 — The Prince Tour 98 2026, the newer frames' notes retuned, named gut bars on phones
 
 **Date:** 2026-12-09

@@ -26,5 +26,9 @@
   "tourna": {
     "name": "Tourna",
     "accent": "#1e40af"
+  },
+  "gosen": {
+    "name": "Gosen",
+    "accent": "#f87171"
   }
 }
